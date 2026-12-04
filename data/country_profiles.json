@@ -29,7 +29,7 @@
  "denmark":        {"col": 78.6, "rent": 26.6, "safety": 73.2, "tax": 60.5, "salary": 71565, "passport": 186, "pr": "8 年（满足条件 4 年）", "cit": "9 年", "dual": "✅", "lang": "丹麦语 3 级", "entry": "申根签证"},
  "estonia":        {"col": 59.4, "rent": 15.2, "safety": 76.5, "tax": 22,   "salary": 26546, "passport": 183, "pr": "5 年", "cit": "8 年", "dual": "❌", "lang": "爱沙尼亚语 B1", "entry": "申根签证"},
  "finland":        {"col": 68.5, "rent": 20.1, "safety": 73.7, "tax": 45,   "salary": 49428, "passport": 185, "pr": "4 年（年入 4 万欧）/ 6 年", "cit": "8 年（语言达标 5 年）", "dual": "✅", "lang": "芬兰/瑞典语", "entry": "申根签证"},
- "france":         {"col": 66.9, "rent": 20.6, "safety": 44.2, "tax": 55.4, "salary": 43356, "passport": 185, "pr": "5 年（10 年居民卡）", "cit": "5 年", "dual": "✅", "lang": "法语 B1+", "entry": "申根签证"},
+ "france":         {"col": 66.9, "rent": 20.6, "safety": 44.2, "tax": 55.4, "salary": 43356, "passport": 185, "pr": "5 年（10 年居民卡）", "cit": "5 年", "dual": "✅", "lang": "法语 B2 + 公民考试", "entry": "申根签证"},
  "germany":        {"col": 68.0, "rent": 22.0, "safety": 61.0, "tax": 47.5, "salary": 57408, "passport": 185, "pr": "21 个月–5 年", "cit": "5 年", "dual": "✅", "lang": "德语 B1", "entry": "申根签证"},
  "greece":         {"col": 53.3, "rent": 12.9, "safety": 54.0, "tax": 44,   "salary": 17954, "passport": 185, "pr": "5 年", "cit": "7 年", "dual": "✅", "lang": "希腊语 B1 + 考试", "entry": "申根签证"},
  "hungary":        {"col": 49.8, "rent": 14.2, "safety": 66.8, "tax": 15,   "salary": 18461, "passport": 184, "pr": "3 年（国民居留卡）", "cit": "8 年", "dual": "✅", "lang": "匈牙利语", "entry": "申根签证"},
@@ -53,5 +53,5 @@
  "sweden":         {"col": 65.5, "rent": 20.1, "safety": 52.2, "tax": 52.3, "salary": 46525, "passport": 186, "pr": "约 4 年", "cit": "8 年（2026-06-06 起）", "dual": "✅", "lang": "瑞典语 + 公民考试（新）", "entry": "申根签证"},
  "switzerland":    {"col": 109.8, "rent": 47.9, "safety": 71.9, "tax": 39.7, "salary": null,  "passport": 186, "pr": "10 年（部分 5 年）", "cit": "10 年", "dual": "✅", "lang": "当地语 B1 口语", "entry": "申根签证"},
  "turkiye":        {"col": 40.2, "rent": 12.3, "safety": 58.5, "tax": 40.8, "salary": null,  "passport": 113, "pr": "8 年（长期居留）", "cit": "5 年（投资可直接）", "dual": "✅", "lang": "土耳其语", "entry": "电子签证（e-Visa）"},
- "united-kingdom": {"col": 68.2, "rent": 30.1, "safety": 51.8, "tax": 45,   "salary": null,  "passport": 182, "pr": "标准 10 年（高收入 3/5 年，2026-11 定案）", "cit": "永居后 1 年", "dual": "✅", "lang": "英语 B1 + Life in UK", "entry": "英国签证"}
+ "united-kingdom": {"col": 68.2, "rent": 30.1, "safety": 51.8, "tax": 45,   "salary": null,  "passport": 182, "pr": "技术工签 5 年 / 长居 10 年（按路线）", "cit": "永居后 1 年", "dual": "✅", "lang": "英语 B1 + Life in UK", "entry": "英国签证"}
 }

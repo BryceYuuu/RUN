@@ -76,11 +76,11 @@ TAGLINE = {
     'croatia': '数字游民最长 18 个月、境外收入免税，但不能续成长期身份',
     'cyprus': '30 万欧投资永居约 2 个月获批；数字游民名额 500',
     'czechia': '员工卡门槛低；数字游民计划不含中国大陆护照',
-    'denmark': '不签蓝卡，走 Pay Limit（DKK 55.2 万/年）等本国路线',
+    'denmark': '2027-01 起开放集体协议工签，中国在列，雇主需认证',
     'estonia': '数字游民是 D 签证非居留；就业许可最长 5 年',
     'finland': '专家许可与蓝卡同为 EUR 3,937/月，快速通道 2 周',
     'france': '人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年',
-    'germany': '蓝卡 EUR 50,700（IT 无学历可办），最快 21 个月永居',
+    'germany': '蓝卡标准年薪 EUR 50,700（2026）→ EUR 53,100（2027）',
     'greece': '黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月',
     'hungary': '25 万欧基金换 10+10 年居留可工作；白卡不能带家属',
     'iceland': '旧远程工作签证已废止，目前无可用数字游民路线',
@@ -99,11 +99,11 @@ TAGLINE = {
     'romania': '数字游民门槛最高之一（约 EUR 5,500/月）；蓝卡门槛低',
     'slovakia': '蓝卡门槛全欧最低之一 EUR 1,944/月，首卡 5 年',
     'slovenia': '数字游民 2025 新开、家属可立即团聚；蓝卡 1 倍平均工资',
-    'spain': '数字游民 EUR 2,442/月起；黄金签证 2025 年已关闭',
+    'spain': '数字游民按 200% SMI；2027 年折合约 EUR 3,001/月',
     'sweden': '2026 起工作许可须达中位工资 90%（SEK 34,470/月）',
     'switzerland': '第三国国民配额 + 优先本地，基本只适合高端人才',
     'turkiye': 'USD 40 万买房可申请入籍（非欧盟护照）',
-    'united-kingdom': '永居 2026-11 定案改为标准 10 年；学签、毕业生签证不再计入',
+    'united-kingdom': '技术工签五年永居、十年长居仍可申请；改革框架已公布',
 }
 ROUTE = {'digital-nomad': '数字游民', 'work': '技术工作', 'startup': '创业', 'self-employed': '自雇',
          'passive': '被动收入居留', 'residence-by-investment': '投资居留', 'citizenship': '入籍', 'other': '替代路线'}
@@ -124,6 +124,7 @@ EXTRA_META = {  # id: (threshold, family, pr)
     'italy-elective-residence': ('EUR 31,160 annual', '支持家庭成员', '可能通向永居'),
     'malta-global-residence-programme': ('275,000+', '支持家庭成员', '通常偏临时'),
     'estonia-startup-visa': ('', '支持家庭成员', '可能通向永居'),
+    'denmark-collective-agreement-scheme': ('DKK 322,000/年（2026 年基准）', '家庭规则需核查', '可能通向永居'),
     'uk-skilled-worker': ('GBP 41,700 annual', '支持家庭成员', '可能通向永居'),
     'uk-global-talent': ('', '支持家庭成员', '可能通向永居'),
     'uk-hpi': ('', '支持家庭成员', '通常偏临时'),
@@ -132,8 +133,8 @@ for _c, _rs in json.load(open(os.path.join(RUN, 'src', 'extra_routes.json'))).it
     for _r in _rs:
         _t, _f, _p = EXTRA_META[_r['id']]
         progs.append({'country': '', 'country_slug': _c, 'programme': _r['name'], 'slug': _r['id'], 'route_type': _r['type'],
-                      'audience': '', 'family': _f, 'pr': _p, 'threshold': _t, 'verified': '2026-10', 'letsmigrate': '',
-                      'status': 'open', 'extra': True, 'sources': [{'title': a, 'url': b} for a, b in _r.get('sources', [])]})
+                      'audience': '', 'family': _f, 'pr': _p, 'threshold': _t, 'verified': _r.get('verified', '2026-10'), 'letsmigrate': '',
+                      'status': _r.get('status', 'open'), 'extra': True, 'sources': [{'title': a, 'url': b} for a, b in _r.get('sources', [])]})
         DETAILS[_r['id']] = {k: v for k, v in _r.items() if k in ('summary', 'facts', 'fit', 'unfit', 'steps', 'docs', 'tips')}
 CLOSED = {p['slug'] for p in progs if p.get('status') == 'closed'}
 FX = {'EUR': 1, 'CZK': 0.04, 'DKK': 0.134, 'HUF': 0.00253, 'ISK': 0.0072, 'NOK': 0.086,
@@ -181,8 +182,21 @@ def pr(p):
     return {'可能通向永居': '✅ 可能', '通常偏临时': '⏳ 偏临时'}.get(p['pr'], '—')
 
 
+STATUS = {
+    'open': ('🟢', '开放', '2ea44f'),
+    'upcoming': ('📅', '即将开放', '0969da'),
+    'closed': ('⛔', '已关闭', 'cf222e'),
+}
+
+
 def status(p):
-    return '⛔ 已关闭' if p['slug'] in CLOSED else '🟢 开放'
+    icon, label, _ = STATUS.get(p.get('status'), STATUS['open'])
+    return f'{icon} {label}'
+
+
+def status_badge(p):
+    _, label, color = STATUS.get(p.get('status'), STATUS['open'])
+    return badge('状态', label, color)
 
 
 def short_name(p, cname):
@@ -247,7 +261,7 @@ def programme_section(p, cname):
     icon = ROUTE_ICON.get(p['route_type'], '•')
     L = [f'<a id="{p["slug"]}"></a>', '', f'## {icon} {p["programme"]}', '',
          ' '.join([badge('类型', ROUTE[p['route_type']], ROUTE_COLOR[p['route_type']]),
-                   badge('状态', '已关闭' if p['slug'] in CLOSED else '开放', 'cf222e' if p['slug'] in CLOSED else '2ea44f'),
+                   status_badge(p),
                    badge('家属', {'支持家庭成员': '可带', '家庭规则需核查': '需核查'}.get(p['family'], '—'), '0969da' if p['family'] == '支持家庭成员' else '8b949e'),
                    badge('永居', {'可能通向永居': '可能', '通常偏临时': '偏临时'}.get(p['pr'], '—'), '0969da' if p['pr'] == '可能通向永居' else '8b949e')]
                   + ([badge('来源', 'RUN 补充', 'e36209')] if p.get('extra') else [])),
@@ -410,15 +424,15 @@ def svg_bars(title, subtitle, rows, unit='€', color='#0f766e'):
 def build_charts():
     cdir = os.path.join(RUN, 'assets', 'charts')
     os.makedirs(cdir, exist_ok=True)
-    open_ = [p for p in progs if p['slug'] not in CLOSED]
+    open_ = [p for p in progs if p.get('status', 'open') == 'open']
     nomad = sorted([(META[p['country_slug']][0], income_eur(p['threshold'])) for p in open_
                     if p['route_type'] == 'digital-nomad' and income_eur(p['threshold'])], key=lambda r: r[1])
     blue = sorted([(META[p['country_slug']][0], income_eur(p['threshold'])) for p in open_
                    if ('蓝卡' in p['programme'] or 'Blue Card' in p['programme']) and income_eur(p['threshold'])], key=lambda r: r[1])
     open(os.path.join(cdir, 'nomad-income.svg'), 'w').write(
-        svg_bars('💻 数字游民签证：月收入门槛', '主申请人 · 折合欧元/月 · 2026 · 越短越容易', nomad, color='#1d4ed8'))
+        svg_bars('💻 数字游民签证：月收入门槛', '主申请人 · 2026 折合欧元/月 · 西班牙 2027 年按年额折合约 €3,001/月', nomad, color='#1d4ed8'))
     open(os.path.join(cdir, 'blue-card.svg'), 'w').write(
-        svg_bars('🧑‍💻 欧盟蓝卡：最低月薪门槛', '折合欧元/月 · 2026 · 非欧元按粗略汇率', blue))
+        svg_bars('🧑‍💻 欧盟蓝卡：最低月薪门槛', '2026 折合欧元/月 · 德国 2027 年标准档折合 €4,425/月', blue))
     inv_rows = []
     for p in open_:
         if p['route_type'] in ('residence-by-investment', 'citizenship'):
@@ -496,13 +510,12 @@ def global_page(g, prev_g, next_g):
     L += ['## 📊 路线速查', '', '| 路线 | 类型 | 一句话 | 状态 |', '|---|---|---|:-:|']
     for r in g['routes']:
         L.append(f"| [{r['name']}](#{r['id']}) | {ROUTE_ICON.get(r['type'], '•')} {ROUTE[r['type']]} | {r.get('summary', '')} | "
-                 f"{'⛔ 已关闭' if r.get('status') == 'closed' else '🟢 开放'} |")
+                 f"{status(r)} |")
     L += ['', '---', '']
     for r in g['routes']:
-        closed = r.get('status') == 'closed'
         L += [f'<a id="{r["id"]}"></a>', '', f'## {ROUTE_ICON.get(r["type"], "•")} {r["name"]}', '',
               badge('类型', ROUTE[r['type']], ROUTE_COLOR[r['type']]) + ' ' +
-              badge('状态', '已关闭' if closed else '开放', 'cf222e' if closed else '2ea44f'), '']
+              status_badge(r), '']
         L += detail_blocks(r) + ['<sub>[↑ 回到顶部](#top)</sub>', '', '---', '']
     L += ['<a id="deep"></a>', '', '## 📖 深度解读', '', notes, '']
     if g.get('links'):
@@ -565,7 +578,7 @@ if __name__ == '__main__':
         for p in sorted(progs, key=lambda p: (p['country_slug'], ORDER.index(p['route_type']))):
             inc = income_eur(p['threshold'])
             w.writerow([META[p['country_slug']][0], p['country_slug'], p['programme'], p['route_type'],
-                        'closed' if p['slug'] in CLOSED else 'open', p['family'], p['pr'], p['threshold'],
+                        p.get('status', 'open'), p['family'], p['pr'], p['threshold'],
                         round(inc) if inc else '', p['verified'], 'RUN' if p.get('extra') else 'LetsMigrate',
                         p['letsmigrate'] or (p['sources'][0]['url'] if p['sources'] else '')])
     n = sum(1 for p in progs if p['slug'] in DETAILS)

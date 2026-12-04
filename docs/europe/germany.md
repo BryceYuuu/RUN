@@ -4,9 +4,9 @@
 
 # 🇩🇪 德国 · Germany
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-4-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--10--25-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-4-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--12--04-57606a)
 
-**蓝卡 EUR 50,700（IT 无学历可办），最快 21 个月永居**
+**蓝卡标准年薪 EUR 50,700（2026）→ EUR 53,100（2027）**
 
 [🧑‍💻 欧盟蓝卡](#germany-eu-blue-card) · [🧑‍💻 机会卡（Chancenkarte）](#germany-opportunity-card) · [🧑‍💻 技术工人签证（§18a / §18b）](#germany-skilled-worker-18a-18b) · [🧾 自由职业和自雇签证替代路线](#germany-freelance-self-employment-visa) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
@@ -45,10 +45,10 @@
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da)
 
-> **欧洲最主流的技术移民路线：年薪 5.07 万欧（紧缺职业 4.59 万），IT 无学历也能办，最快 21 个月永居。**
+> **标准税前年薪门槛 2026 年为 5.07 万欧，2027 年为 5.31 万欧；紧缺职业、应届生和部分 IT 人员适用较低档。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>标准年薪</sub><br><b>EUR 50,700（无需就业局批准）</b></td><td width="33%" valign="top"><sub>降低门槛</sub><br><b>EUR 45,934.20：紧缺职业 / 应届生 / 无学历 IT</b></td><td width="33%" valign="top"><sub>无学历 IT</sub><br><b>近 7 年内 3 年学术水平 IT 经验</b></td></tr>
+<tr><td width="33%" valign="top"><sub>标准年薪</sub><br><b>2026：EUR 50,700；2027：EUR 53,100</b></td><td width="33%" valign="top"><sub>降低门槛</sub><br><b>2026：EUR 45,934.20；2027：EUR 48,108.60（紧缺职业 / 应届生 / 无学历 IT）</b></td><td width="33%" valign="top"><sub>无学历 IT</sub><br><b>近 7 年内 3 年学术水平 IT 经验</b></td></tr>
 <tr><td width="33%" valign="top"><sub>合同</sub><br><b>≥6 个月</b></td><td width="33%" valign="top"><sub>有效期</sub><br><b>合同期 + 6 个月，最长 4 年</b></td><td width="33%" valign="top"><sub>永居</sub><br><b>B1 德语 21 个月 / A1 德语 27 个月</b></td></tr>
 <tr><td width="33%" valign="top"><sub>家属</sub><br><b>配偶可工作</b></td><td width="33%" valign="top"><sub>入籍</sub><br><b>一般 5 年</b></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -94,16 +94,17 @@ flowchart LR
 > - 换工作不需事先批准，但前 12 个月外管局可暂停 30 天审查
 > - 3 年快速入籍已于 2025 年取消
 
-<details><summary>🔗 官方来源（4）</summary>
+<details><summary>🔗 官方来源（5）</summary>
 
 - [European Commission EU Blue Card](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/eu-blue-card_en)
 - [Make it in Germany EU Blue Card](https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card?hl=en-US)
 - [Residence Act Section 18g EU Blue Card](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html)
 - [Make it in Germany settlement permit](https://www.make-it-in-germany.com/en/visa-residence/living-permanently/settlement-permit)
+- [德国劳工部：2027 年社保计算基数](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)
 
 </details>
 
-<sub>数据核查：2026-10-25 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/germany-eu-blue-card-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2026-12-04 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/germany-eu-blue-card-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -294,12 +295,14 @@ flowchart LR
 ### 路线要点
 
 ### 欧盟蓝卡（居留法第 18g 条）
-| 类别 | 2026 年税前年薪 | 联邦就业局（BA）批准 |
-|---|---|---|
-| 标准 | **EUR 50,700** | 一般不需要 |
-| 紧缺职业 | EUR 45,934.20 | 需要 |
-| 应届毕业生（入职 3 年内） | EUR 45,934.20 | 需要 |
-| 无学位 IT 专家（近 7 年内 3 年学术水平 IT 经验） | EUR 45,934.20 | 需要 |
+| 类别 | 2026 年税前年薪 | 2027 年税前年薪 | 联邦就业局（BA）批准 |
+|---|---:|---:|---|
+| 标准 | **EUR 50,700** | **EUR 53,100** | 一般不需要 |
+| 紧缺职业 | EUR 45,934.20 | EUR 48,108.60 | 需要 |
+| 应届毕业生（获资格不超过 3 年） | EUR 45,934.20 | EUR 48,108.60 | 需要 |
+| 无学位 IT 专家（近 7 年内 3 年学术水平 IT 经验） | EUR 45,934.20 | EUR 48,108.60 | 需要 |
+
+- **2027 门槛**：按[德国劳工部公布的缴费基数](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)与[居留法第 18g 条](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html)的 50% 和 45.3% 计算。
 
 - **前提**：德国雇主的具体工作 offer，≥6 个月；学历须与德国学历可比（查 anabin 或做 ZAB 认证），受监管职业须执业许可。
 - **有效期**：合同期 + 6 个月，最长 4 年。

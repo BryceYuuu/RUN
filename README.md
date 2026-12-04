@@ -7,11 +7,11 @@
 数字游民 · 技术移民 · 欧盟蓝卡 · 创业自雇 · 投资居留
 
 ![欧洲国家](https://img.shields.io/badge/欧洲国家-36-0f766e?style=for-the-badge)
-![移民路线](https://img.shields.io/badge/移民路线-110-1d4ed8?style=for-the-badge)
+![移民路线](https://img.shields.io/badge/移民路线-111-1d4ed8?style=for-the-badge)
 ![全球目的地](https://img.shields.io/badge/全球目的地-13-6d28d9?style=for-the-badge)
 ![来源](https://img.shields.io/badge/来源-380+-b45309?style=for-the-badge)
 
-![最新更新](https://img.shields.io/badge/最新更新-2026--11--03-d73a49)
+![最新更新](https://img.shields.io/badge/最新更新-2026--12--04-d73a49)
 ![License](https://img.shields.io/badge/内容-CC%20BY--SA%204.0-lightgrey)
 [![English](https://img.shields.io/badge/README-English-blue)](README.en.md)
 
@@ -20,10 +20,12 @@
 </div>
 
 > [!NOTE]
-> **📅 最新更新：2026 年 11 月 3 日**
-> - 🇬🇧 **英国永居定案**（11-02）：标准 10 年，高收入 3 / 5 年；**学签、毕业生签证、HPI 时间不再计入永居**；"十年长居"路线关闭，2026 年 12 月起陆续写入规则 → [详情](docs/europe/united-kingdom.md#deep)
-> - 🇨🇦 **加拿大 Express Entry 新规生效**（11-03）：加拿大工作经验、高薪职业 offer 加分，offer 不再需要 LMIA → [详情](docs/global/canada.md)
-> - 🇧🇪 **比利时蓝卡**审理时限缩短为 90 天 → [详情](docs/europe/belgium.md)
+> **📅 最新更新：2026 年 12 月 4 日**
+> - 🇩🇰 **丹麦集体协议工签**（12-02 公告）：2027-01-01 起开放，中国在列；岗位须受认可的集体协议覆盖，雇主须认证 → [详情](docs/europe/denmark.md#denmark-collective-agreement-scheme)
+> - 🇲🇾 **马来西亚 DE Rantau**（12-01）：恢复接收新申请，科技类最低年收入 USD 36,000，符合条件可续至总计 4 年 → [详情](docs/global/malaysia.md#my-derantau)
+> - 🇨🇦 **加拿大学签**（12-01）：公布 2027 年预计最多签发 403,000 份，含 150,000 份新入境学生学签 → [详情](docs/global/canada.md#deep)
+> - 🇬🇧 **英国学签**（11-30）：上调生活费资金证明；现行五年技术工签永居和十年长居仍可申请，Earned Settlement 实施以规则修订为准 → [详情](docs/europe/united-kingdom.md#deep)
+> - 🇳🇿 **新西兰短期毕业工签**（11-23）：符合条件的本地非学位毕业生可申请最长 6 个月开放工签 → [详情](docs/global/new-zealand.md#nz-short-term-graduate-work)
 
 > [!CAUTION]
 > 本手册仅供信息参考，**不构成**移民、法律、税务或投资建议。2025–2026 年大量路线关闭或改规则，网上很多旧攻略已经失效——任何决定前请以各国官方页面为准。详见 [免责声明](DISCLAIMER.md)。
@@ -137,13 +139,13 @@
 <table>
 <tr><td width="25%" valign="top"><a href="docs/europe/albania.md"><b>🇦🇱 阿尔巴尼亚</b></a><br><sub>Albania · 1 条路线 💻</sub><br><sub>数字游民许可门槛极低（月入约 EUR 330），适合低预算试住</sub></td><td width="25%" valign="top"><a href="docs/europe/andorra.md"><b>🇦🇩 安道尔</b></a><br><sub>Andorra · 1 条路线 💰</sub><br><sub>被动居留 2026 起涨到 EUR 100 万投资 + 配额，门槛很高</sub></td><td width="25%" valign="top"><a href="docs/europe/austria.md"><b>🇦🇹 奥地利</b></a><br><sub>Austria · 3 条路线 🧑‍💻 🧾</sub><br><sub>红白红卡积分制 / 蓝卡 EUR 55,678，21 个月转 Plus 卡</sub></td><td width="25%" valign="top"><a href="docs/europe/belgium.md"><b>🇧🇪 比利时</b></a><br><sub>Belgium · 3 条路线 🧑‍💻 🧾</sub><br><sub>工作许可按大区审批，四个大区门槛各不同</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="docs/europe/bulgaria.md"><b>🇧🇬 保加利亚</b></a><br><sub>Bulgaria · 3 条路线 🚀 🧑‍💻</sub><br><sub>无数字游民签证；蓝卡 + StartUp Visa 证书，税率 10%</sub></td><td width="25%" valign="top"><a href="docs/europe/croatia.md"><b>🇭🇷 克罗地亚</b></a><br><sub>Croatia · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民最长 18 个月、境外收入免税，但不能续成长期身份</sub></td><td width="25%" valign="top"><a href="docs/europe/cyprus.md"><b>🇨🇾 塞浦路斯</b></a><br><sub>Cyprus · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>30 万欧投资永居约 2 个月获批；数字游民名额 500</sub></td><td width="25%" valign="top"><a href="docs/europe/czechia.md"><b>🇨🇿 捷克</b></a><br><sub>Czechia · 3 条路线 💻 🧑‍💻</sub><br><sub>员工卡门槛低；数字游民计划不含中国大陆护照</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="docs/europe/denmark.md"><b>🇩🇰 丹麦</b></a><br><sub>Denmark · 2 条路线 🚀 🧑‍💻</sub><br><sub>不签蓝卡，走 Pay Limit（DKK 55.2 万/年）等本国路线</sub></td><td width="25%" valign="top"><a href="docs/europe/estonia.md"><b>🇪🇪 爱沙尼亚</b></a><br><sub>Estonia · 4 条路线 💻 🚀 🧑‍💻</sub><br><sub>数字游民是 D 签证非居留；就业许可最长 5 年</sub></td><td width="25%" valign="top"><a href="docs/europe/finland.md"><b>🇫🇮 芬兰</b></a><br><sub>Finland · 3 条路线 🧑‍💻 🧾</sub><br><sub>专家许可与蓝卡同为 EUR 3,937/月，快速通道 2 周</sub></td><td width="25%" valign="top"><a href="docs/europe/france.md"><b>🇫🇷 法国</b></a><br><sub>France · 3 条路线 🧑‍💻 🧾</sub><br><sub>人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="docs/europe/germany.md"><b>🇩🇪 德国</b></a><br><sub>Germany · 4 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡 EUR 50,700（IT 无学历可办），最快 21 个月永居</sub></td><td width="25%" valign="top"><a href="docs/europe/greece.md"><b>🇬🇷 希腊</b></a><br><sub>Greece · 5 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月</sub></td><td width="25%" valign="top"><a href="docs/europe/hungary.md"><b>🇭🇺 匈牙利</b></a><br><sub>Hungary · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>25 万欧基金换 10+10 年居留可工作；白卡不能带家属</sub></td><td width="25%" valign="top"><a href="docs/europe/iceland.md"><b>🇮🇸 冰岛</b></a><br><sub>Iceland · 1 条路线 🧩</sub><br><sub>旧远程工作签证已废止，目前无可用数字游民路线</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/europe/denmark.md"><b>🇩🇰 丹麦</b></a><br><sub>Denmark · 3 条路线 🚀 🧑‍💻</sub><br><sub>2027-01 起开放集体协议工签，中国在列，雇主需认证</sub></td><td width="25%" valign="top"><a href="docs/europe/estonia.md"><b>🇪🇪 爱沙尼亚</b></a><br><sub>Estonia · 4 条路线 💻 🚀 🧑‍💻</sub><br><sub>数字游民是 D 签证非居留；就业许可最长 5 年</sub></td><td width="25%" valign="top"><a href="docs/europe/finland.md"><b>🇫🇮 芬兰</b></a><br><sub>Finland · 3 条路线 🧑‍💻 🧾</sub><br><sub>专家许可与蓝卡同为 EUR 3,937/月，快速通道 2 周</sub></td><td width="25%" valign="top"><a href="docs/europe/france.md"><b>🇫🇷 法国</b></a><br><sub>France · 3 条路线 🧑‍💻 🧾</sub><br><sub>人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/europe/germany.md"><b>🇩🇪 德国</b></a><br><sub>Germany · 4 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡标准年薪 EUR 50,700（2026）→ EUR 53,100（2027）</sub></td><td width="25%" valign="top"><a href="docs/europe/greece.md"><b>🇬🇷 希腊</b></a><br><sub>Greece · 5 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月</sub></td><td width="25%" valign="top"><a href="docs/europe/hungary.md"><b>🇭🇺 匈牙利</b></a><br><sub>Hungary · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>25 万欧基金换 10+10 年居留可工作；白卡不能带家属</sub></td><td width="25%" valign="top"><a href="docs/europe/iceland.md"><b>🇮🇸 冰岛</b></a><br><sub>Iceland · 1 条路线 🧩</sub><br><sub>旧远程工作签证已废止，目前无可用数字游民路线</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="docs/europe/ireland.md"><b>🇮🇪 爱尔兰</b></a><br><sub>Ireland · 2 条路线 🚀 🧑‍💻</sub><br><sub>不签蓝卡；Critical Skills EUR 40,904 起，英语国家</sub></td><td width="25%" valign="top"><a href="docs/europe/italy.md"><b>🇮🇹 意大利</b></a><br><sub>Italy · 4 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民须高技能；投资者签证 25 万欧起（非房产）</sub></td><td width="25%" valign="top"><a href="docs/europe/latvia.md"><b>🇱🇻 拉脱维亚</b></a><br><sub>Latvia · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>2026 新法关闭买房居留；蓝卡门槛 EUR 2,723/月</sub></td><td width="25%" valign="top"><a href="docs/europe/liechtenstein.md"><b>🇱🇮 列支敦士登</b></a><br><sub>Liechtenstein · 1 条路线 🧩</sub><br><sub>配额 + 抽签，第三国国民几乎不可行</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="docs/europe/lithuania.md"><b>🇱🇹 立陶宛</b></a><br><sub>Lithuania · 3 条路线 🚀 🧑‍💻</sub><br><sub>2024 起工作必须本国居留；Startup Visa 免资本要求</sub></td><td width="25%" valign="top"><a href="docs/europe/luxembourg.md"><b>🇱🇺 卢森堡</b></a><br><sub>Luxembourg · 2 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡 EUR 65,652 但首卡 4 年；自雇许可 3 年</sub></td><td width="25%" valign="top"><a href="docs/europe/malta.md"><b>🇲🇹 马耳他</b></a><br><sub>Malta · 8 条路线 💰 💻 🛂 🧑‍💻</sub><br><sub>MPRP 永居约 11–47 万欧；数字游民最长 4 年</sub></td><td width="25%" valign="top"><a href="docs/europe/montenegro.md"><b>🇲🇪 黑山</b></a><br><sub>Montenegro · 2 条路线 💰 💻</sub><br><sub>非申根；数字游民 2+2 年最友好；投资入籍已关闭</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="docs/europe/netherlands.md"><b>🇳🇱 荷兰</b></a><br><sub>Netherlands · 3 条路线 🧑‍💻 🧾</sub><br><sub>高技术移民 30 岁以下 EUR 4,357/月，需认可雇主</sub></td><td width="25%" valign="top"><a href="docs/europe/norway.md"><b>🇳🇴 挪威</b></a><br><sub>Norway · 1 条路线 🧾</sub><br><sub>技术自雇许可禁止远程工作；3 年可申请永居</sub></td><td width="25%" valign="top"><a href="docs/europe/poland.md"><b>🇵🇱 波兰</b></a><br><sub>Poland · 3 条路线 🧑‍💻 🧾</sub><br><sub>工作许可门槛低；2026-04 起全部 MOS 线上递交</sub></td><td width="25%" valign="top"><a href="docs/europe/portugal.md"><b>🇵🇹 葡萄牙</b></a><br><sub>Portugal · 6 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民 EUR 3,680/月；黄金签证不能买房；入籍改为 10 年</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="docs/europe/romania.md"><b>🇷🇴 罗马尼亚</b></a><br><sub>Romania · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民门槛最高之一（约 EUR 5,500/月）；蓝卡门槛低</sub></td><td width="25%" valign="top"><a href="docs/europe/slovakia.md"><b>🇸🇰 斯洛伐克</b></a><br><sub>Slovakia · 3 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡门槛全欧最低之一 EUR 1,944/月，首卡 5 年</sub></td><td width="25%" valign="top"><a href="docs/europe/slovenia.md"><b>🇸🇮 斯洛文尼亚</b></a><br><sub>Slovenia · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民 2025 新开、家属可立即团聚；蓝卡 1 倍平均工资</sub></td><td width="25%" valign="top"><a href="docs/europe/spain.md"><b>🇪🇸 西班牙</b></a><br><sub>Spain · 2 条路线 🏖️ 💻</sub><br><sub>数字游民 EUR 2,442/月起；黄金签证 2025 年已关闭</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="docs/europe/sweden.md"><b>🇸🇪 瑞典</b></a><br><sub>Sweden · 3 条路线 🧑‍💻 🧾</sub><br><sub>2026 起工作许可须达中位工资 90%（SEK 34,470/月）</sub></td><td width="25%" valign="top"><a href="docs/europe/switzerland.md"><b>🇨🇭 瑞士</b></a><br><sub>Switzerland · 1 条路线 🧾</sub><br><sub>第三国国民配额 + 优先本地，基本只适合高端人才</sub></td><td width="25%" valign="top"><a href="docs/europe/turkiye.md"><b>🇹🇷 土耳其</b></a><br><sub>Türkiye · 1 条路线 🛂</sub><br><sub>USD 40 万买房可申请入籍（非欧盟护照）</sub></td><td width="25%" valign="top"><a href="docs/europe/united-kingdom.md"><b>🇬🇧 英国</b></a><br><sub>United Kingdom · 3 条路线 🧑‍💻</sub><br><sub>永居 2026-11 定案改为标准 10 年；学签、毕业生签证不再计入</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/europe/romania.md"><b>🇷🇴 罗马尼亚</b></a><br><sub>Romania · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民门槛最高之一（约 EUR 5,500/月）；蓝卡门槛低</sub></td><td width="25%" valign="top"><a href="docs/europe/slovakia.md"><b>🇸🇰 斯洛伐克</b></a><br><sub>Slovakia · 3 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡门槛全欧最低之一 EUR 1,944/月，首卡 5 年</sub></td><td width="25%" valign="top"><a href="docs/europe/slovenia.md"><b>🇸🇮 斯洛文尼亚</b></a><br><sub>Slovenia · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民 2025 新开、家属可立即团聚；蓝卡 1 倍平均工资</sub></td><td width="25%" valign="top"><a href="docs/europe/spain.md"><b>🇪🇸 西班牙</b></a><br><sub>Spain · 2 条路线 🏖️ 💻</sub><br><sub>数字游民按 200% SMI；2027 年折合约 EUR 3,001/月</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/europe/sweden.md"><b>🇸🇪 瑞典</b></a><br><sub>Sweden · 3 条路线 🧑‍💻 🧾</sub><br><sub>2026 起工作许可须达中位工资 90%（SEK 34,470/月）</sub></td><td width="25%" valign="top"><a href="docs/europe/switzerland.md"><b>🇨🇭 瑞士</b></a><br><sub>Switzerland · 1 条路线 🧾</sub><br><sub>第三国国民配额 + 优先本地，基本只适合高端人才</sub></td><td width="25%" valign="top"><a href="docs/europe/turkiye.md"><b>🇹🇷 土耳其</b></a><br><sub>Türkiye · 1 条路线 🛂</sub><br><sub>USD 40 万买房可申请入籍（非欧盟护照）</sub></td><td width="25%" valign="top"><a href="docs/europe/united-kingdom.md"><b>🇬🇧 英国</b></a><br><sub>United Kingdom · 3 条路线 🧑‍💻</sub><br><sub>技术工签五年永居、十年长居仍可申请；改革框架已公布</sub></td></tr>
 </table>
 <!-- /AUTO -->
 
@@ -170,8 +172,22 @@
 | 2026-06-30 | 🇰🇷 [韩国](docs/global/south-korea.md) | 🆕 新开 | F-1-D 数字游民签证转为正式签证，最长 3 年 |
 | 2026-09-15 | 🇱🇻 [拉脱维亚](docs/europe/latvia.md) | ⛔ 关闭 | 新《移民法》关闭买房居留和银行次级债居留 |
 | 2026-09-30 | 🇺🇸 [美国](docs/global/usa.md) | 🔄 变化 | 法院阻止执行 H-1B 10 万美元附加费；抽签改为按工资加权 |
-| 2026-11-02 | 🇬🇧 [英国](docs/europe/united-kingdom.md) | 🔺 收紧 | 永居定案：标准 10 年（高收入 3/5 年）；学签、毕业生签证、HPI 时间不再计入；十年长居路线关闭；2026-12 起写入规则 |
+| 2026-10-30 | 🇫🇷 [法国](docs/europe/france.md) | 🔄 变化 | 多数居留申请的法定决定期限由 4 个月缩至 90 天 |
+| 2026-11-02 | 🇬🇧 [英国](docs/europe/united-kingdom.md) | 🔄 变化 | 政府公布 Earned Settlement 框架，拟将标准永居年限设为 10 年；现行路线、实施日期与过渡规则见英国页 |
 | 2026-11-03 | 🇨🇦 [加拿大](docs/global/canada.md) | 🔄 变化 | Express Entry 新规生效：加拿大工作经验和高薪职业 offer 加分，offer 不再需要 LMIA |
+| 2026-11-09 | 🇨🇦 [加拿大](docs/global/canada.md) | 🆕 新开 | 公布常设乡村社区移民项目，2027-01-01 开放，接替原试点 |
+| 2026-11-17 | 🇨🇦 [加拿大](docs/global/canada.md) | 🔄 变化 | Express Entry 研究人员新规生效，调整教授及讲师报酬认定和研究人员定向类别资格 |
+| 2026-11-19 | 🇪🇸 [西班牙](docs/europe/spain.md) | 🔄 变化 | 公布 2027 年 SMI 为 EUR 1,286 × 14 薪；数字游民主申请人按年额折合约 EUR 3,001/月 |
+| 2026-11-20 | 🇩🇪 [德国](docs/europe/germany.md) | 🔄 变化 | 2027 年社保缴费基数获联邦参议院同意；按法定比例计算德国蓝卡年薪为 EUR 53,100，降低档 EUR 48,108.60 |
+| 2026-11-23 | 🇳🇿 [新西兰](docs/global/new-zealand.md) | 🆕 新开 | 短期毕业工签开放，符合条件的本地 Level 5–7 非学位毕业生可获最长 6 个月开放工签 |
+| 2026-11-30 | 🇬🇧 [英国](docs/europe/united-kingdom.md) | 🔺 收紧 | 学签生活费资金要求提高至伦敦 GBP 1,570/月、伦敦以外 GBP 1,203/月，最多按 9 个月 |
+| 2026-11-30 | 🇦🇺 [澳大利亚](docs/global/australia.md) | 🔄 变化 | SkillSelect 迁至 ImmiAccount，已递交的 EOI 继续有效，可按需导入 |
+| 2026-11-30 | 🇳🇿 [新西兰](docs/global/new-zealand.md) | 🔄 变化 | SMC 调整优先审理，达到 6 分不再自动优先；Green List Tier 1 仍优先 |
+| 2026-12-01 | 🇲🇾 [马来西亚](docs/global/malaysia.md) | 🔺 收紧 | DE Rantau 恢复新申请，科技类最低年收入升至 USD 36,000，符合条件可续至总计 4 年 |
+| 2026-12-01 | 🇨🇦 [加拿大](docs/global/canada.md) | 🔄 变化 | 公布 2027 年学签预计最多签发 403,000 份，含 150,000 份新入境学生学签 |
+| 2026-12-01 | 🇺🇸 [美国](docs/global/usa.md) | 🔄 变化 | 12 月中国大陆出生 EB-5 非预留表 A 前进至 2017-01-01，三类预留仍为 C |
+| 2026-12-02 | 🇩🇰 [丹麦](docs/europe/denmark.md) | 🆕 新开 | 确认集体协议工签与雇主认证均于 2027-01-01 开放，中国在列 |
+| 2027-01-01 | 🇸🇬 [新加坡](docs/global/singapore.md) | 🔄 变化 | 将实施新的 EP 新申请最低薪资，更新后的 COMPASS 紧缺职业清单同步适用于新申请和续签 |
 <!-- /AUTO -->
 
 ---
@@ -274,7 +290,7 @@ flowchart LR
 
 ### 在欧洲留学，毕业后能留下工作吗？
 
-多数国家给毕业生 6–36 个月找工作，例如德国 18 个月、芬兰 2 年、爱尔兰硕士 2 年。注意英国 2026 年 11 月定案：学签和毕业生签证的时间不再计入永居，2026 年 12 月起陆续写入规则。见 [留学 → 工作 → 移民](docs/routes/study-to-work.md)。
+多数国家给毕业生 6–36 个月找工作，例如德国 18 个月、芬兰 2 年、爱尔兰硕士 2 年。英国现行的十年长居和技术工签永居有各自的计时规则，Earned Settlement 框架的实施以正式规则为准。见 [留学 → 工作 → 移民](docs/routes/study-to-work.md)。
 
 ### 不工作、靠存款或退休金，可以去哪个国家？
 
@@ -323,7 +339,7 @@ python3 scripts/build_docs.py
 <details>
 <summary><b>📚 数据来源与致谢</b></summary>
 
-- **欧洲路线**：99 条来自 [LetsMigrate.org](https://letsmigrate.org/zh-hans/countries/) 的公开项目记录和指南（各附官方来源），由本项目改写并补充细节；另有 11 条 **RUN 补充路线**（西班牙非营利居留、葡萄牙 D7、德国机会卡和技术工人签证、希腊 FIP、意大利选择性居留、马耳他 GRP、爱沙尼亚创业签证、英国技术工作 / 全球人才 / HPI），来源逐条列在对应国家页。
+- **欧洲路线**：99 条来自 [LetsMigrate.org](https://letsmigrate.org/zh-hans/countries/) 的公开项目记录和指南（各附官方来源），由本项目改写并补充细节；另有 12 条 **RUN 补充路线**（西班牙非营利居留、葡萄牙 D7、德国机会卡和技术工人签证、希腊 FIP、意大利选择性居留、马耳他 GRP、爱沙尼亚创业签证、英国技术工作 / 全球人才 / HPI、丹麦集体协议工签），来源逐条列在对应国家页。
 - **生活与身份档案**：[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)（生活成本、房租、安全，2026 年中）、[Eurostat 平均工资](https://www.connexion-emploi.com/en/a/average-salary-in-europe-country-ranking)、[Tax Foundation](https://taxfoundation.org/data/all/eu/top-personal-income-tax-rates-europe/)（个税 2026）、[Henley Passport Index](https://statbase.org/datasets/indexes-and-ratings/henley-passport-index/)（2026）、各国移民局（永居、入籍、双重国籍）。
 - **留学转移民**：瑞典移民局、Study in Denmark、Migri 等官方页面及院校、机构的公开整理。
 - **主要移民地区（欧洲以外）**依据 2026-10 对各国政府网站及律所、机构公开资料的检索整理，核查深度低于欧洲篇。

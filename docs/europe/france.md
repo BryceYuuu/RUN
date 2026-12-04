@@ -21,7 +21,7 @@
 <tr><td width="33%" valign="top"><sub>💶 生活成本指数（纽约=100）</sub><br><b>66.9 ●●●○○</b></td><td width="33%" valign="top"><sub>🏠 房租指数（纽约=100）</sub><br><b>20.6 ●●●●○</b></td><td width="33%" valign="top"><sub>🛡️ 安全指数</sub><br><b>44.2 ●○○○○</b></td></tr>
 <tr><td width="33%" valign="top"><sub>💼 平均年薪（总额）</sub><br><b>EUR 43,356</b></td><td width="33%" valign="top"><sub>🧾 最高个税税率</sub><br><b>55.4%</b></td><td width="33%" valign="top"><sub>🛂 护照免签目的地</sub><br><b>185 个（中国 81）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>🏠 永居年限</sub><br><b>5 年（10 年居民卡）</b></td><td width="33%" valign="top"><sub>🎖️ 入籍年限</sub><br><b>5 年</b></td><td width="33%" valign="top"><sub>🔁 双重国籍</sub><br><b>✅ 可保留原国籍</b></td></tr>
-<tr><td width="33%" valign="top"><sub>🗣️ 语言要求</sub><br><b>法语 B1+</b></td><td width="33%" valign="top"><sub>✈️ 中国护照入境</sub><br><b>申根签证</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>🗣️ 语言要求</sub><br><b>法语 B2 + 公民考试</b></td><td width="33%" valign="top"><sub>✈️ 中国护照入境</sub><br><b>申根签证</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <sub>● 越多越好（成本/房租越低、安全越高）。数据：Numbeo 2026 年中、Eurostat、Tax Foundation 2026、Henley 2026；永居/入籍为常见规则，以官方为准。中国不承认双重国籍。[数据说明](README.md#profiles)</sub>
@@ -225,7 +225,7 @@ flowchart LR
 | **人才护照-欧盟蓝卡** | **EUR 59,373**（= 39,582 × 1.5） | 高资质岗位 + 学历或 5 年经验 |
 
 - **有效期**：员工类为合同期、最长 4 年；蓝卡最长 4 年（合同较短的为合同期 + 3 个月，2 年上限内）。
-- **审理**：多数人才卡省政府 4 个月不答复视为拒绝；蓝卡 90 天（已持其他欧盟国蓝卡 30 天）。
+- **审理**：2026-10-30 起，多数居留申请的法定决定期限由 4 个月缩至 **90 天**。蓝卡持有人若因雇主违规面临撤卡或拒绝续签，通常有 **6 个月**找新工作。见 [Service Public](https://www.service-public.gouv.fr/particuliers/actualites/A19128)。
 - **费用**：居留卡税费 EUR 350（印花税 50 + 税 300）。
 - **家属**：人才护照有专门的"人才-家庭"卡，配偶可工作——两条路线对家庭都友好；蓝卡多一个欧盟流动优势。
 - **流程**：雇主准备合同和公司材料 → 法国领馆签证（停留 <1 年发 VLS-TS 需入境后线上生效；≥1 年入境后线上申请居留卡）→ 省政府审核 → 缴税费领卡。
@@ -241,7 +241,7 @@ flowchart LR
 - 真实严肃的在法创业项目 + 投资 ≥ **EUR 30,000** + 硕士学历或 5 年可比经验，最长 4 年多年居留。
 
 ### 入籍
-- 一般需在法连续居住 5 年（在法国完成两年高等教育可缩短至 2 年），法语 B1（新规趋严，以 Service-Public 为准）。
+- 一般需在法连续居住 5 年（在法国完成两年高等教育可缩短至 2 年），通常需证明**法语 B2**并通过**公民考试**。见 [法语要求](https://www.service-public.gouv.fr/particuliers/vosdroits/F11926) · [公民考试](https://www.service-public.gouv.fr/particuliers/vosdroits/F39426)。
 
 ---
 

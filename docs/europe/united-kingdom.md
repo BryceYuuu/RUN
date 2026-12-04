@@ -6,21 +6,21 @@
 
 ![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E5%90%A6-8b949e) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E5%90%A6-8b949e) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-GBP%20%E8%8B%B1%E9%95%91-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-4-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--10--25-57606a)
 
-**永居 2026-11 定案改为标准 10 年；学签、毕业生签证不再计入**
+**技术工签五年永居、十年长居仍可申请；改革框架已公布**
 
 [🧑‍💻 技术工作签证（Skilled Worker）](#uk-skilled-worker) · [🧑‍💻 全球人才签证（Global Talent）](#uk-global-talent) · [🧑‍💻 高潜力人才签证（HPI）](#uk-hpi) · [💰 UK Tier 1 Investor Visa](#uk-tier-1-investor-visa) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
 </div>
 
 > [!TIP]
-> **一句话判断**：**非欧盟、非申根**，英语国家。**Tier 1 投资移民已于 2022-02-17 关闭**；现在主要靠**技术工作签证（Skilled Worker）**、**全球人才（Global Talent）**、**创新创业（Innovator Founder）**、**高潜力人才（HPI）**、**扩张签证（Scale-up）**。**2026-11-02 政府定案"挣来的永居"（Earned Settlement）**：标准永居年限从 5 年改为 **10 年**，高收入可缩短到 3 或 5 年；**学签、毕业生签证、HPI 的时间不再计入永居年限**，"十年长居"路线关闭。新规从 2026 年 12 月起陆续写入移民规则，2027 年内分批实施。
+> **一句话判断**：**非欧盟、非申根**，英语国家。主要工作路线包括技术工作签证（Skilled Worker）、全球人才（Global Talent）、创新创业（Innovator Founder）、高潜力人才（HPI）和扩张签证（Scale-up）。截至 2026-12-04，符合条件的 Skilled Worker 仍可走 **5 年永居**，符合条件的合法居留也仍可走 **10 年长居永居**。内政部已公布 Earned Settlement 改革框架，实施日期和过渡条款须查对应的移民规则修订。
 
 ## 🏙️ 生活与身份档案
 
 <table>
 <tr><td width="33%" valign="top"><sub>💶 生活成本指数（纽约=100）</sub><br><b>68.2 ●●●○○</b></td><td width="33%" valign="top"><sub>🏠 房租指数（纽约=100）</sub><br><b>30.1 ●●●○○</b></td><td width="33%" valign="top"><sub>🛡️ 安全指数</sub><br><b>51.8 ●●○○○</b></td></tr>
 <tr><td width="33%" valign="top"><sub>💼 平均年薪（总额）</sub><br><b>—</b></td><td width="33%" valign="top"><sub>🧾 最高个税税率</sub><br><b>45%</b></td><td width="33%" valign="top"><sub>🛂 护照免签目的地</sub><br><b>182 个（中国 81）</b></td></tr>
-<tr><td width="33%" valign="top"><sub>🏠 永居年限</sub><br><b>标准 10 年（高收入 3/5 年，2026-11 定案）</b></td><td width="33%" valign="top"><sub>🎖️ 入籍年限</sub><br><b>永居后 1 年</b></td><td width="33%" valign="top"><sub>🔁 双重国籍</sub><br><b>✅ 可保留原国籍</b></td></tr>
+<tr><td width="33%" valign="top"><sub>🏠 永居年限</sub><br><b>技术工签 5 年 / 长居 10 年（按路线）</b></td><td width="33%" valign="top"><sub>🎖️ 入籍年限</sub><br><b>永居后 1 年</b></td><td width="33%" valign="top"><sub>🔁 双重国籍</sub><br><b>✅ 可保留原国籍</b></td></tr>
 <tr><td width="33%" valign="top"><sub>🗣️ 语言要求</sub><br><b>英语 B1 + Life in UK</b></td><td width="33%" valign="top"><sub>✈️ 中国护照入境</sub><br><b>英国签证</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
@@ -49,7 +49,7 @@
 
 <table>
 <tr><td width="33%" valign="top"><sub>薪资</sub><br><b>≥ GBP 41,700/年或职业标准工资（取高者），时薪 ≥ GBP 17.13</b></td><td width="33%" valign="top"><sub>岗位</sub><br><b>RQF 6（学士级）以上；中等技能岗位需在紧缺清单</b></td><td width="33%" valign="top"><sub>英语</sub><br><b>B2（2026-01-08 起）</b></td></tr>
-<tr><td width="33%" valign="top"><sub>雇主</sub><br><b>持牌担保雇主</b></td><td width="33%" valign="top"><sub>永居（新规）</sub><br><b>标准 10 年；近 5 年有 3 年年薪 ≥ £50,271 为 5 年；≥ £125,141 为 3 年</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>雇主</sub><br><b>持牌担保雇主</b></td><td width="33%" valign="top"><sub>永居（现行）</sub><br><b>符合条件的签证累计 5 年，另有薪资和担保要求</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <table><tr>
@@ -82,13 +82,15 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 2026-11-02 定案的 Earned Settlement 将从 2026 年 12 月起陆续写入规则，按'作出永居决定当天'的规则审批
+> - Earned Settlement 框架已公布；具体生效和过渡规定以移民规则修订为准
 > - 2026-04 起按每个发薪期核查工资合规
 
-<details><summary>🔗 来源（2）</summary>
+<details><summary>🔗 来源（4）</summary>
 
 - [GOV.UK Skilled Worker visa](https://www.gov.uk/skilled-worker-visa)
 - [Kenton Solicitors: 2026 thresholds](https://kentonsolicitors.co.uk/skilled-worker-visa-2026-salary-changes/)
+- [GOV.UK：现行 Skilled Worker 永居](https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa)
+- [GOV.UK：Earned Settlement 政府回应](https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation)
 
 </details>
 
@@ -102,7 +104,7 @@ flowchart LR
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da) ![来源](https://img.shields.io/badge/%E6%9D%A5%E6%BA%90-RUN%20%E8%A1%A5%E5%85%85-e36209)
 
-> **科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主，最长 5 年；新规下属于'最高人才组'，3 年可申请永居。**
+> **科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主担保；现行永居资格按类别为 3 年或 5 年。**
 
 <table>
 <tr><td width="33%" valign="top"><sub>背书</sub><br><b>认可机构背书（2026-08 起 100 多家企业可为研究人员背书）</b></td><td width="33%" valign="top"><sub>雇主</sub><br><b>不需要</b></td><td width="33%" valign="top"><sub>期限</sub><br><b>最长 5 年</b></td></tr>
@@ -146,7 +148,7 @@ flowchart LR
 
 <table>
 <tr><td width="33%" valign="top"><sub>学历</sub><br><b>名单内大学近 5 年毕业</b></td><td width="33%" valign="top"><sub>期限</sub><br><b>2 年（博士 3 年），不可续</b></td><td width="33%" valign="top"><sub>名额</sub><br><b>每年 8,000（2025-11 起）</b></td></tr>
-<tr><td width="33%" valign="top"><sub>英语</sub><br><b>B2</b></td><td width="33%" valign="top"><sub>永居</sub><br><b>❌ 新规下 HPI 时间不计入永居年限</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>英语</sub><br><b>B2</b></td><td width="33%" valign="top"><sub>永居</sub><br><b>可转符合条件的永居路线；按十年长居申请时查该路线的计时规则</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <table><tr>
@@ -170,12 +172,13 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 转技术工作签证后才开始计算永居年限
+> - 转技术工签后，按 Skilled Worker 五年永居资格的签证类别核算；十年长居另有计时规定
 
-<details><summary>🔗 来源（2）</summary>
+<details><summary>🔗 来源（3）</summary>
 
 - [GOV.UK High Potential Individual visa](https://www.gov.uk/high-potential-individual-visa)
 - [Fragomen: UK widens HPI](https://www.fragomen.com/insights/uk-widens-access-to-the-high-potential-individual-visa-to-attract-the-worlds-top-graduate-talent-or-mobilityminute.html)
+- [GOV.UK：十年长居](https://www.gov.uk/long-residence/eligibility)
 
 </details>
 
@@ -214,50 +217,25 @@ flowchart LR
 
 ## 📖 深度解读
 
-### 永居（ILR）新规：Earned Settlement（2026-11-02 定案）
+### 永居（ILR）：现行路线与 Earned Settlement 改革
 
-> 来源：内政大臣 2026-11-02 议会声明，及政府回应《A Fairer Pathway to Settlement》（CP 1707，2026 年 11 月）。具体条文以后续发布的移民规则修订和官方指南为准。
-
-### 年限档位
-
-| 档位 | 条件 |
+| 路线或框架 | 条件与状态 |
 |---|---|
-| **3 年** | 最近 4 年中有 3 年收入 ≥ £125,141，或属于"最高人才组"（如全球人才签证） |
-| **5 年** | 最近 5 年中有 3 年收入 ≥ £50,271；或在指定公共服务岗位工作 5 年；或与英国有特定联系（如英国公民的配偶） |
-| **10 年（标准）** | 最近 7 年中有 5 年收入 ≥ £12,571，并满足全部基本要求 |
-| **20 年** | 违反移民规定、或近 5 年领取过公共福利 |
+| **Skilled Worker 五年永居** | 符合条件的签证累计 5 年，另须满足薪资、担保等条件。现行规则见 [GOV.UK](https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa) |
+| **十年长居（Long Residence）** | 符合条件的连续合法居留达 10 年。可计入的签证、离境和当前身份要求见 [GOV.UK](https://www.gov.uk/long-residence/eligibility) |
+| **Earned Settlement** | 政府公布的框架以 **10 年**为起点，并设较短及较长路径，按工作、收入、家庭联系和合规记录等条件区分。实施日期、可计入的签证和过渡安排以各项规则修订为准。见 [政府咨询回应](https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation) |
 
-### 所有人的基本要求
-- 英语 **B2**（永居英语要求 2027-03-26 起升到 B2）
-- 无犯罪记录、不欠政府债务
-- 至少 **3 年国民保险（NI）缴费**
-- 通过 Life in the UK 考试
-- 夫妻可合并收入：家庭门槛 **£25,142**（个人门槛的两倍）
+政府框架列出的较短路径包括 **3 年**（例如连续 3 年，或过去 4 年中有 3 年收入达到 GBP 125,141）和 **5 年**（例如过去 5 年中有 3 年收入达到 GBP 50,271）。公共服务岗位、家庭联系及过渡安排有单独条件，详见上表所列政府回应。
 
-### 哪些时间算、哪些不算
-| ✅ 计入永居年限 | ❌ 不再计入 |
-|---|---|
-| 技术工作、全球人才、扩张、创新创业、英国祖籍、国际体育人员等"核心路线" | **学生签证（Student）** |
-| 家庭类签证 | **毕业生签证（Graduate）、高潜力人才（HPI）** |
-| 部分保护类身份 | 访客、全球商务流动、临时工作、青年交流、季节工、海外家政工 |
-
-- **"十年长居"（Long Residence）路线关闭**：以前学签 + 毕业生签证 + 工签合法住满 10 年即可申请永居，以后不行了，只有在"通向永居的路线"上的时间才算。
-- 保护类身份的时间不能和工作、家庭类签证的时间合并计算。
-
-### 已在英国的人怎么办
-- 政府明确：**按"作出永居决定当天"的规则审批**，不是按入境时的规则；没有普遍的"老人老办法"。
-- 例外：2025 年 5 月移民白皮书发布前已入境或转入的**护理工作者**（年薪 £25,000、满足担保和就业条件）保留 5 年路径；部分 MAC 指定的医疗、教育公共服务岗位（如助理护士）也有类似安排。
-- 原咨询方案中低于 RQF 6 级岗位的 15 年路径已取消，并入 10 年标准路径。
-- 香港 BN(O)、英国军人海外成员、有英国联系者、Windrush 等历史路线持有人保留原有路径。
-
-### 时间表
-- **2026 年 12 月**起的移民规则修订开始陆续写入
-- **2027 年**内分批实施，之后发布详细指南
-- **2027-01-01**：毕业生签证缩短为 18 个月（博士 3 年）
-- **2027-03-26**：永居英语要求升到 B2
+部分现行永居路线已有独立的英语要求调整，将自 **2027-03-26**由 B1 提高到 B2。见 [HC 1691 说明](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1619-5-march-2026/explanatory-memorandum-to-the-statement-of-changes-in-the-immigration-rules-hc-1691-5-march-2026-accessible)。
 
 > [!IMPORTANT]
-> **对中国留学生的影响**：本科 + 硕士 + 毕业生签证的年数以后都不算永居年限，要从拿到技术工作签证等"核心路线"那天起算，标准要 10 年（年薪 £50,271 以上 5 年）。目前已满足"十年长居"条件的人，应在新规写入法规前尽快咨询持牌律师。
+> 学生签证、Graduate 或 HPI 能否计入，需要区分当前的 **Long Residence**、各工作签证自身的永居条件，以及将实施的改革框架。按准备申请的具体路线核对官方规则。
+
+### 学签与毕业后工作
+
+- **学生签证资金证明**：2026-11-30 起，通常须证明尚欠的课程费用及生活费，伦敦 **GBP 1,570/月**、伦敦以外 **GBP 1,203/月**，最多按 9 个月。适用条件和住宿押金抵扣见 [Appendix Student](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student#financial-requirement-for-a-student)。
+- **Graduate 毕业生签证**：2026-12-31 或之前递交，期限为 2 年；**2027-01-01 起递交为 18 个月**。博士仍为 3 年。见 [Graduate visa](https://www.gov.uk/graduate-visa)。
 
 ### 其他路线
 
@@ -271,8 +249,8 @@ flowchart LR
 - 2014 年后获批者最低投资 GBP 200 万。
 
 ### Innovator Founder 创新创业 / Scale-up 扩张签证
-- Innovator Founder：创新、可行、可扩展的商业计划，需背书机构认可；属于"核心路线"，时间计入永居。
-- Scale-up：为高速成长企业工作，同样计入永居。
+- Innovator Founder：创新、可行、可扩展的商业计划，需背书机构认可；符合条件可按该路线申请永居。
+- Scale-up：为高速成长企业工作；符合条件可按该路线申请永居。
 
 ---
 

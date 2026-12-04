@@ -669,8 +669,8 @@
      "持牌担保雇主"
     ],
     [
-     "永居（新规）",
-     "标准 10 年；近 5 年有 3 年年薪 ≥ £50,271 为 5 年；≥ £125,141 为 3 年"
+     "永居（现行）",
+     "符合条件的签证累计 5 年，另有薪资和担保要求"
     ]
    ],
    "fit": [
@@ -704,7 +704,7 @@
     "肺结核检测（中国申请人需要）"
    ],
    "tips": [
-    "2026-11-02 定案的 Earned Settlement 将从 2026 年 12 月起陆续写入规则，按'作出永居决定当天'的规则审批",
+    "Earned Settlement 框架已公布；具体生效和过渡规定以移民规则修订为准",
     "2026-04 起按每个发薪期核查工资合规"
    ],
    "sources": [
@@ -715,6 +715,14 @@
     [
      "Kenton Solicitors: 2026 thresholds",
      "https://kentonsolicitors.co.uk/skilled-worker-visa-2026-salary-changes/"
+    ],
+    [
+     "GOV.UK：现行 Skilled Worker 永居",
+     "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa"
+    ],
+    [
+     "GOV.UK：Earned Settlement 政府回应",
+     "https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation"
     ]
    ]
   },
@@ -722,7 +730,7 @@
    "id": "uk-global-talent",
    "name": "英国全球人才签证（Global Talent）",
    "type": "work",
-   "summary": "科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主，最长 5 年；新规下属于'最高人才组'，3 年可申请永居。",
+   "summary": "科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主担保；现行永居资格按类别为 3 年或 5 年。",
    "facts": [
     [
      "背书",
@@ -792,7 +800,7 @@
     ],
     [
      "永居",
-     "❌ 新规下 HPI 时间不计入永居年限"
+     "可转符合条件的永居路线；按十年长居申请时查该路线的计时规则"
     ]
    ],
    "fit": [
@@ -823,10 +831,78 @@
     [
      "Fragomen: UK widens HPI",
      "https://www.fragomen.com/insights/uk-widens-access-to-the-high-potential-individual-visa-to-attract-the-worlds-top-graduate-talent-or-mobilityminute.html"
+    ],
+    [
+     "GOV.UK：十年长居",
+     "https://www.gov.uk/long-residence/eligibility"
     ]
    ],
    "tips": [
-    "转技术工作签证后才开始计算永居年限"
+    "转技术工签后，按 Skilled Worker 五年永居资格的签证类别核算；十年长居另有计时规定"
+   ]
+  }
+ ],
+ "denmark": [
+  {
+   "id": "denmark-collective-agreement-scheme",
+   "name": "丹麦集体协议工签（Collective Agreement Scheme）",
+   "type": "work",
+   "status": "upcoming",
+   "verified": "2026-12-02",
+   "summary": "2027-01-01 起开放：中国等指定国家的申请人可凭通过专项认证的雇主提供的全职 offer 申请，岗位须受认可的集体协议覆盖。",
+   "facts": [
+    [
+     "开放日期",
+     "2027-01-01，同时开放企业认证及居留和工签申请"
+    ],
+    [
+     "最低年薪",
+     "DKK 322,000（2026 年基准；按申请时公布的金额）"
+    ],
+    [
+     "岗位",
+     "全职，适用计划认可且雇主受其约束的集体协议"
+    ],
+    [
+     "雇主",
+     "先取得 SIRI 的本计划认证"
+    ],
+    [
+     "国籍",
+     "16 个指定国家，中国在列"
+    ]
+   ],
+   "steps": [
+    [
+     "雇主核对集体协议与岗位",
+     "确认岗位受计划认可的集体协议覆盖"
+    ],
+    [
+     "雇主申请 SIRI 认证",
+     "2027-01-01 起可递交"
+    ],
+    [
+     "申请居留和工作许可",
+     "雇主获认证、拿到符合条件的全职 offer 后按 SIRI 指引递交"
+    ]
+   ],
+   "sources": [
+    [
+     "SIRI：集体协议工签",
+     "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027"
+    ],
+    [
+     "SIRI：2026-12-02 更新申请日期",
+     "https://nyidanmark.dk/en-GB/News-Front-Page/2026/11/Webinarer-Overenskomstordningen"
+    ],
+    [
+     "丹麦正式法令",
+     "https://www.retsinformation.dk/eli/lta/2026/765/pdf"
+    ],
+    [
+     "丹麦工业联合会：适用国家与条件",
+     "https://www.danskindustri.dk/vi-radgiver-dig/personale/udenlandsk-arbejdskraft/rekruttering-og-tilknytning/certificeringsordningen-international-arbejdskraft/"
+    ]
    ]
   }
  ]

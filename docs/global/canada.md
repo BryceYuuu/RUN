@@ -4,11 +4,11 @@
 
 # 🇨🇦 加拿大 · Canada
 
-![入籍](https://img.shields.io/badge/%E5%85%A5%E7%B1%8D-5%20%E5%B9%B4%E5%86%85%E4%BD%8F%E6%BB%A1%201%2C095%20%E5%A4%A9-0969da) ![双重国籍](https://img.shields.io/badge/%E5%8F%8C%E9%87%8D%E5%9B%BD%E7%B1%8D-%E5%85%81%E8%AE%B8%EF%BC%88%E4%B8%AD%E5%9B%BD%E4%B8%8D%E8%AE%A4%EF%BC%89-0969da) ![主通道](https://img.shields.io/badge/%E4%B8%BB%E9%80%9A%E9%81%93-Express%20Entry%EF%BC%882026--11--03%20%E6%96%B0%E8%A7%84%EF%BC%89-0969da) ![创业签证](https://img.shields.io/badge/%E5%88%9B%E4%B8%9A%E7%AD%BE%E8%AF%81-%E2%9B%94%202026--06--30%20%E6%9A%82%E5%81%9C-0969da)
+![入籍](https://img.shields.io/badge/%E5%85%A5%E7%B1%8D-5%20%E5%B9%B4%E5%86%85%E4%BD%8F%E6%BB%A1%201%2C095%20%E5%A4%A9-0969da) ![双重国籍](https://img.shields.io/badge/%E5%8F%8C%E9%87%8D%E5%9B%BD%E7%B1%8D-%E5%85%81%E8%AE%B8%EF%BC%88%E4%B8%AD%E5%9B%BD%E4%B8%8D%E8%AE%A4%EF%BC%89-0969da) ![主通道](https://img.shields.io/badge/%E4%B8%BB%E9%80%9A%E9%81%93-Express%20Entry%EF%BC%882026--11--03%20%E6%96%B0%E8%A7%84%EF%BC%89-0969da) ![2027 学签](https://img.shields.io/badge/2027%20%E5%AD%A6%E7%AD%BE-%E6%9C%80%E5%A4%9A%20403%2C000%20%E4%BB%BD%EF%BC%8C%E5%90%AB%E5%A2%83%E5%86%85%E7%BB%AD%E7%AD%BE-0969da) ![创业签证](https://img.shields.io/badge/%E5%88%9B%E4%B8%9A%E7%AD%BE%E8%AF%81-%E2%9B%94%202026--06--30%20%E6%9A%82%E5%81%9C-0969da)
 
 **积分制移民标杆；定向抽签为主，法语加分大；联邦创业签证已暂停**
 
-[🧑‍💻 Express Entry 快速通道](#ca-ee) · [🧑‍💻 省提名 PNP](#ca-pnp) · [🚀 联邦创业签证 SUV](#ca-suv) · [📖 深度解读](#deep)
+[🧑‍💻 Express Entry 快速通道](#ca-ee) · [🧑‍💻 省提名 PNP](#ca-pnp) · [🧑‍💻 乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) · [🚀 联邦创业签证 SUV](#ca-suv) · [📖 深度解读](#deep)
 
 </div>
 
@@ -19,7 +19,8 @@
 
 <table>
 <tr><td width="25%" valign="top"><sub>💶 生活成本指数（纽约=100）</sub><br><b>61.3 ●●●○○（中国 30.7）</b></td><td width="25%" valign="top"><sub>🏠 房租指数（纽约=100）</sub><br><b>29.1 ●●●●○（中国 9.5）</b></td><td width="25%" valign="top"><sub>🛡️ 安全指数</sub><br><b>54.4 ●●○○○（中国 77.0）</b></td><td width="25%" valign="top"><sub>🛂 护照免签目的地</sub><br><b>181 个（中国 81）</b></td></tr>
-<tr><td width="25%" valign="top"><sub>入籍</sub><br><b>5 年内住满 1,095 天</b></td><td width="25%" valign="top"><sub>双重国籍</sub><br><b>允许（中国不认）</b></td><td width="25%" valign="top"><sub>主通道</sub><br><b>Express Entry（2026-11-03 新规）</b></td><td width="25%" valign="top"><sub>创业签证</sub><br><b>⛔ 2026-06-30 暂停</b></td></tr>
+<tr><td width="25%" valign="top"><sub>入籍</sub><br><b>5 年内住满 1,095 天</b></td><td width="25%" valign="top"><sub>双重国籍</sub><br><b>允许（中国不认）</b></td><td width="25%" valign="top"><sub>主通道</sub><br><b>Express Entry（2026-11-03 新规）</b></td><td width="25%" valign="top"><sub>2027 学签</sub><br><b>最多 403,000 份，含境内续签</b></td></tr>
+<tr><td width="25%" valign="top"><sub>创业签证</sub><br><b>⛔ 2026-06-30 暂停</b></td><td width="25%" valign="top"></td><td width="25%" valign="top"></td><td width="25%" valign="top"></td></tr>
 </table>
 
 <sub>数据：Numbeo 2026 年中、Henley Passport Index 2026。● 越多越好。</sub>
@@ -30,6 +31,7 @@
 |---|---|---|:-:|
 | [Express Entry 快速通道](#ca-ee) | 🧑‍💻 技术工作 | CRS 打分池，按类别定期抽签，获邀后约 6 个月拿永居；2026-11-03 起加拿大工作经验和高薪职业 offer 可加更多分，offer 不再需要 LMIA。 | 🟢 开放 |
 | [省提名 PNP](#ca-pnp) | 🧑‍💻 技术工作 | 各省按需求提名，获提名后 Express Entry 加 600 分。 | 🟢 开放 |
+| [乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) | 🧑‍💻 技术工作 | 2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。 | 📅 即将开放 |
 | [联邦创业签证 SUV](#ca-suv) | 🚀 创业 | 2026-06-30 起完全暂停，新的企业家试点规则尚未公布。 | ⛔ 已关闭 |
 
 ---
@@ -43,7 +45,7 @@
 > **CRS 打分池，按类别定期抽签，获邀后约 6 个月拿永居；2026-11-03 起加拿大工作经验和高薪职业 offer 可加更多分，offer 不再需要 LMIA。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>2026-11-03 新规</sub><br><b>加拿大工作经验或高薪职业 offer（如工程师、电工）加分更多</b></td><td width="33%" valign="top"><sub>工作 offer</sub><br><b>不再需要 LMIA，由 IRCC 直接审核真实性</b></td><td width="33%" valign="top"><sub>已在池中</sub><br><b>分数自动重算，重算期间抽签暂停</b></td></tr>
+<tr><td width="33%" valign="top"><sub>2026-11-03 新规</sub><br><b>加拿大工作经验或高薪职业 offer（如工程师、电工）加分更多</b></td><td width="33%" valign="top"><sub>工作 offer</sub><br><b>不再需要 LMIA，由 IRCC 直接审核真实性</b></td><td width="33%" valign="top"><sub>2026-11-17 研究人员</sub><br><b>NOC 41200 可按规则计入津贴或资助；NOC 41201 工作经验退出研究人员定向类别</b></td></tr>
 <tr><td width="33%" valign="top"><sub>CEC 分数线</sub><br><b>2026 年约 507–523</b></td><td width="33%" valign="top"><sub>法语类</sub><br><b>382–420</b></td><td width="33%" valign="top"><sub>医疗类</sub><br><b>467–475</b></td></tr>
 <tr><td width="33%" valign="top"><sub>省提名加分</sub><br><b>+600</b></td><td width="33%" valign="top"><sub>2026 至 10 月</sub><br><b>已发 13.5 万份邀请</b></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -110,6 +112,22 @@ flowchart LR
 
 ---
 
+<a id="ca-rural-immigration"></a>
+
+## 🧑‍💻 乡村社区移民项目（Rural Community Immigration Program）
+
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%8D%B3%E5%B0%86%E5%BC%80%E6%94%BE-0969da)
+
+> **2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。**
+
+<table>
+<tr><td width="33%" valign="top"><sub>申请条件</sub><br><b>指定雇主工作 offer + 参与社区推荐，另有语言、学历等要求</b></td><td width="33%" valign="top"><sub>旧试点过渡</sub><br><b>社区推荐日期在 2026-12-31 或之前，可在推荐到期前递交旧试点申请</b></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<sub>[↑ 回到顶部](#top)</sub>
+
+---
+
 <a id="ca-suv"></a>
 
 ## 🚀 联邦创业签证 SUV
@@ -145,9 +163,15 @@ flowchart LR
 | 联邦自雇移民 | — | 暂停中 |
 | 省企业家类别 | BC、阿尔伯塔、曼尼托巴、新斯科舍、魁北克（需法语）仍开放 | 投资和经营要求各省不同 |
 
-- **2026–2028 移民水平计划**持续提高法语移民比例（2028 年目标 10.5%）。
+- [**2027–2029 移民水平计划**](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html)把每年永久居民总体目标定为 38 万。
 - 法语好是目前进入 Express Entry 最有效的加分项。
-- **2026-11-03 起 CRS 打分新规生效**：加拿大工作经验、高薪职业（如工程师、电工）的工作 offer 可获得更多分数；工作 offer 不再需要 LMIA，由 IRCC 直接审核；池中候选人分数自动重算，重算期间抽签暂停。
+- **2026-11-03 起 CRS 打分新规生效**：加拿大工作经验、高薪职业（如工程师、电工）的工作 offer 可获得更多分数；工作 offer 不再需要 LMIA，由 IRCC 直接审核，适用条件见 IRCC 指引。
+
+### 留学、学术与乡村移民更新
+
+- **学签**：IRCC 于 2026-12-01 公布 2027 年预计签发最多 **403,000 份**，其中 **150,000 份为新入境学生**、253,000 份为境内续签。公立指定院校的硕博学位学生继续免省或地区证明信（PAL/TAL）。[IRCC 学签配额](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
+- **Express Entry 研究人员**：2026-11-17 起，大学教授及讲师（NOC 41200）可按规则计入由加拿大机构用津贴、研究资助等形式支付报酬的在加工作经验或工作 offer。高等教育教学及研究助理（NOC 41201）的经验不再适用于「有加拿大工作经验的研究人员」定向类别。[IRCC 新规](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+- **乡村永居**：常设 Rural Community Immigration Program 于 **2027-01-01**开放，申请需有指定雇主的工作 offer 和社区推荐。旧试点在同日关闭，持 2026-12-31 或之前签发的社区推荐者，应在推荐到期前递交。[常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html) · [试点过渡安排](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
 
 ### 入籍
 
@@ -160,6 +184,9 @@ flowchart LR
 ## 🔗 官方入口
 
 - [IRCC Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html)
+- [IRCC：Express Entry 规则变更](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+- [IRCC：2027 学签配额](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
+- [IRCC：乡村永居常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html)
 
 <div align="center">
 

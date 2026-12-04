@@ -44,7 +44,7 @@
 
 <table>
 <tr><td width="33%" valign="top"><sub>门槛</sub><br><b>≥65 分，实际常 75–85+</b></td><td width="33%" valign="top"><sub>年龄</sub><br><b>45 岁以下</b></td><td width="33%" valign="top"><sub>职业</sub><br><b>MLTSSL 清单</b></td></tr>
-<tr><td width="33%" valign="top"><sub>名额</sub><br><b>2026–27 年度 21,090</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>主申请人 AUD 6,135</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>名额</sub><br><b>2026–27 年度 21,090</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>主申请人 AUD 6,135</b></td><td width="33%" valign="top"><sub>已有 EOI</sub><br><b>已递交的 EOI 仍有效，可导入新门户管理</b></td></tr>
 </table>
 
 ### 🗺️ 申请流程
@@ -60,7 +60,7 @@ flowchart LR
 
 1. **职业评估**
 2. **英语考试**
-3. **递交 EOI**
+3. **递交 EOI** — 2026-11-30 起通过 ImmiAccount 使用 SkillSelect
 4. **获邀后 60 天内递交**
 
 <sub>[↑ 回到顶部](#top)</sub>
@@ -137,6 +137,10 @@ flowchart LR
 - 雇主须支付"CSIT 与市场工资中的较高者"。
 - 2025 年起投资移民（188/888 商业创新与投资类）已关闭新申请。
 
+### SkillSelect 申请入口
+
+- **2026-11-30 起**，通过 **ImmiAccount** 在新 SkillSelect 递交和管理 EOI。已递交的 EOI 继续有效并参与邀请，可按需导入 ImmiAccount 管理。未递交的草稿须重新创建。见 [Home Affairs 操作指引](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)。
+
 ### 入籍
 
 - 一般需在澳居住 4 年（其中永居身份 1 年），允许双重国籍。
@@ -148,6 +152,7 @@ flowchart LR
 ## 🔗 官方入口
 
 - [Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing)
+- [Home Affairs：通过 ImmiAccount 使用 SkillSelect](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)
 
 <div align="center">
 

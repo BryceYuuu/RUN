@@ -51,7 +51,7 @@
 | 🇫🇮 芬兰 | [芬兰欧盟蓝卡](../europe/finland.md#finland-eu-blue-card) | 与专家许可同门槛（3,937 欧），多一个欧盟流动和 P-EU 累计优势。 | EUR 3,937/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇫🇮 芬兰 | [芬兰专家居留许可](../europe/finland.md#finland-specialist-residence-permit) | 芬兰专家许可：月薪 3,937 欧，学历要求灵活，快速通道 2 周。 | EUR 3,937/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇧 英国 | [英国技术工作签证（Skilled Worker）](../europe/united-kingdom.md#uk-skilled-worker) | 英国最主流的工作移民路线：持牌雇主担保、学士级岗位、年薪 41,700 英镑起。 | GBP 41,700/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇩🇪 德国 | [德国欧盟蓝卡](../europe/germany.md#germany-eu-blue-card) | 欧洲最主流的技术移民路线：年薪 5.07 万欧（紧缺职业 4.59 万），IT 无学历也能办，最快 21 个月永居。 | EUR 50,700/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇩🇪 德国 | [德国欧盟蓝卡](../europe/germany.md#germany-eu-blue-card) | 标准税前年薪门槛 2026 年为 5.07 万欧，2027 年为 5.31 万欧；紧缺职业、应届生和部分 IT 人员适用较低档。 | EUR 50,700/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇦🇹 奥地利 | [奥地利欧盟蓝卡](../europe/austria.md#austria-eu-blue-card) | 奥地利蓝卡：年薪 55,678 欧、无积分，21 个月后也可转 Plus 卡。 | EUR 55,678/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇸🇪 瑞典 | [瑞典欧盟蓝卡](../europe/sweden.md#sweden-eu-blue-card) | 瑞典蓝卡月薪 SEK 53,625，有效期 9 个月至 4 年。 | SEK 53,625/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇫🇷 法国 | [法国 EU Blue Card](../europe/france.md#france-eu-blue-card) | 人才护照-欧盟蓝卡：年薪 59,373 欧，高资质岗位，可欧盟流动。 | EUR 59,373/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
@@ -76,8 +76,9 @@
 | 🇸🇮 斯洛文尼亚 | [斯洛文尼亚单一居留和工作许可](../europe/slovenia.md#slovenia-single-residence-and-work-permit) | 普通单一居留和工作许可，换工作须事先书面批准。 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇩🇪 德国 | [德国机会卡（Chancenkarte）](../europe/germany.md#germany-opportunity-card) | 没有 offer 也能先去德国找工作：积分 ≥6 分，最长 1 年，期间可兼职每周 20 小时。 | — | ⚠️ 需核查 | ⏳ 偏临时 | 🟢 开放 |
 | 🇩🇪 德国 | [德国技术工人签证（§18a / §18b）](../europe/germany.md#germany-skilled-worker-18a-18b) | 有德国 offer 但达不到蓝卡薪资时的主要选择；45 岁以下没有固定薪资门槛，3 年可永居。 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇬🇧 英国 | [英国全球人才签证（Global Talent）](../europe/united-kingdom.md#uk-global-talent) | 科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主，最长 5 年；新规下属于'最高人才组'，3 年可申请永居。 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇬🇧 英国 | [英国全球人才签证（Global Talent）](../europe/united-kingdom.md#uk-global-talent) | 科研、数字技术、艺术、设计等领域顶尖或潜力人才，无需雇主担保；现行永居资格按类别为 3 年或 5 年。 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇧 英国 | [英国高潜力人才签证（HPI）](../europe/united-kingdom.md#uk-hpi) | 全球前约 100 名大学近 5 年毕业生可直接申请 2 年开放工作签证，无需 offer。 | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
+| 🇩🇰 丹麦 | [丹麦集体协议工签（Collective Agreement Scheme）](../europe/denmark.md#denmark-collective-agreement-scheme) | 2027-01-01 起开放：中国等指定国家的申请人可凭通过专项认证的雇主提供的全职 offer 申请，岗位须受认可的集体协议覆盖。 | DKK 322,000/年（2026 年基准） | ⚠️ 需核查 | ✅ 可能 | 📅 即将开放 |
 <!-- /AUTO -->
 
 ## 欧盟蓝卡薪资门槛排行（2026，按折合欧元月薪从低到高）
@@ -99,7 +100,7 @@
 | 🇱🇹 立陶宛 | 约 EUR 3,615/月 | 3,615 | 紧缺职业 EUR 2,894 |
 | 🇨🇾 塞浦路斯 | EUR 43,632/年 | 3,636 | 仅限 ICT、药企研发、海事 |
 | 🇫🇮 芬兰 | EUR 3,937/月 | 3,937 | 与专家许可相同，快速通道 2 周 |
-| 🇩🇪 德国 | EUR 50,700/年 | 4,225 | 紧缺/应届/IT 无学历 EUR 45,934.20 |
+| 🇩🇪 德国 | EUR 50,700/年 | 4,225 | 紧缺/应届/IT 无学历 EUR 45,934.20；2027 年标准 EUR 53,100，降低档 EUR 48,108.60 |
 | 🇦🇹 奥地利 | EUR 55,678/年 | 4,640 | 红白红卡积分制可替代 |
 | 🇸🇪 瑞典 | SEK 53,625/月 | 4,700 | 普通许可 SEK 34,470/月 |
 | 🇧🇪 比利时 | 布鲁塞尔 EUR 4,748/月；弗拉芒 63,586/年；瓦隆 68,815/年 | 4,748–5,735 | 按大区 |
@@ -114,8 +115,9 @@
 | 国家 | 替代路线 | 门槛 |
 |---|---|---|
 | 🇮🇪 爱尔兰 | Critical Skills Employment Permit | EUR 40,904/年（列名职业），2 年后转 Stamp 4 |
-| 🇩🇰 丹麦 | Pay Limit Scheme / 正面清单 / Fast-track | DKK 552,000/年 |
-| 🇬🇧 英国 | Skilled Worker | 年薪 ≥ GBP 41,700；永居 2026-11 定案为标准 10 年（≥ £50,271 为 5 年） |
+| 🇩🇰 丹麦 | Pay Limit Scheme / 正面清单 / Fast-track | Pay Limit 为 DKK 552,000/年（2026） |
+| 🇩🇰 丹麦 | [集体协议工签](../europe/denmark.md#denmark-collective-agreement-scheme) | 2027-01-01 起，中国在列；雇主须认证，DKK 322,000/年为 2026 年基准 |
+| 🇬🇧 英国 | Skilled Worker | 年薪 ≥ GBP 41,700；现行符合条件可走五年永居；Earned Settlement 实施以正式规则为准 |
 | 🇨🇭 瑞士 | 配额制工作许可 | 雇主主导，第三国国民门槛高 |
 | 🇳🇴 挪威 | Skilled worker 许可 | 需挪威雇主 offer |
 

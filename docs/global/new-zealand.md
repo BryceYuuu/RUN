@@ -8,7 +8,7 @@
 
 **SMC 6 分制技术移民；投资移民 NZD 500 万起**
 
-[🧑‍💻 技术移民 SMC](#nz-smc) · [💰 Active Investor Plus 投资移民](#nz-aip) · [📖 深度解读](#deep)
+[🧑‍💻 技术移民 SMC](#nz-smc) · [🧑‍💻 短期毕业工签（Short-Term Graduate Work Visa）](#nz-short-term-graduate-work) · [💰 Active Investor Plus 投资移民](#nz-aip) · [📖 深度解读](#deep)
 
 </div>
 
@@ -29,6 +29,7 @@
 | 路线 | 类型 | 一句话 | 状态 |
 |---|---|---|:-:|
 | [技术移民 SMC](#nz-smc) | 🧑‍💻 技术工作 | 认证雇主 offer + 6 分，学历、职业注册或收入给分，可用新西兰工作经验补。 | 🟢 开放 |
+| [短期毕业工签（Short-Term Graduate Work Visa）](#nz-short-term-graduate-work) | 🧑‍💻 技术工作 | 2026-11-23 起开放，符合条件的本地非学位毕业生可申请最长 6 个月开放工签。 | 🟢 开放 |
 | [Active Investor Plus 投资移民](#nz-aip) | 💰 投资居留 | 增长类 500 万投资 3 年、在新住 21 天即可永居。 | 🟢 开放 |
 
 ---
@@ -43,7 +44,24 @@
 
 <table>
 <tr><td width="33%" valign="top"><sub>年龄</sub><br><b>≤55 岁</b></td><td width="33%" valign="top"><sub>打分</sub><br><b>学历/注册/收入 3–6 分 + 新西兰经验 1–3 分</b></td><td width="33%" valign="top"><sub>收入 3 倍门槛</sub><br><b>直接 6 分</b></td></tr>
-<tr><td width="33%" valign="top"><sub>费用</sub><br><b>NZD 6,450</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>费用</sub><br><b>NZD 6,450</b></td><td width="33%" valign="top"><sub>2026-11-30 起审理顺序</sub><br><b>6 分申请不再自动获优先；Green List Tier 1 职业仍优先</b></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<sub>[↑ 回到顶部](#top)</sub>
+
+---
+
+<a id="nz-short-term-graduate-work"></a>
+
+## 🧑‍💻 短期毕业工签（Short-Term Graduate Work Visa）
+
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f)
+
+> **2026-11-23 起开放，符合条件的本地非学位毕业生可申请最长 6 个月开放工签。**
+
+<table>
+<tr><td width="33%" valign="top"><sub>学历</sub><br><b>本地 Level 5–7 非学位资格，全日制至少 24 周，无法申请常规毕业工签</b></td><td width="33%" valign="top"><sub>申请期限</sub><br><b>相关学签到期后 3 个月内</b></td><td width="33%" valign="top"><sub>生活资金</sub><br><b>NZD 5,000</b></td></tr>
+<tr><td width="33%" valign="top"><sub>有效期</sub><br><b>最长 6 个月，不可续</b></td><td width="33%" valign="top"><sub>家属</sub><br><b>可另行申请访客签证</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <sub>[↑ 回到顶部](#top)</sub>
@@ -76,10 +94,16 @@
 | 路线 | 要点 |
 |---|---|
 | **技术移民 SMC（Skilled Migrant Category）** | 55 岁以下 + 认证雇主的工作 offer + 英语（如雅思 6.5）；6 分制：学历、职业注册或收入给 3–6 分，不足可用新西兰工作经验补（1 年 1 分，2 年 3 分）；收入达门槛 3 倍可直接 6 分；申请费 NZD 6,450。2026-08 推出新路径和职业清单 |
+| **短期毕业工签** | 2026-11-23 起开放，最长 **6 个月**开放工签；适用于符合条件的本地 Level 5–7 非学位毕业生，可衔接认证雇主工签 |
 | 绿色清单（Green List） | 紧缺职业可直通或工作 2 年后申请居留 |
 | **Active Investor Plus 投资移民** | 增长类 ≥ **NZD 500 万**（持有 3 年，在新最少 21 天）；平衡类 ≥ NZD 1,000 万（5 年，105 天）；2025-04 起取消英语要求；政府费用 NZD 27,470 起 |
 | Parent Boost 父母签证 | 2025-09 开放，5 年多次入境，可再续 5 年，**不通居留** |
 | 父母退休居留 | 投资 NZD 100 万 × 4 年 + 生活资金和收入要求 |
+
+### 毕业后工签与技术移民进度
+
+- **短期毕业工签**：须在新西兰全日制读满至少 24 周、符合本地 Level 5–7 非学位资格且无法申请常规 Post-Study Work Visa。应在相关学签到期后 3 个月内递交，需有 NZD 5,000 生活资金。签证最长 6 个月，不能续签；家属可另办访客签证。见 [签证条件](https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/) · [实际开放日期](https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/)。
+- **SMC 优先审理**：2026-11-30 起，凭学历、职业注册或达到工资中位数 3 倍直接拿 6 分的申请不再因此优先审理。Green List Tier 1 职业仍获优先。同一职业等相似案件可成批审理。[移民局公告](https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/)
 
 ### 官方入口
 
@@ -88,6 +112,8 @@
 ## 🔗 官方入口
 
 - [Immigration NZ](https://www.immigration.govt.nz/)
+- [Immigration NZ：短期毕业工签](https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/)
+- [Immigration NZ：SMC 优先审理](https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/)
 
 <div align="center">
 

@@ -22,6 +22,7 @@ country,country_slug,programme,route_type,status,family,pr,threshold,income_eur_
 捷克,czechia,捷克 Employee Card,work,open,支持家庭成员,可能通向永居,"CZK 22,400 monthly",896,2026-10-26,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/czechia-employee-card-zh/
 捷克,czechia,捷克欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"CZK 73,823 monthly",2953,2026-10-26,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/czechia-eu-blue-card-zh/
 丹麦,denmark,丹麦 Pay Limit Scheme,work,open,支持家庭成员,可能通向永居,"DKK 552,000 annual",6164,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/denmark-pay-limit-scheme-zh/
+丹麦,denmark,丹麦集体协议工签（Collective Agreement Scheme）,work,upcoming,家庭规则需核查,可能通向永居,"DKK 322,000/年（2026 年基准）",,2026-12-02,RUN,https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027
 丹麦,denmark,丹麦 Startup Denmark 替代路线,startup,open,支持家庭成员,可能通向永居,,,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/denmark-startup-denmark-zh/
 爱沙尼亚,estonia,爱沙尼亚数字游民签证,digital-nomad,open,支持家庭成员,通常偏临时,"EUR 3,960 monthly",3960,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/estonia-digital-nomad-visa-zh/
 爱沙尼亚,estonia,爱沙尼亚欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"EUR 3,138 monthly",3138,2026-10-26,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/estonia-eu-blue-card-zh/
@@ -33,7 +34,7 @@ country,country_slug,programme,route_type,status,family,pr,threshold,income_eur_
 法国,france,法国 EU Blue Card,work,open,支持家庭成员,可能通向永居,"EUR 59,373 annual",4948,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/france-eu-blue-card-zh/
 法国,france,法国 Talent Qualified Employee,work,open,支持家庭成员,可能通向永居,"EUR 39,582 annual",3298,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/france-talent-qualified-employee-zh/
 法国,france,法国创业者 / 自由职业签证替代路线,self-employed,open,家庭规则需核查,可能通向永居,"EUR 1,867.02 monthly",1867,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/france-entrepreneur-profession-liberale-visa-zh/
-德国,germany,德国欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"EUR 50,700 annual",4225,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/germany-eu-blue-card-zh/
+德国,germany,德国欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"EUR 50,700 annual",4225,2026-12-04,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/germany-eu-blue-card-zh/
 德国,germany,德国机会卡（Chancenkarte）,work,open,家庭规则需核查,通常偏临时,,,2026-10,RUN,https://www.make-it-in-germany.com/en/visa-residence/types/job-search-opportunity-card
 德国,germany,德国技术工人签证（§18a / §18b）,work,open,支持家庭成员,可能通向永居,,,2026-10,RUN,https://www.mth-partner.de/en/residence-permit-for-skilled-workers-after-18a-residence-permit-for-skilled-workers-with-vocational-training-and-18b-residence-permit-for-skilled-workers-with-academic-training/
 德国,germany,德国自由职业和自雇签证替代路线,self-employed,open,支持家庭成员,可能通向永居,,,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/germany-freelance-self-employment-visa-zh/
@@ -97,7 +98,7 @@ country,country_slug,programme,route_type,status,family,pr,threshold,income_eur_
 斯洛文尼亚,slovenia,斯洛文尼亚数字游民许可,digital-nomad,open,支持家庭成员,通常偏临时,,,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/slovenia-digital-nomad-permit-zh/
 斯洛文尼亚,slovenia,斯洛文尼亚欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"EUR 2,536.03 monthly",2536,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/slovenia-eu-blue-card-zh/
 斯洛文尼亚,slovenia,斯洛文尼亚单一居留和工作许可,work,open,支持家庭成员,可能通向永居,,,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/slovenia-single-residence-and-work-permit-zh/
-西班牙,spain,西班牙数字游民签证,digital-nomad,open,支持家庭成员,可能通向永居,"EUR 2,442 monthly",2442,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/
+西班牙,spain,西班牙数字游民签证,digital-nomad,open,支持家庭成员,可能通向永居,"EUR 2,442 monthly",2442,2026-12-04,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/
 西班牙,spain,西班牙非营利居留（No Lucrativa / NLV）,passive,open,支持家庭成员,可能通向永居,"EUR 2,400 monthly",2400,2026-10,RUN,https://www.costaluzlawyers.com/resources/iprem-non-lucrative-visa-2026/
 西班牙,spain,西班牙 Golden Visa,residence-by-investment,closed,,,,,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/spain-golden-visa-zh/
 瑞典,sweden,瑞典欧盟蓝卡,work,open,支持家庭成员,可能通向永居,"SEK 53,625 monthly",4719,2026-10-25,LetsMigrate,https://letsmigrate.org/zh-hans/programmes/sweden-eu-blue-card-zh/

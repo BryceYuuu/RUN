@@ -128,12 +128,20 @@
   "text": "法院阻止执行 H-1B 10 万美元附加费；抽签改为按工资加权"
  },
  {
+  "date": "2026-10-30",
+  "flag": "🇫🇷",
+  "country": "法国",
+  "slug": "france",
+  "kind": "info",
+  "text": "多数居留申请的法定决定期限由 4 个月缩至 90 天"
+ },
+ {
   "date": "2026-11-02",
   "flag": "🇬🇧",
   "country": "英国",
   "slug": "united-kingdom",
-  "kind": "tighter",
-  "text": "永居定案：标准 10 年（高收入 3/5 年）；学签、毕业生签证、HPI 时间不再计入；十年长居路线关闭；2026-12 起写入规则"
+  "kind": "info",
+  "text": "政府公布 Earned Settlement 框架，拟将标准永居年限设为 10 年；现行路线、实施日期与过渡规则见英国页"
  },
  {
   "date": "2026-11-03",
@@ -142,5 +150,109 @@
   "global": "canada",
   "kind": "info",
   "text": "Express Entry 新规生效：加拿大工作经验和高薪职业 offer 加分，offer 不再需要 LMIA"
+ },
+ {
+  "date": "2026-11-09",
+  "flag": "🇨🇦",
+  "country": "加拿大",
+  "global": "canada",
+  "kind": "new",
+  "text": "公布常设乡村社区移民项目，2027-01-01 开放，接替原试点"
+ },
+ {
+  "date": "2026-11-17",
+  "flag": "🇨🇦",
+  "country": "加拿大",
+  "global": "canada",
+  "kind": "info",
+  "text": "Express Entry 研究人员新规生效，调整教授及讲师报酬认定和研究人员定向类别资格"
+ },
+ {
+  "date": "2026-11-19",
+  "flag": "🇪🇸",
+  "country": "西班牙",
+  "slug": "spain",
+  "kind": "info",
+  "text": "公布 2027 年 SMI 为 EUR 1,286 × 14 薪；数字游民主申请人按年额折合约 EUR 3,001/月"
+ },
+ {
+  "date": "2026-11-20",
+  "flag": "🇩🇪",
+  "country": "德国",
+  "slug": "germany",
+  "kind": "info",
+  "text": "2027 年社保缴费基数获联邦参议院同意；按法定比例计算德国蓝卡年薪为 EUR 53,100，降低档 EUR 48,108.60"
+ },
+ {
+  "date": "2026-11-23",
+  "flag": "🇳🇿",
+  "country": "新西兰",
+  "global": "new-zealand",
+  "kind": "new",
+  "text": "短期毕业工签开放，符合条件的本地 Level 5–7 非学位毕业生可获最长 6 个月开放工签"
+ },
+ {
+  "date": "2026-11-30",
+  "flag": "🇬🇧",
+  "country": "英国",
+  "slug": "united-kingdom",
+  "kind": "tighter",
+  "text": "学签生活费资金要求提高至伦敦 GBP 1,570/月、伦敦以外 GBP 1,203/月，最多按 9 个月"
+ },
+ {
+  "date": "2026-11-30",
+  "flag": "🇦🇺",
+  "country": "澳大利亚",
+  "global": "australia",
+  "kind": "info",
+  "text": "SkillSelect 迁至 ImmiAccount，已递交的 EOI 继续有效，可按需导入"
+ },
+ {
+  "date": "2026-11-30",
+  "flag": "🇳🇿",
+  "country": "新西兰",
+  "global": "new-zealand",
+  "kind": "info",
+  "text": "SMC 调整优先审理，达到 6 分不再自动优先；Green List Tier 1 仍优先"
+ },
+ {
+  "date": "2026-12-01",
+  "flag": "🇲🇾",
+  "country": "马来西亚",
+  "global": "malaysia",
+  "kind": "tighter",
+  "text": "DE Rantau 恢复新申请，科技类最低年收入升至 USD 36,000，符合条件可续至总计 4 年"
+ },
+ {
+  "date": "2026-12-01",
+  "flag": "🇨🇦",
+  "country": "加拿大",
+  "global": "canada",
+  "kind": "info",
+  "text": "公布 2027 年学签预计最多签发 403,000 份，含 150,000 份新入境学生学签"
+ },
+ {
+  "date": "2026-12-01",
+  "flag": "🇺🇸",
+  "country": "美国",
+  "global": "usa",
+  "kind": "info",
+  "text": "12 月中国大陆出生 EB-5 非预留表 A 前进至 2017-01-01，三类预留仍为 C"
+ },
+ {
+  "date": "2026-12-02",
+  "flag": "🇩🇰",
+  "country": "丹麦",
+  "slug": "denmark",
+  "kind": "new",
+  "text": "确认集体协议工签与雇主认证均于 2027-01-01 开放，中国在列"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇸🇬",
+  "country": "新加坡",
+  "global": "singapore",
+  "kind": "info",
+  "text": "将实施新的 EP 新申请最低薪资，更新后的 COMPASS 紧缺职业清单同步适用于新申请和续签"
  }
 ]

@@ -18,6 +18,10 @@
 - 雇主须支付"CSIT 与市场工资中的较高者"。
 - 2025 年起投资移民（188/888 商业创新与投资类）已关闭新申请。
 
+## SkillSelect 申请入口
+
+- **2026-11-30 起**，通过 **ImmiAccount** 在新 SkillSelect 递交和管理 EOI。已递交的 EOI 继续有效并参与邀请，可按需导入 ImmiAccount 管理。未递交的草稿须重新创建。见 [Home Affairs 操作指引](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)。
+
 ## 入籍
 
 - 一般需在澳居住 4 年（其中永居身份 1 年），允许双重国籍。

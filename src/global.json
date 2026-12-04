@@ -93,11 +93,11 @@
     "facts": [
      [
       "EB-1A 中国排期",
-      "FAD 2023-08-01（2026-11）"
+      "表 A 2023-08-01（2026-12）"
      ],
      [
       "EB-2 中国排期",
-      "FAD 2021-10-01；递交日期 2023-01-01"
+      "表 A 2021-10-01；表 B 2023-01-01（2026-12）"
      ],
      [
       "雇主",
@@ -141,7 +141,7 @@
     "id": "us-eb5",
     "name": "EB-5 投资移民",
     "type": "residence-by-investment",
-    "summary": "投资 80 万美元（TEA 区域）直接申请绿卡，乡村预留名额可绕开中国排期。",
+    "summary": "符合条件的投资者可申请条件绿卡。2026 年 12 月，中国大陆出生申请人的三类预留名额均为 C。",
     "facts": [
      [
       "TEA 区域",
@@ -157,11 +157,15 @@
      ],
      [
       "2027-01-01",
-      "按通胀上调（预计 TEA 约 90 万以上）"
+      "最低投资额按通胀调整；届时以 USCIS 公布的金额为准"
      ],
      [
       "结果",
       "条件绿卡 → 正式绿卡"
+     ],
+     [
+      "中国大陆出生表 A（2026-12）",
+      "非预留 2017-01-01；乡村、高失业区、基础设施预留均为 C"
      ]
     ],
     "fit": [
@@ -205,6 +209,10 @@
    [
     "Visa Bulletin 排期表",
     "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+   ],
+   [
+    "美国国务院：2026 年 12 月排期",
+    "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
    ]
   ]
  },
@@ -228,6 +236,10 @@
     "Express Entry（2026-11-03 新规）"
    ],
    [
+    "2027 学签",
+    "最多 403,000 份，含境内续签"
+   ],
+   [
     "创业签证",
     "⛔ 2026-06-30 暂停"
    ]
@@ -248,8 +260,8 @@
       "不再需要 LMIA，由 IRCC 直接审核真实性"
      ],
      [
-      "已在池中",
-      "分数自动重算，重算期间抽签暂停"
+      "2026-11-17 研究人员",
+      "NOC 41200 可按规则计入津贴或资助；NOC 41201 工作经验退出研究人员定向类别"
      ],
      [
       "CEC 分数线",
@@ -342,6 +354,23 @@
     ]
    },
    {
+    "id": "ca-rural-immigration",
+    "name": "乡村社区移民项目（Rural Community Immigration Program）",
+    "type": "work",
+    "status": "upcoming",
+    "summary": "2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。",
+    "facts": [
+     [
+      "申请条件",
+      "指定雇主工作 offer + 参与社区推荐，另有语言、学历等要求"
+     ],
+     [
+      "旧试点过渡",
+      "社区推荐日期在 2026-12-31 或之前，可在推荐到期前递交旧试点申请"
+     ]
+    ]
+   },
+   {
     "id": "ca-suv",
     "name": "联邦创业签证 SUV",
     "type": "startup",
@@ -367,6 +396,18 @@
    [
     "IRCC Express Entry",
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+   ],
+   [
+    "IRCC：Express Entry 规则变更",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+   ],
+   [
+    "IRCC：2027 学签配额",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+   ],
+   [
+    "IRCC：乡村永居常设项目",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html"
    ]
   ]
  },
@@ -420,6 +461,10 @@
      [
       "费用",
       "主申请人 AUD 6,135"
+     ],
+     [
+      "已有 EOI",
+      "已递交的 EOI 仍有效，可导入新门户管理"
      ]
     ],
     "steps": [
@@ -433,7 +478,7 @@
      ],
      [
       "递交 EOI",
-      ""
+      "2026-11-30 起通过 ImmiAccount 使用 SkillSelect"
      ],
      [
       "获邀后 60 天内递交",
@@ -508,6 +553,10 @@
    [
     "Home Affairs",
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
+   ],
+   [
+    "Home Affairs：通过 ImmiAccount 使用 SkillSelect",
+    "https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx"
    ]
   ]
  },
@@ -557,6 +606,38 @@
      [
       "费用",
       "NZD 6,450"
+     ],
+     [
+      "2026-11-30 起审理顺序",
+      "6 分申请不再自动获优先；Green List Tier 1 职业仍优先"
+     ]
+    ]
+   },
+   {
+    "id": "nz-short-term-graduate-work",
+    "name": "短期毕业工签（Short-Term Graduate Work Visa）",
+    "type": "work",
+    "summary": "2026-11-23 起开放，符合条件的本地非学位毕业生可申请最长 6 个月开放工签。",
+    "facts": [
+     [
+      "学历",
+      "本地 Level 5–7 非学位资格，全日制至少 24 周，无法申请常规毕业工签"
+     ],
+     [
+      "申请期限",
+      "相关学签到期后 3 个月内"
+     ],
+     [
+      "生活资金",
+      "NZD 5,000"
+     ],
+     [
+      "有效期",
+      "最长 6 个月，不可续"
+     ],
+     [
+      "家属",
+      "可另行申请访客签证"
      ]
     ]
    },
@@ -589,6 +670,14 @@
    [
     "Immigration NZ",
     "https://www.immigration.govt.nz/"
+   ],
+   [
+    "Immigration NZ：短期毕业工签",
+    "https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/"
+   ],
+   [
+    "Immigration NZ：SMC 优先审理",
+    "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
    ]
   ]
  },
@@ -852,8 +941,16 @@
       "雇主先发布 14 天"
      ],
      [
-      "2027 起",
-      "SGD 6,000（金融 6,600）"
+      "新申请（2027-01-01 起）",
+      "SGD 6,000（金融 SGD 6,600），按年龄上调"
+     ],
+     [
+      "续签薪资",
+      "适用于 2028-01-01 起到期的准证"
+     ],
+     [
+      "COMPASS 紧缺职业清单",
+      "2027-01-01 起适用于新申请和续签"
      ]
     ],
     "steps": [
@@ -892,6 +989,14 @@
    [
     "MOM",
     "https://www.mom.gov.sg/passes-and-permits"
+   ],
+   [
+    "MOM：EP 资格",
+    "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility"
+   ],
+   [
+    "MOM：COMPASS 紧缺职业清单",
+    "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol"
    ]
   ]
  },
@@ -1296,11 +1401,11 @@
   "name": "马来西亚",
   "en": "Malaysia",
   "flag": "🇲🇾",
-  "tagline": "DE Rantau 数字游民门槛低；MM2H 分级定存",
+  "tagline": "DE Rantau 最高可续至总计 4 年；MM2H 分级定存",
   "kv": [
    [
     "DE Rantau",
-    "年入约 USD 24,000"
+    "科技类年入 USD 36,000 起"
    ],
    [
     "MM2H 银卡",
@@ -1316,15 +1421,15 @@
     "id": "my-derantau",
     "name": "DE Rantau 数字游民通行证",
     "type": "digital-nomad",
-    "summary": "科技类年入 2.4 万美元即可，1 + 1 年。",
+    "summary": "12 月 1 日恢复新申请，科技类最低年入 3.6 万美元；符合条件可逐年续至总计 4 年。",
     "facts": [
      [
-      "收入",
-      "科技类 > USD 24,000/年"
+      "最低年收入",
+      "科技类 USD 36,000；非科技类 USD 60,000"
      ],
      [
       "期限",
-      "12 个月 + 12 个月"
+      "每次获批最长 12 个月，含初次与续签合计最长 4 年"
      ],
      [
       "费用",
@@ -1340,7 +1445,8 @@
      ]
     ],
     "tips": [
-     "不计入 MM2H 或永居年限"
+     "不计入 MM2H 或永居年限",
+     "2026-12-01 起递交的新申请与续签均按新门槛审核"
     ]
    },
    {
@@ -1376,6 +1482,14 @@
    [
     "MM2H",
     "https://www.mm2h.gov.my/"
+   ],
+   [
+    "MDEC：DE Rantau 新框架",
+    "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions"
+   ],
+   [
+    "MDEC：新框架官方 FAQ",
+    "https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf"
    ]
   ]
  },
