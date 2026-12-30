@@ -4,7 +4,7 @@
 
 # 🇪🇸 西班牙 · Spain
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--12--04-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--12--30-57606a)
 
 **数字游民按 200% SMI；2027 年折合约 EUR 3,001/月**
 
@@ -30,7 +30,7 @@
 
 | 路线 | 类型 | 门槛信号 | 家属 | 永居 | 状态 |
 |---|---|---|:-:|:-:|:-:|
-| [西班牙数字游民签证](#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,442/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [西班牙数字游民签证](#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,572/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [西班牙非营利居留（No Lucrativa / NLV）](#spain-non-lucrative-visa) | 🏖️ 被动收入居留 | EUR 2,400/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [西班牙 Golden Visa](#spain-golden-visa) | 💰 投资居留 | — | — | — | ⛔ 已关闭 |
 
@@ -47,7 +47,7 @@
 > **主申请人收入按 200% SMI 计算，2027 年按 12 个月折算约 EUR 3,001/月；境内申请许可最长 3 年。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>收入门槛（税前）</sub><br><b>主申请人 200% SMI；2027 年年额平摊约 EUR 3,001/月</b></td><td width="33%" valign="top"><sub>家属加算</sub><br><b>第一位 +75% SMI，其余每人 +25% SMI</b></td><td width="33%" valign="top"><sub>领事签证</sub><br><b>最长 1 年，期间无需 TIE 卡</b></td></tr>
+<tr><td width="33%" valign="top"><sub>收入门槛（税前）</sub><br><b>主申请人 200% SMI；2027 年月基数 EUR 2,572/月（14 薪），年额平摊 12 薪约 EUR 3,001/月</b></td><td width="33%" valign="top"><sub>家属加算</sub><br><b>第一位 +75% SMI，其余每人 +25% SMI</b></td><td width="33%" valign="top"><sub>领事签证</sub><br><b>最长 1 年，期间无需 TIE 卡</b></td></tr>
 <tr><td width="33%" valign="top"><sub>境内居留许可</sub><br><b>最长 3 年，之后每次续 2 年</b></td><td width="33%" valign="top"><sub>审理</sub><br><b>领事法定 10 天（从录入系统起算）</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>UGE 初次每人 EUR 73.26（790-038 表）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>家属</sub><br><b>可同时申请，家属可在西班牙工作</b></td><td width="33%" valign="top"><sub>永居/入籍</sub><br><b>5 年永居；入籍一般 10 年</b></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -95,7 +95,7 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 2026 年 EUR 2,442 是按月 SMI 算出的信号值；按年额平摊 12 个月约 EUR 2,849。材料金额以领馆或 UGE 口径为准
+> - 2027-01-01 起月 SMI 为 EUR 1,286（14 薪全年 EUR 18,004），200% 对应月基数 EUR 2,572 或 12 薪均摊约 EUR 3,001/月（2026 年为 2,442 / 2,849）。实际核算以领馆或 UGE 口径为准
 > - 社保是强制的，这一条最常卡住中国公司员工
 > - Article 93 特殊税制不会自动适用，需单独用 Form 149 申请
 
@@ -111,7 +111,7 @@ flowchart LR
 
 </details>
 
-<sub>数据核查：2026-12-04 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2026-12-30 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -125,7 +125,7 @@ flowchart LR
 
 <table>
 <tr><td width="33%" valign="top"><sub>主申请人</sub><br><b>IPREM 400% = EUR 2,400/月（EUR 28,800/年）</b></td><td width="33%" valign="top"><sub>每位家属</sub><br><b>+EUR 600/月（IPREM 100%）</b></td><td width="33%" valign="top"><sub>夫妻</sub><br><b>EUR 3,000/月；夫妻+1 孩 3,600；+2 孩 4,200</b></td></tr>
-<tr><td width="33%" valign="top"><sub>工作</sub><br><b>❌ 不允许（含远程工作）</b></td><td width="33%" valign="top"><sub>首次</sub><br><b>1 年</b></td><td width="33%" valign="top"><sub>续签</sub><br><b>每次 2 年，需每年在西班牙住 >183 天</b></td></tr>
+<tr><td width="33%" valign="top"><sub>工作</sub><br><b>❌ 不允许（含远程工作）</b></td><td width="33%" valign="top"><sub>首次</sub><br><b>1 年</b></td><td width="33%" valign="top"><sub>续签</sub><br><b>每次 2 年，自然年实住 >183 天；到期前 2 个月递交（过期后 3 个月内补交可能受罚）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>保险</sub><br><b>无免赔额的私人医保</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
@@ -163,17 +163,20 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - IPREM 自 2023 年冻结在 EUR 600/月，以领馆当年要求为准
+> - IPREM 自 2023 年延续在 EUR 600/月，跨年递交须复核当年预算案口径
 > - 很多人误以为可以远程工作——不行
+> - 按现行 RD 1155/2024 第 64 条，续签窗口按到期前 2 个月 / 过期后 3 个月内（可能触发行政处罚）计，非固定 60/90 天；中国大陆自 2025-04-07 起为北京、上海、广州、成都四领区（川渝云贵归成都）
 
-<details><summary>🔗 来源（2）</summary>
+<details><summary>🔗 来源（4）</summary>
 
-- [Costa Luz Lawyers: IPREM 2026 for NLV](https://www.costaluzlawyers.com/resources/iprem-non-lucrative-visa-2026/)
-- [Immigrant Invest: Spain NLV 2026](https://immigrantinvest.com/blog/spain-non-lucrative-visa/)
+- [BOE RD 1155/2024 第 64 条（非营利居留续签与 183 天规定）](https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a6-6)
+- [西班牙移民部第 7 号说明（非营利居留续签）](https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa)
+- [西班牙驻北京总领事馆：非营利居留签证说明](https://www.exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx)
+- [西班牙驻成都总领事馆：领区管辖范围（川渝云贵）](https://www.exteriores.gob.es/Consulados/Chengdu/es/Consulado/Paginas/Demarcaci%C3%B3n.aspx)
 
 </details>
 
-<sub>数据核查：2026-10 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2026-12-30 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
 
 ---
 
