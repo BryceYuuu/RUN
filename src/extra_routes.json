@@ -5,6 +5,7 @@
    "name": "西班牙非营利居留（No Lucrativa / NLV）",
    "type": "passive",
    "summary": "靠被动收入或存款在西班牙生活、不工作的居留；门槛比数字游民签证低，但不能做任何工作（含远程）。",
+   "verified": "2026-12-30",
    "facts": [
     [
      "主申请人",
@@ -28,7 +29,7 @@
     ],
     [
      "续签",
-     "每次 2 年，需每年在西班牙住 >183 天"
+     "每次 2 年，自然年实住 >183 天；到期前 2 个月递交（过期后 3 个月内补交可能受罚）"
     ],
     [
      "保险",
@@ -73,17 +74,26 @@
     "790-052 缴费凭证"
    ],
    "tips": [
-    "IPREM 自 2023 年冻结在 EUR 600/月，以领馆当年要求为准",
-    "很多人误以为可以远程工作——不行"
+    "IPREM 自 2023 年延续在 EUR 600/月，跨年递交须复核当年预算案口径",
+    "很多人误以为可以远程工作——不行",
+    "按现行 RD 1155/2024 第 64 条，续签窗口按到期前 2 个月 / 过期后 3 个月内（可能触发行政处罚）计，非固定 60/90 天；中国大陆自 2025-04-07 起为北京、上海、广州、成都四领区（川渝云贵归成都）"
    ],
    "sources": [
     [
-     "Costa Luz Lawyers: IPREM 2026 for NLV",
-     "https://www.costaluzlawyers.com/resources/iprem-non-lucrative-visa-2026/"
+     "BOE RD 1155/2024 第 64 条（非营利居留续签与 183 天规定）",
+     "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a6-6"
     ],
     [
-     "Immigrant Invest: Spain NLV 2026",
-     "https://immigrantinvest.com/blog/spain-non-lucrative-visa/"
+     "西班牙移民部第 7 号说明（非营利居留续签）",
+     "https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa"
+    ],
+    [
+     "西班牙驻北京总领事馆：非营利居留签证说明",
+     "https://www.exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx"
+    ],
+    [
+     "西班牙驻成都总领事馆：领区管辖范围（川渝云贵）",
+     "https://www.exteriores.gob.es/Consulados/Chengdu/es/Consulado/Paginas/Demarcaci%C3%B3n.aspx"
     ]
    ]
   }

@@ -27,7 +27,7 @@
 | 国家 | 路线 | 类型 | 门槛信号 | 折合 €/月 | 家属 | 永居 | 状态 |
 |---|---|---|---|--:|:-:|:-:|:-:|
 | 🇦🇱 [阿尔巴尼亚](albania.md) | [阿尔巴尼亚数字移动工作者统一许可](albania.md#albania-digital-mobile-worker-unique-permit) | 💻 数字游民 | ALL 32,000/月 | 330 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇪🇸 [西班牙](spain.md) | [西班牙数字游民签证](spain.md#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,442/月 | 2,442 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇪🇸 [西班牙](spain.md) | [西班牙数字游民签证](spain.md#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,572/月 | 2,572 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇭🇺 [匈牙利](hungary.md) | [匈牙利白卡](hungary.md#hungary-white-card) | 💻 数字游民 | EUR 3,000/月 | 3,000 | ⚠️ 需核查 | ⏳ 偏临时 | 🟢 开放 |
 | 🇨🇾 [塞浦路斯](cyprus.md) | [塞浦路斯数字游民签证](cyprus.md#cyprus-digital-nomad-visa) | 💻 数字游民 | EUR 3,500/月 | 3,500 | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇬🇷 [希腊](greece.md) | [希腊数字游民签证](greece.md#greece-digital-nomad-visa) | 💻 数字游民 | EUR 3,500/月 | 3,500 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
