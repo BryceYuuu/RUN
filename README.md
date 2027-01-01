@@ -434,6 +434,6 @@ node scripts/test_match.cjs
 
 ## 作者
 
-由 **Bryce Yu（野生Bryce）** 创建与维护 · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3) · [X](https://x.com/humanpatch_) · [Threads](https://www.threads.com/@bryceyzy)
+由 **Bryce Yu（野生Bryce）** 创建与维护 · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3) · [Dev.to](https://dev.to/humanpatch) · [Hashnode](https://bryceyu.hashnode.dev/) · [X](https://x.com/humanpatch_) · [Threads](https://www.threads.com/@bryceyzy)
 
 <p align="center"><a href="#run-top">↑ 返回顶部</a>　·　<a href="https://bryceyuuu.github.io/RUN/">在线匹配移居路线 →</a></p>
