@@ -7,7 +7,7 @@
 
 <sub>数字游民 · 技术移民 · 欧盟蓝卡 · 创业自雇 · 投资居留</sub>
 
-<a href="https://bryceyuuu.github.io/RUN/"><img src="assets/readme/open-matcher.svg" width="264" alt="在线匹配移居路线 → 无需下载，点击打开 RUN 网页版"></a>
+<a href="https://bryceyuuu.github.io/RUN/"><img src="assets/readme/open-matcher-button.svg" width="264" alt="在线匹配移居路线 → 无需下载，点击打开 RUN 网页版"></a>
 
 **填一次背景 · 51 个目的地 · 149 条路线**<br><sub>点击即用 · 无需下载或登录 · 零 Token · 支持简繁切换</sub>
 
