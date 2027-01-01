@@ -1,12 +1,16 @@
 # RUN · 润
 
-**A relocation handbook for Chinese mainland passport holders**, covering 36 European countries (111 immigration routes) and 13 destinations outside Europe: digital nomad visas, skilled work and the EU Blue Card, study-to-work routes, startup and self-employment routes, passive-income and retirement visas, and residence by investment (golden visas).
+**A relocation handbook for Chinese-speaking readers**, covering 36 European countries (112 routes) and 13 destinations outside Europe: digital nomad visas, skilled work and the EU Blue Card, study-to-work routes, startup and self-employment routes, passive-income and retirement visas, and residence by investment (golden visas).
 
-- Last updated **4 December 2026**. The European section is reorganised and rewritten from [LetsMigrate.org](https://letsmigrate.org/en/countries/) country pages, programme records and guides, each cross-referenced to official sources (source links in `data/programmes.json`).
+- Last updated **1 January 2027**. The European section is reorganised and rewritten from [LetsMigrate.org](https://letsmigrate.org/en/countries/) country pages, programme records and guides, each cross-referenced to official sources (source links in `data/programmes.json`).
 - The global section (US, Canada, Australia, NZ, Japan, Korea, Singapore, Hong Kong, Philippines, Thailand, Malaysia, UAE, Latin America) is compiled from government and third-party sources and is less rigorously verified.
 - Content is written in Simplified Chinese. Structured data is in [`data/programmes.csv`](data/programmes.csv).
 
-December highlights include [Denmark’s Collective Agreement Scheme](docs/europe/denmark.md#denmark-collective-agreement-scheme), [Malaysia’s DE Rantau changes](docs/global/malaysia.md#my-derantau), [Canada’s 2027 study permit allocations](docs/global/canada.md#deep), [the UK’s student visa maintenance requirement and settlement update](docs/europe/united-kingdom.md#deep), and [New Zealand’s short-term graduate work visa](docs/global/new-zealand.md#nz-short-term-graduate-work).
+**[Download the offline route matcher](https://github.com/BryceYuuu/RUN/releases/download/v2027.01/RUN-Match.html)** · [File on GitHub](docs/RUN-Match.html)
+
+Open `RUN-Match.html` in a browser. Enter your age, education, passport and experience, then expand a route to see missing requirements and official sources. The matcher covers 149 routes across 51 destinations in Simplified and Traditional Chinese. It runs locally without an account or API key. Reloading clears your profile. Bookmarks stay in your browser.
+
+January highlights include [Denmark’s Collective Agreement Scheme](docs/europe/denmark.md#denmark-collective-agreement-scheme), [Hong Kong’s updated university list](docs/global/hong-kong.md#hk-ttps), [working holidays](docs/routes/working-holiday.md), [changes to UK settlement](docs/europe/united-kingdom.md#deep), [US EB-5 thresholds](docs/global/usa.md#us-eb5) and the [Q1 application calendar](docs/routes/calendar-2027-q1.md).
 
 > **Not legal, tax or immigration advice.** Rules change constantly; always verify on official government websites.
 
@@ -23,7 +27,7 @@ The guides are in Simplified Chinese; your browser's built-in translation works 
 
 ### Which European countries offer a digital nomad visa?
 
-The handbook covers 15 European digital nomad routes. Income thresholds start at about €330 a month and vary widely: Spain at 200% of the minimum wage (about €3,001/month in 2027 when annualised over 12 months), Portugal €3,680/month, Romania about €5,500/month. See [digital nomad visas](docs/routes/digital-nomad.md).
+The handbook covers 15 European digital nomad routes. Income thresholds start at about €330 a month and vary widely: Spain at 200% of the minimum wage (about €3,001/month in 2027 when annualised over 12 months), Portugal €3,880/month, Romania about €5,500/month. See [digital nomad visas](docs/routes/digital-nomad.md).
 
 ### Which country has the lowest EU Blue Card salary threshold?
 

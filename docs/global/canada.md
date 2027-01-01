@@ -8,12 +8,12 @@
 
 **积分制移民标杆；定向抽签为主，法语加分大；联邦创业签证已暂停**
 
-[🧑‍💻 Express Entry 快速通道](#ca-ee) · [🧑‍💻 省提名 PNP](#ca-pnp) · [🧑‍💻 乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) · [🚀 联邦创业签证 SUV](#ca-suv) · [📖 深度解读](#deep)
+[🧑‍💻 Express Entry 快速通道](#ca-ee) · [🧑‍💻 省提名 PNP](#ca-pnp) · [🧑‍💻 乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) · [🚀 联邦创业签证 SUV](#ca-suv) · [🎒 IEC 打工度假（Working Holiday）](#ca-wh) · [📖 深度解读](#deep)
 
 </div>
 
 > [!NOTE]
-> 本篇依据 2026-10 对政府页面和公开资料的检索整理，核查深度低于欧洲篇，递交前请回到官方入口核对。
+> 本篇按路线更新。申请前请查对应官方网站，核对生效日期、适用证件和当期名额。
 
 ## 🏙️ 生活档案
 
@@ -31,8 +31,9 @@
 |---|---|---|:-:|
 | [Express Entry 快速通道](#ca-ee) | 🧑‍💻 技术工作 | CRS 打分池，按类别定期抽签，获邀后约 6 个月拿永居；2026-11-03 起加拿大工作经验和高薪职业 offer 可加更多分，offer 不再需要 LMIA。 | 🟢 开放 |
 | [省提名 PNP](#ca-pnp) | 🧑‍💻 技术工作 | 各省按需求提名，获提名后 Express Entry 加 600 分。 | 🟢 开放 |
-| [乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) | 🧑‍💻 技术工作 | 2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。 | 📅 即将开放 |
+| [乡村社区移民项目（Rural Community Immigration Program）](#ca-rural-immigration) | 🧑‍💻 技术工作 | 2027-01-01 起已开放。持指定雇主聘书、获社区推荐并计划在当地定居的技术工人可申请。 | 🟢 开放 |
 | [联邦创业签证 SUV](#ca-suv) | 🚀 创业 | 2026-06-30 起完全暂停，新的企业家试点规则尚未公布。 | ⛔ 已关闭 |
+| [IEC 打工度假（Working Holiday）](#ca-wh) | 🎒 打工度假 | 2027 年香港、台湾申请池已开放，1 月 18 日当周首轮邀请。入池后须等邀请才能申请工签。 | 🟢 开放 |
 
 ---
 
@@ -116,15 +117,22 @@ flowchart LR
 
 ## 🧑‍💻 乡村社区移民项目（Rural Community Immigration Program）
 
-![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%8D%B3%E5%B0%86%E5%BC%80%E6%94%BE-0969da)
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f)
 
-> **2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。**
+> **2027-01-01 起已开放。持指定雇主聘书、获社区推荐并计划在当地定居的技术工人可申请。**
 
 <table>
 <tr><td width="33%" valign="top"><sub>申请条件</sub><br><b>指定雇主工作 offer + 参与社区推荐，另有语言、学历等要求</b></td><td width="33%" valign="top"><sub>旧试点过渡</sub><br><b>社区推荐日期在 2026-12-31 或之前，可在推荐到期前递交旧试点申请</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
-<sub>[↑ 回到顶部](#top)</sub>
+<details><summary>🔗 官方来源</summary>
+
+- [IRCC 乡村永居常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html)
+- [IRCC 旧试点过渡](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+
+</details>
+
+<sub>数据核查：2027-01-01 · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -141,6 +149,51 @@ flowchart LR
 </table>
 
 <sub>[↑ 回到顶部](#top)</sub>
+
+---
+
+<a id="ca-wh"></a>
+
+## 🎒 IEC 打工度假（Working Holiday）
+
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%89%93%E5%B7%A5%E5%BA%A6%E5%81%87-7050bd) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f)
+
+> **2027 年香港、台湾申请池已开放，1 月 18 日当周首轮邀请。入池后须等邀请才能申请工签。**
+
+<table>
+<tr><td width="33%" valign="top"><sub>香港池</sub><br><b>18–30 岁，香港居民，持香港特区或 BN(O) 护照，193 个名额</b></td><td width="33%" valign="top"><sub>台湾池</sub><br><b>18–35 岁，持载有身份证字号的台湾护照，867 个名额</b></td><td width="33%" valign="top"><sub>首轮邀请</sub><br><b>2027-01-18 当周，可提前入池</b></td></tr>
+<tr><td width="33%" valign="top"><sub>停留</sub><br><b>最长 12 个月，每人只可参加一次 IEC</b></td><td width="33%" valign="top"><sub>生活资金</sub><br><b>至少 CAD 2,500，另须准备保险等材料</b></td><td width="33%" valign="top"></td></tr>
+</table>
+
+### 🗺️ 申请流程
+
+```mermaid
+flowchart LR
+  s0["① 核对资格"]
+  s1["② 建档入池"]
+  s2["③ 等待邀请"]
+  s3["④ 申请工签"]
+  s0 --> s1 --> s2 --> s3
+```
+
+1. **核对资格** — 按所持证件查申请池和既往参与记录
+2. **建档入池** — 选择 Working Holiday
+3. **等待邀请** — 收到邀请后按期限接受
+4. **申请工签** — 按要求上传文件、缴费并完成生物信息采集等手续
+
+> [!WARNING]
+> **注意**
+> - 公布配额会随轮次变化，入池不保证获邀。仅持中国大陆普通护照无法使用上述两个申请池。
+
+<details><summary>🔗 官方来源</summary>
+
+- [IRCC 资格表](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table)
+- [IRCC 香港池](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk)
+- [IRCC 台湾池](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw)
+
+</details>
+
+<sub>数据核查：2027-01-01 · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -171,7 +224,19 @@ flowchart LR
 
 - **学签**：IRCC 于 2026-12-01 公布 2027 年预计签发最多 **403,000 份**，其中 **150,000 份为新入境学生**、253,000 份为境内续签。公立指定院校的硕博学位学生继续免省或地区证明信（PAL/TAL）。[IRCC 学签配额](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
 - **Express Entry 研究人员**：2026-11-17 起，大学教授及讲师（NOC 41200）可按规则计入由加拿大机构用津贴、研究资助等形式支付报酬的在加工作经验或工作 offer。高等教育教学及研究助理（NOC 41201）的经验不再适用于「有加拿大工作经验的研究人员」定向类别。[IRCC 新规](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
-- **乡村永居**：常设 Rural Community Immigration Program 于 **2027-01-01**开放，申请需有指定雇主的工作 offer 和社区推荐。旧试点在同日关闭，持 2026-12-31 或之前签发的社区推荐者，应在推荐到期前递交。[常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html) · [试点过渡安排](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+- **乡村永居**：常设 Rural Community Immigration Program 已于 **2027-01-01** 开放，申请需有指定雇主的工作 offer 和社区推荐。旧试点在同日关闭，持 2026-12-31 或之前签发的社区推荐者，应在推荐到期前递交。[常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html) · [试点过渡安排](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+
+### 2027 年 IEC 打工度假
+
+香港、台湾的 Working Holiday 申请池均已开放，**1 月 18 日当周开始首轮邀请**。符合资格者现在就可建档入池。收到邀请后，需按期限接受邀请并提交工签申请。
+
+| 申请池 | 证件与年龄 | 2027 年配额 | 官方入口 |
+|---|---|---:|---|
+| 香港特区 | 18–30 岁的香港居民，持有效香港特区或 BN(O) 护照，申请时提供香港住址或通讯地址 | 193 | [资格](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?selection=hk-wh) · [邀请轮次](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk) |
+| 台湾 | 18–35 岁，持有效台湾护照，须载有身份证字号 | 867 | [资格](https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459) · [邀请轮次](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw) |
+
+- 两池均要求至少 **CAD 2,500** 生活资金及覆盖整个停留期的医疗保险等。最多停留 12 个月，每人只可参加一次 IEC。
+- 配额为年度公布数，实际剩余名额随轮次变化。仅持中国大陆普通护照无法通过这两个池申请。其他证件可查 [IRCC 资格表](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table)。
 
 ### 入籍
 
@@ -187,6 +252,12 @@ flowchart LR
 - [IRCC：Express Entry 规则变更](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
 - [IRCC：2027 学签配额](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
 - [IRCC：乡村永居常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html)
+- [IRCC 旧试点过渡](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+- [IRCC 资格表](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table)
+- [IRCC 香港池](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk)
+- [IRCC 台湾池](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw)
+- [IRCC 香港申请资格](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?selection=hk-wh)
+- [台湾青年赴加 IEC 计划](https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459)
 
 <div align="center">
 

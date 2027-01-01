@@ -4,11 +4,11 @@
 
 # 🇮🇹 意大利 · Italy
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-4-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--10--26-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-5-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2027--01--01-57606a)
 
-**数字游民须高技能；投资者签证 25 万欧起（非房产）**
+**数字游民须高技能，新增香港青年赴意工作假期**
 
-[💻 数字游民和远程工作者签证](#italy-digital-nomad-remote-worker-visa) · [🧑‍💻 欧盟蓝卡](#italy-eu-blue-card) · [🏖️ 选择性居留（Elective Residence）](#italy-elective-residence) · [💰 投资者签证](#italy-investor-visa) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
+[💻 数字游民和远程工作者签证](#italy-digital-nomad-remote-worker-visa) · [🧑‍💻 欧盟蓝卡](#italy-eu-blue-card) · [🏖️ 选择性居留（Elective Residence）](#italy-elective-residence) · [💰 投资者签证](#italy-investor-visa) · [🎒 工作假期（香港赴意）](#italy-working-holiday) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
 </div>
 
@@ -34,6 +34,7 @@
 | [意大利欧盟蓝卡](#italy-eu-blue-card) | 🧑‍💻 技术工作 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [意大利选择性居留（Elective Residence）](#italy-elective-residence) | 🏖️ 被动收入居留 | EUR 31,160/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [意大利投资者签证](#italy-investor-visa) | 💰 投资居留 | 投资 ≥ 250,000 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [意大利工作假期（香港赴意）](#italy-working-holiday) | 🎒 打工度假 | 18–30 岁，香港永久居民持香港特区护照 | ❌ 不可带 | ⏳ 偏临时 | 🟢 开放 |
 
 <sub>门槛为主申请人的最低信号值，多与当地工资挂钩、每年调整，递交前以官方为准。</sub>
 
@@ -293,11 +294,74 @@ flowchart LR
 
 ---
 
+<a id="italy-working-holiday"></a>
+
+## 🎒 意大利工作假期（香港赴意）
+
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%89%93%E5%B7%A5%E5%BA%A6%E5%81%87-7050bd) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E4%B8%8D%E5%8F%AF%E5%B8%A6-8b949e) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%81%8F%E4%B8%B4%E6%97%B6-8b949e) ![来源](https://img.shields.io/badge/%E6%9D%A5%E6%BA%90-RUN%20%E8%A1%A5%E5%85%85-e36209)
+
+> **18–30 岁香港永久居民，持有效香港特区护照，可预约申请赴意工作假期。每年 500 个名额，最长逗留 12 个月。**
+
+<table>
+<tr><td width="33%" valign="top"><sub>申请人</sub><br><b>申请时 18–30 岁，香港永久居民并持有效香港特区护照</b></td><td width="33%" valign="top"><sub>开放日期</sub><br><b>2027-01-01</b></td><td width="33%" valign="top"><sub>赴意配额</sub><br><b>每年最多 500 人，一生仅可获签一次</b></td></tr>
+<tr><td width="33%" valign="top"><sub>停留</sub><br><b>最长 12 个月，多次入境</b></td><td width="33%" valign="top"><sub>工作限制</sub><br><b>累计最多 6 个月，同一雇主最多 3 个月</b></td><td width="33%" valign="top"><sub>学习或培训</sub><br><b>最多 6 个月</b></td></tr>
+<tr><td width="33%" valign="top"><sub>家属随行</sub><br><b>须独自出行，不得携同受养家属或同伴</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<table><tr>
+<td width="50%" valign="top">✅ <b>适合</b><ul><li>希望在意大利短期旅行、学习，并以打工补贴开支的合资格香港青年</li></ul></td>
+<td width="50%" valign="top">❌ <b>不适合</b><ul><li>仅持香港居民身份证但无有效香港特区护照</li><li>希望为同一雇主工作超过 3 个月，或以此安排家属随行</li></ul></td>
+</tr></table>
+
+### 🗺️ 申请流程
+
+```mermaid
+flowchart LR
+  s0["① 核对申请资格"]
+  s1["② 预约驻港总领馆"]
+  s2["③ 抵达意大利"]
+  s0 --> s1 --> s2
+```
+
+1. **核对申请资格** — 确认年龄、永久居民身份、护照及过往获签记录
+2. **预约驻港总领馆** — 准备资金、交通及保险等证明，按要求递交并缴费
+3. **抵达意大利** — 入境后 8 日内凭工作假期签证申请相应居留许可
+
+### 📋 材料清单
+
+- [ ] 有效香港特区护照及永久居民身份证明
+- [ ] 无犯罪记录相关证明
+- [ ] 离境机票或足以购买机票的资金证明
+- [ ] 停留期间生活费证明
+- [ ] 覆盖全程的保险，含住院、遣返及第三者责任
+
+> [!WARNING]
+> **注意**
+> - 年度配额不等于当前剩余名额，申请材料及预约安排请查驻港总领馆。
+> - 这是短期工作假期，须遵守工作时长限制。
+
+<details><summary>🔗 来源（2）</summary>
+
+- [意大利驻香港总领馆工作假期公告](https://conshongkong.esteri.it/en/news/dal_consolato/2026/12/entry-into-force-of-the-working-holiday-agreement-between-italy-and-hong-kong/)
+- [香港政府工作假期计划公告](https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm)
+
+</details>
+
+<sub>数据核查：2027-01-01 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
+
+---
+
 <a id="deep"></a>
 
 ## 📖 深度解读
 
 ### 路线要点
+
+### 香港赴意大利工作假期
+
+- **2027-01-01 起接受申请**。18–30 岁香港永久居民，持有效香港特区护照，须独自出行。每年赴意最多 500 人，需提前预约，配额为年度上限。
+- **停留与工作**。一生限获签一次，最多停留 12 个月，可多次入境。累计工作最多 6 个月，同一雇主最多 3 个月。学习或培训最多 6 个月。
+- **办理**。向意大利驻香港总领馆预约，按要求准备资金、离境安排和全程保险等资料。抵达意大利后须在 8 日内申请工作假期居留许可。[意大利驻港总领馆](https://conshongkong.esteri.it/en/news/dal_consolato/2026/12/entry-into-force-of-the-working-holiday-agreement-between-italy-and-hong-kong/) · [香港政府公告](https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm)
 
 ### 数字游民和远程工作者签证（Article 27-quater 框架）
 - **两类人**：数字游民 = 自雇；远程工作者 = 雇员或协作者。两者都**不占年度配额**。

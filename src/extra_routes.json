@@ -93,19 +93,19 @@
    "id": "portugal-d7-visa",
    "name": "葡萄牙 D7 被动收入签证",
    "type": "passive",
-   "summary": "被动收入达到最低工资（EUR 920/月）即可申请，是欧洲门槛最低的长期居留之一。",
+   "summary": "靠养老金、租金等自有收入在葡萄牙生活，2027 年首位成人的生活来源参考额为 EUR 970/月。",
    "facts": [
     [
      "主申请人",
-     "被动收入 ≥ EUR 920/月（2026 最低工资）"
+     "生活来源参考额 EUR 970/月（2027 年葡萄牙大陆最低工资的 100%）"
     ],
     [
      "家属",
-     "第二位成人 +50%（EUR 460），每个孩子 +30%（EUR 276）"
+     "第二位成人 +50%（EUR 485/月），每个孩子 +30%（EUR 291/月）"
     ],
     [
-     "存款",
-     "常见要求 1 年最低工资 EUR 11,040"
+     "按年换算",
+     "首位成人 12 个月共 EUR 11,640，具体存款和收入证明以领馆为准"
     ],
     [
      "收入来源",
@@ -161,19 +161,24 @@
     "无犯罪证明"
    ],
    "tips": [
-    "刚好达标容易被拒，建议收入和存款留余量",
-    "门槛随最低工资每年上调"
+    "生活来源参考额按家庭人数增加。还须证明收入来源、持续性及住宿等条件。",
+    "最低工资调整时重新核对金额。"
    ],
    "sources": [
     [
-     "Global Citizen Solutions: Portugal D7 (Oct 2026)",
-     "https://www.globalcitizensolutions.com/portugal-d7-visa/"
+     "葡萄牙 2027 年最低工资法令",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859"
     ],
     [
-     "Immigrant Invest: D7 income requirements",
-     "https://immigrantinvest.com/blog/portugal-d7-visa-income-requirements/"
+     "AIMA 生活来源及家庭成员比例",
+     "https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia"
+    ],
+    [
+     "葡萄牙政府 D7 申请说明",
+     "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios"
     ]
-   ]
+   ],
+   "verified": "2027-01-01"
   }
  ],
  "germany": [
@@ -193,7 +198,7 @@
     ],
     [
      "资金",
-     "冻结账户 EUR 1,091/月 × 12 = EUR 13,092"
+     "2026 年参考 EUR 1,091/月，全年 EUR 13,092。2027 年递交前请向主管使领馆核实金额及担保方式"
     ],
     [
      "期限",
@@ -213,7 +218,7 @@
     "会一点德语的人（加分多）"
    ],
    "unfit": [
-    "资金不足 1.3 万欧",
+    "不能提供合资格资金或担保证明",
     "学历未被认可且无职业培训"
    ],
    "steps": [
@@ -226,8 +231,8 @@
      "anabin / ZAB"
     ],
     [
-     "开冻结账户",
-     "存入 EUR 13,092"
+     "准备资金证明",
+     "按申请时领馆要求准备冻结账户、担保等证明"
     ],
     [
      "使馆递交国家签证",
@@ -255,6 +260,10 @@
      "https://www.make-it-in-germany.com/en/visa-residence/types/job-search-opportunity-card"
     ],
     [
+     "德国政府 2026 年生活费参考表",
+     "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf#page=2"
+    ],
+    [
      "livingineurope.net: Opportunity Card 2026",
      "https://livingineurope.net/visas/germany-opportunity-card"
     ]
@@ -264,7 +273,7 @@
    "id": "germany-skilled-worker-18a-18b",
    "name": "德国技术工人签证（§18a / §18b）",
    "type": "work",
-   "summary": "有德国 offer 但达不到蓝卡薪资时的主要选择；45 岁以下没有固定薪资门槛，3 年可永居。",
+   "summary": "有德国合资格技术岗位 offer、学历或职业资格获认可时可考虑。年满 45 岁首次获此类许可另查薪资或养老保障。",
    "facts": [
     [
      "§18a",
@@ -276,7 +285,7 @@
     ],
     [
      "薪资",
-     "45 岁以下无固定门槛；45 岁及以上首次 EUR 55,770/年或有养老保障"
+     "年满 45 岁首次获 §18a 或 §18b 许可，2027 年通常须达税前年薪 EUR 58,410 或证明有充足养老保障"
     ],
     [
      "就业局",
@@ -332,14 +341,19 @@
    ],
    "sources": [
     [
-     "Tieben Law: §§18a/18b requirements",
-     "https://www.mth-partner.de/en/residence-permit-for-skilled-workers-after-18a-residence-permit-for-skilled-workers-with-vocational-training-and-18b-residence-permit-for-skilled-workers-with-academic-training/"
+     "德国政府技术工人签证说明",
+     "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/qualified-professionals"
     ],
     [
-     "finber.de: salary threshold 45+ 2026",
-     "https://finber.de/en/aufenthaltserlaubnis-45/"
+     "德国居留法第 18 条第 2 款第 5 项",
+     "https://www.gesetze-im-internet.de/aufenthg_2004/__18.html"
+    ],
+    [
+     "Tieben Law: §§18a/18b requirements",
+     "https://www.mth-partner.de/en/residence-permit-for-skilled-workers-after-18a-residence-permit-for-skilled-workers-with-vocational-training-and-18b-residence-permit-for-skilled-workers-with-academic-training/"
     ]
-   ]
+   ],
+   "verified": "2027-01-01"
   }
  ],
  "greece": [
@@ -492,6 +506,86 @@
     [
      "Harvey Law: Italy retirement visa",
      "https://harveylawcorporation.com/italy-retirement-visa/"
+    ]
+   ]
+  },
+  {
+   "id": "italy-working-holiday",
+   "name": "意大利工作假期（香港赴意）",
+   "type": "holiday",
+   "status": "open",
+   "verified": "2027-01-01",
+   "summary": "18–30 岁香港永久居民，持有效香港特区护照，可预约申请赴意工作假期。每年 500 个名额，最长逗留 12 个月。",
+   "facts": [
+    [
+     "申请人",
+     "申请时 18–30 岁，香港永久居民并持有效香港特区护照"
+    ],
+    [
+     "开放日期",
+     "2027-01-01"
+    ],
+    [
+     "赴意配额",
+     "每年最多 500 人，一生仅可获签一次"
+    ],
+    [
+     "停留",
+     "最长 12 个月，多次入境"
+    ],
+    [
+     "工作限制",
+     "累计最多 6 个月，同一雇主最多 3 个月"
+    ],
+    [
+     "学习或培训",
+     "最多 6 个月"
+    ],
+    [
+     "家属随行",
+     "须独自出行，不得携同受养家属或同伴"
+    ]
+   ],
+   "fit": [
+    "希望在意大利短期旅行、学习，并以打工补贴开支的合资格香港青年"
+   ],
+   "unfit": [
+    "仅持香港居民身份证但无有效香港特区护照",
+    "希望为同一雇主工作超过 3 个月，或以此安排家属随行"
+   ],
+   "steps": [
+    [
+     "核对申请资格",
+     "确认年龄、永久居民身份、护照及过往获签记录"
+    ],
+    [
+     "预约驻港总领馆",
+     "准备资金、交通及保险等证明，按要求递交并缴费"
+    ],
+    [
+     "抵达意大利",
+     "入境后 8 日内凭工作假期签证申请相应居留许可"
+    ]
+   ],
+   "docs": [
+    "有效香港特区护照及永久居民身份证明",
+    "无犯罪记录相关证明",
+    "离境机票或足以购买机票的资金证明",
+    "停留期间生活费证明",
+    "覆盖全程的保险，含住院、遣返及第三者责任"
+   ],
+   "tips": [
+    "年度配额不等于当前剩余名额，申请材料及预约安排请查驻港总领馆。",
+    "这是短期工作假期，须遵守工作时长限制。"
+   ],
+   "sources": [
+    [
+     "意大利驻香港总领馆工作假期公告",
+     "https://conshongkong.esteri.it/en/news/dal_consolato/2026/12/entry-into-force-of-the-working-holiday-agreement-between-italy-and-hong-kong/"
+    ],
+    [
+     "香港政府工作假期计划公告",
+     "https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm"
     ]
    ]
   }
@@ -650,7 +744,7 @@
    "id": "uk-skilled-worker",
    "name": "英国技术工作签证（Skilled Worker）",
    "type": "work",
-   "summary": "英国最主流的工作移民路线：持牌雇主担保、学士级岗位、年薪 41,700 英镑起。",
+   "summary": "需要持牌雇主担保和合资格岗位，通常须同时达到 GBP 41,700 年薪及岗位工资标准。2027-01-27 起申请永居另查新规。",
    "facts": [
     [
      "薪资",
@@ -669,8 +763,12 @@
      "持牌担保雇主"
     ],
     [
-     "永居（现行）",
-     "符合条件的签证累计 5 年，另有薪资和担保要求"
+     "永居（至 2027-01-26）",
+     "符合条件者按原五年路径递交，另有薪资和担保要求"
+    ],
+    [
+     "永居（2027-01-27 起）",
+     "主申请人通常需 10 年。普通职业五年路径一般须年薪至少 GBP 50,271 且达到对应岗位工资标准，并符合担保和申请时限等要求"
     ]
    ],
    "fit": [
@@ -704,27 +802,32 @@
     "肺结核检测（中国申请人需要）"
    ],
    "tips": [
-    "Earned Settlement 框架已公布；具体生效和过渡规定以移民规则修订为准",
+    "五年永居的薪资与首次工签的薪资分别计算。部分公共服务和护理岗位适用专门条件。请核对一次申请限制、时间窗口及过渡安排。",
     "2026-04 起按每个发薪期核查工资合规"
    ],
    "sources": [
+    [
+     "GOV.UK 永居新规 HC 791（APP SW10–13）",
+     "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+    ],
+    [
+     "英国内政部政策说明第 5 节",
+     "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+    ],
+    [
+     "GOV.UK Skilled Worker 工资标准",
+     "https://www.gov.uk/skilled-worker-visa/your-job"
+    ],
     [
      "GOV.UK Skilled Worker visa",
      "https://www.gov.uk/skilled-worker-visa"
     ],
     [
-     "Kenton Solicitors: 2026 thresholds",
-     "https://kentonsolicitors.co.uk/skilled-worker-visa-2026-salary-changes/"
-    ],
-    [
      "GOV.UK：现行 Skilled Worker 永居",
      "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa"
-    ],
-    [
-     "GOV.UK：Earned Settlement 政府回应",
-     "https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation"
     ]
-   ]
+   ],
+   "verified": "2027-01-01"
   },
   {
    "id": "uk-global-talent",
@@ -835,10 +938,14 @@
     [
      "GOV.UK：十年长居",
      "https://www.gov.uk/long-residence/eligibility"
+    ],
+    [
+     "GOV.UK 技术工签永居新规 HC 791",
+     "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
     ]
    ],
    "tips": [
-    "转技术工签后，按 Skilled Worker 五年永居资格的签证类别核算；十年长居另有计时规定"
+    "转技术工签后，按永居申请日及所选路径核对合资格居留年限。十年长居另有计时规定。"
    ]
   }
  ],
@@ -847,21 +954,21 @@
    "id": "denmark-collective-agreement-scheme",
    "name": "丹麦集体协议工签（Collective Agreement Scheme）",
    "type": "work",
-   "status": "upcoming",
-   "verified": "2026-12-02",
-   "summary": "2027-01-01 起开放：中国等指定国家的申请人可凭通过专项认证的雇主提供的全职 offer 申请，岗位须受认可的集体协议覆盖。",
+   "status": "open",
+   "verified": "2027-01-01",
+   "summary": "中国（含香港）等 16 国公民可申请。需雇主先获专项认证，岗位受认可集体协议覆盖且为全职，年薪至少 DKK 333,000。",
    "facts": [
     [
      "开放日期",
-     "2027-01-01，同时开放企业认证及居留和工签申请"
+     "2027-01-01 起接受雇主认证申请，获批后可递交个人申请"
     ],
     [
      "最低年薪",
-     "DKK 322,000（2026 年基准；按申请时公布的金额）"
+     "DKK 333,000（2027 年标准）"
     ],
     [
      "岗位",
-     "全职，适用计划认可且雇主受其约束的集体协议"
+     "全职，须受计划认可且雇主受其约束的集体协议覆盖"
     ],
     [
      "雇主",
@@ -869,7 +976,15 @@
     ],
     [
      "国籍",
-     "16 个指定国家，中国在列"
+     "16 个指定国家，列明中国（含香港），台湾未单列"
+    ],
+    [
+     "家属",
+     "配偶、注册伴侣或同居伴侣、同住未满 18 岁子女可申请随行"
+    ],
+    [
+     "申请费",
+     "主申请人 DKK 6,395，随行家属每人 DKK 2,805"
     ]
    ],
    "steps": [
@@ -888,21 +1003,30 @@
    ],
    "sources": [
     [
-     "SIRI：集体协议工签",
-     "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027"
+     "SIRI 申请条件、国籍名单和随行家属",
+     "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Overenskomstordningen/?anchor=B7BD550E903342B9B29BF717E1F1C6DF&callbackAnchor=082BDE90748A41A5A262931A48D1FADEB7BD550E903342B9B29BF717E1F1C6DF&callbackItem=523803A0C38F4A9C84E54973431F1659"
     ],
     [
-     "SIRI：2026-12-02 更新申请日期",
-     "https://nyidanmark.dk/en-GB/News-Front-Page/2026/11/Webinarer-Overenskomstordningen"
+     "SIRI 雇主认证",
+     "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Certification/Certification-under-the-Collective-Agreement-Scheme"
+    ],
+    [
+     "SIRI 开放时间和 2027 年门槛",
+     "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/Overenskomstordning-lancering"
+    ],
+    [
+     "SIRI 2027 年申请费",
+     "https://www.nyidanmark.dk/-/media/Files/SIRI/Diverse/Erhvervsforums-nyhedsbrev/Erhvervsforums-nyhedsbrev---december-2026.pdf#page=5"
     ],
     [
      "丹麦正式法令",
      "https://www.retsinformation.dk/eli/lta/2026/765/pdf"
-    ],
-    [
-     "丹麦工业联合会：适用国家与条件",
-     "https://www.danskindustri.dk/vi-radgiver-dig/personale/udenlandsk-arbejdskraft/rekruttering-og-tilknytning/certificeringsordningen-international-arbejdskraft/"
     ]
+   ],
+   "tips": [
+    "以申请人的国籍核对名单。居住地或工作地不能替代国籍条件。",
+    "雇主须确认集体协议和具体职位，符合该协议的全职要求。受监管职业另须核对丹麦执业许可。",
+    "薪资须汇入本人名下的丹麦银行账户。申请前查阅罚款记录等其他资格条件。"
    ]
   }
  ]

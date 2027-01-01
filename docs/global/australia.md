@@ -13,7 +13,7 @@
 </div>
 
 > [!NOTE]
-> 本篇依据 2026-10 对政府页面和公开资料的检索整理，核查深度低于欧洲篇，递交前请回到官方入口核对。
+> 本篇按路线更新。申请前请查对应官方网站，核对生效日期、适用证件和当期名额。
 
 ## 🏙️ 生活档案
 
@@ -43,8 +43,8 @@
 > **积分制直接永居，不需要雇主，但实际获邀分数很高。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>门槛</sub><br><b>≥65 分，实际常 75–85+</b></td><td width="33%" valign="top"><sub>年龄</sub><br><b>45 岁以下</b></td><td width="33%" valign="top"><sub>职业</sub><br><b>MLTSSL 清单</b></td></tr>
-<tr><td width="33%" valign="top"><sub>名额</sub><br><b>2026–27 年度 21,090</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>主申请人 AUD 6,135</b></td><td width="33%" valign="top"><sub>已有 EOI</sub><br><b>已递交的 EOI 仍有效，可导入新门户管理</b></td></tr>
+<tr><td width="33%" valign="top"><sub>现行积分门槛</sub><br><b>至少 65 分，达到门槛不保证获邀</b></td><td width="33%" valign="top"><sub>年龄</sub><br><b>45 岁以下</b></td><td width="33%" valign="top"><sub>职业</sub><br><b>MLTSSL 清单</b></td></tr>
+<tr><td width="33%" valign="top"><sub>名额</sub><br><b>2026–27 年度 21,090</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>主申请人 AUD 6,135</b></td><td width="33%" valign="top"><sub>新计分制度</sub><br><b>2027-04-02 起可按新制提交或更新 EOI，7 月 1 日起递签适用新制</b></td></tr>
 </table>
 
 ### 🗺️ 申请流程
@@ -63,7 +63,17 @@ flowchart LR
 3. **递交 EOI** — 2026-11-30 起通过 ImmiAccount 使用 SkillSelect
 4. **获邀后 60 天内递交**
 
-<sub>[↑ 回到顶部](#top)</sub>
+> [!WARNING]
+> **注意**
+> - 按现行制度获邀者，须在获邀后 60 天内且不晚于 2027-06-30 递签才能按旧制审理。
+
+<details><summary>🔗 官方来源</summary>
+
+- [Home Affairs 技术移民计分改革](https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470)
+
+</details>
+
+<sub>数据核查：2027-01-01 · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -126,7 +136,7 @@ flowchart LR
 
 ### 主要路线
 
-| 路线 | 要点 | 2026 关键数字 |
+| 路线 | 要点 | 当前门槛与时间 |
 |---|---|---|
 | **189 独立技术移民** | 职业在 MLTSSL 清单 + ≥65 分 + 获邀；45 岁以下；直接永居 | 2026–27 年度 21,090 个名额；实际获邀分数常在 75–85+；主申请费 AUD 6,135 |
 | 190 / 491 州担保 | 州政府提名，491 为偏远地区临时签 | 各州规则不同 |
@@ -141,6 +151,22 @@ flowchart LR
 
 - **2026-11-30 起**，通过 **ImmiAccount** 在新 SkillSelect 递交和管理 EOI。已递交的 EOI 继续有效并参与邀请，可按需导入 ImmiAccount 管理。未递交的草稿须重新创建。见 [Home Affairs 操作指引](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)。
 
+### 189、190、491 技术移民计分调整
+
+澳大利亚内政部已于 2026 年 12 月 15 日公布改革时间表。**2027 年 1 月仍沿用现行计分制度。**
+
+| 时间 | 影响 |
+|---|---|
+| 2027-04-02 起 | 可按新制度在 SkillSelect 提交或更新 EOI。已提交但未获邀者，应补全新计分所需资料 |
+| 2027-06-30 | 按旧制获邀者须在获邀后 60 天内、且不晚于此日递签，才能按旧制审理 |
+| 2027-07-01 起 | 新递交的签证申请适用新计分制度。工程、信息技术、会计专业的 Professional Year 不再加分 |
+
+新制度下，伴侣可按学历取得加分，无须为这项加分做职业评估。申报伴侣的高水平英语加分仍需语言评估。详见 [Home Affairs 计分改革公告](https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470)。
+
+### 462 打工度假（中国大陆护照）
+
+2026–27 年度注册期为 2026 年 6 月 4–25 日，现已截止。已注册者可查抽选通知，**2027 年 4 月 30 日是本年度抽选结束日**。下一轮注册日期请查 [Home Affairs 注册与抽选表](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process)。
+
 ### 入籍
 
 - 一般需在澳居住 4 年（其中永居身份 1 年），允许双重国籍。
@@ -153,6 +179,8 @@ flowchart LR
 
 - [Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing)
 - [Home Affairs：通过 ImmiAccount 使用 SkillSelect](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)
+- [Home Affairs 技术移民计分改革](https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470)
+- [Home Affairs 462 注册及抽选日程](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process)
 
 <div align="center">
 

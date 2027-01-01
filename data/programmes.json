@@ -718,11 +718,15 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "DKK 552,000 annual",
-  "verified": "2026-10-25",
+  "threshold": "DKK 571,000 annual",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/denmark-pay-limit-scheme-zh/",
   "sources": [
+   {
+    "title": "SIRI 2027 年普通及补充薪资标准和申请费",
+    "url": "https://www.nyidanmark.dk/-/media/Files/SIRI/Diverse/Erhvervsforums-nyhedsbrev/Erhvervsforums-nyhedsbrev---december-2026.pdf#page=5"
+   },
    {
     "title": "SIRI Pay Limit Scheme",
     "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-limit-scheme/"
@@ -908,11 +912,15 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 3,937 monthly",
-  "verified": "2026-10-25",
+  "threshold": "EUR 4,095 monthly",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/finland-eu-blue-card-zh/",
   "sources": [
+   {
+    "title": "Migri 2027 年工作许可薪资要求（芬兰语）",
+    "url": "https://migri.fi/ukk-tyonteko"
+   },
    {
     "title": "Finnish Immigration Service EU Blue Card",
     "url": "https://migri.fi/en/eu-blue-card"
@@ -937,11 +945,15 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 3,937 monthly",
-  "verified": "2026-10-25",
+  "threshold": "EUR 4,095 monthly",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/finland-specialist-residence-permit-zh/",
   "sources": [
+   {
+    "title": "Migri 2027 年工作许可薪资要求（芬兰语）",
+    "url": "https://migri.fi/ukk-tyonteko"
+   },
    {
     "title": "Finnish Immigration Service specialist residence permit",
     "url": "https://migri.fi/en/specialist"
@@ -1065,18 +1077,18 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 50,700 annual",
-  "verified": "2026-12-04",
+  "threshold": "EUR 53,100 annual",
+  "verified": "2027-01-01",
   "overview": "| 项目 | 当前规则 | 法律基础 | Residence Act Section 18g | 主要对象 | 外国高校毕业生和具有同等资质水平的人 | 工作 offer | 德国境内至少 6 个月的具体合格就业 | 2026 常规工资门槛 | EUR 50,700 gross annual salary | 2026 较低门槛 | 紧缺职业和新毕业生为 EUR 45,934.20，需 Federal Employment Agency 批准 | 无学位 IT 路线 | 某些 IT 专业人士可凭最近 7 年中至少 3 年相关 akademic-level 经验申请 | 有效期 | 合同期加 6 个月，最长 4 年 | 家庭 | 配偶和子女可随行， skilled workers 规则较便利 | 永居 | 满足条件时，可在 27 个月后申请；有 B1 德语可在 21 个月后申请 | 换工作 | 不需要事先许可，但前 12 个月主管机关可审查或反对",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/germany-eu-blue-card-zh/",
   "sources": [
    {
-    "title": "European Commission EU Blue Card",
-    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/eu-blue-card_en"
+    "title": "德国政府 2027 年蓝卡薪资标准",
+    "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card"
    },
    {
-    "title": "Make it in Germany EU Blue Card",
-    "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card?hl=en-US"
+    "title": "European Commission EU Blue Card",
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/eu-blue-card_en"
    },
    {
     "title": "Residence Act Section 18g EU Blue Card",
@@ -2290,11 +2302,15 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 5,942 monthly",
-  "verified": "2026-10-25",
+  "threshold": "EUR 6,168 monthly",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/netherlands-eu-blue-card-zh/",
   "sources": [
+   {
+    "title": "IND 2027 年高技术移民及蓝卡薪资标准",
+    "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+   },
    {
     "title": "IND European Blue Card residence permit",
     "url": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit"
@@ -2319,11 +2335,15 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 5,942 monthly",
-  "verified": "2026-10-25",
+  "threshold": "EUR 6,168 monthly",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/netherlands-highly-skilled-migrant-zh/",
   "sources": [
+   {
+    "title": "IND 2027 年高技术移民及蓝卡薪资标准",
+    "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+   },
    {
     "title": "IND Highly skilled migrant",
     "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
@@ -2550,11 +2570,19 @@
   "audience": "远程雇员或自由职业者",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 3,680 monthly",
-  "verified": "2026-10-26",
+  "threshold": "EUR 3,880 monthly",
+  "verified": "2027-01-01",
   "overview": "核心门槛是最近 3 个月平均月收入至少达到葡萄牙最低工资的 4 倍。2026 年以 EUR 920/月最低工资计算，远程工作收入门槛为 EUR 3,680/月。",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/portugal-digital-nomad-visa-zh/",
   "sources": [
+   {
+    "title": "葡萄牙 2027 年最低工资法令",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859"
+   },
+   {
+    "title": "葡萄牙远程工作居留签证实施细则第 31-A 条",
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592-201741490"
+   },
    {
     "title": "AIMA remote work residence permit page",
     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe"
@@ -2562,10 +2590,6 @@
    {
     "title": "gov.pt Foreigners Act digital nomad visa summary",
     "url": "https://www2.gov.pt/en/noticias/lei-dos-estrangeiros-pedidos-de-vistos-e-autorizacao-de-residencia-vao-ser-mais-simples"
-   },
-   {
-    "title": "Portugal Government minimum wage 2026 announcement",
-    "url": "https://portugal.gov.pt/en/gc25/communication/news/government-increases-minimum-wage-to-920-euros-in-2026"
    },
    {
     "title": "VFS Portugal UK national visa information",
@@ -2641,18 +2665,18 @@
   "audience": "在该国的技术工作",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 920 monthly",
-  "verified": "2026-10-26",
+  "threshold": "EUR 970 monthly",
+  "verified": "2027-01-01",
   "overview": "这条路线适合普通葡萄牙雇佣。工资必须符合葡萄牙劳动法；2026 年全国最低工资为 EUR 920/月。",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/portugal-subordinate-work-residence-permit-zh/",
   "sources": [
    {
-    "title": "AIMA subordinate work residence permit with residence visa",
-    "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1"
+    "title": "葡萄牙 2027 年最低工资法令",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859"
    },
    {
-    "title": "DGERT 2026 minimum wage",
-    "url": "https://www.dgert.gov.pt/retribuicao-minima-mensal-garantida-para-2026"
+    "title": "AIMA subordinate work residence permit with residence visa",
+    "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1"
    }
   ],
   "status": "open"
@@ -2967,11 +2991,19 @@
   "audience": "远程雇员或自由职业者",
   "family": "支持家庭成员",
   "pr": "可能通向永居",
-  "threshold": "EUR 2,442 monthly",
-  "verified": "2026-12-04",
+  "threshold": "EUR 3,000.67 monthly",
+  "verified": "2027-01-01",
   "overview": "",
   "letsmigrate": "https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/",
   "sources": [
+   {
+    "title": "西班牙官方公报：2027 年最低工资",
+    "url": "https://www.boe.es/eli/es/rd/2026/11/18/1013"
+   },
+   {
+    "title": "西班牙驻北京领馆：远程工作居留签证",
+    "url": "https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx"
+   },
    {
     "title": "Law 14/2013 international telework rules",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074"
@@ -2987,18 +3019,6 @@
    {
     "title": "Spain Washington consulate telework visa page",
     "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx"
-   },
-   {
-    "title": "La Moncloa 2026 minimum wage announcement",
-    "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20260217-referencia-rueda-de-prensa-ministros.aspx"
-   },
-   {
-    "title": "西班牙官方公报：2027 年最低工资",
-    "url": "https://www.boe.es/eli/es/rd/2026/11/18/1013"
-   },
-   {
-    "title": "西班牙驻北京领馆：远程工作居留签证",
-    "url": "https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx"
    }
   ],
   "status": "open"

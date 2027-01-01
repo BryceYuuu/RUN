@@ -4,9 +4,9 @@
 
 # 🇵🇹 葡萄牙 · Portugal
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-6-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--10--26-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-6-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2027--01--01-57606a)
 
-**数字游民 EUR 3,680/月；黄金签证不能买房；入籍改为 10 年**
+**数字游民月收入 EUR 3,880，D7 单人参考额 EUR 970/月**
 
 [💻 数字游民签证](#portugal-digital-nomad-visa) · [🧑‍💻 欧盟蓝卡](#portugal-eu-blue-card) · [🧑‍💻 高度合格活动居留许可](#portugal-highly-qualified-activity-residence-permit) · [🧑‍💻 受雇工作居留许可](#portugal-subordinate-work-residence-permit) · [🏖️ D7 被动收入签证](#portugal-d7-visa) · [💰 ARI 黄金签证](#portugal-ari-golden-visa) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
@@ -30,11 +30,11 @@
 
 | 路线 | 类型 | 门槛信号 | 家属 | 永居 | 状态 |
 |---|---|---|:-:|:-:|:-:|
-| [葡萄牙数字游民签证](#portugal-digital-nomad-visa) | 💻 数字游民 | EUR 3,680/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [葡萄牙数字游民签证](#portugal-digital-nomad-visa) | 💻 数字游民 | EUR 3,880/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [葡萄牙欧盟蓝卡](#portugal-eu-blue-card) | 🧑‍💻 技术工作 | EUR 30,492/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [葡萄牙高度合格活动居留许可](#portugal-highly-qualified-activity-residence-permit) | 🧑‍💻 技术工作 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| [葡萄牙受雇工作居留许可](#portugal-subordinate-work-residence-permit) | 🧑‍💻 技术工作 | EUR 920/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| [葡萄牙 D7 被动收入签证](#portugal-d7-visa) | 🏖️ 被动收入居留 | EUR 920/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [葡萄牙受雇工作居留许可](#portugal-subordinate-work-residence-permit) | 🧑‍💻 技术工作 | EUR 970/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [葡萄牙 D7 被动收入签证](#portugal-d7-visa) | 🏖️ 被动收入居留 | EUR 970/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [葡萄牙 ARI 黄金签证](#portugal-ari-golden-visa) | 💰 投资居留 | 投资 ≥ 250,000 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 
 <sub>门槛为主申请人的最低信号值，多与当地工资挂钩、每年调整，递交前以官方为准。</sub>
@@ -50,7 +50,7 @@
 > **为葡萄牙境外雇主或客户远程工作的人，凭收入申请居留；续签后可累积永居年限。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>收入门槛</sub><br><b>最近 3 个月平均 ≥ EUR 3,680/月（最低工资 920 × 4）</b></td><td width="33%" valign="top"><sub>家属加算</sub><br><b>配偶 +50%，每个子女 +30%（常见口径）</b></td><td width="33%" valign="top"><sub>签证</sub><br><b>短期停留 ≤1 年；或居留签证 120 天、2 次入境</b></td></tr>
+<tr><td width="33%" valign="top"><sub>收入门槛</sub><br><b>最近 3 个月平均 ≥ EUR 3,880/月（2027 年最低工资 970 × 4）</b></td><td width="33%" valign="top"><sub>家属加算</sub><br><b>家属另核生活来源证明，具体口径请查领馆与 AIMA</b></td><td width="33%" valign="top"><sub>签证</sub><br><b>短期停留 ≤1 年；或居留签证 120 天、2 次入境</b></td></tr>
 <tr><td width="33%" valign="top"><sub>居留卡</sub><br><b>首次 2 年，之后每次续 3 年</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>国家签证 EUR 110 + 服务费；AIMA 居留另计</b></td><td width="33%" valign="top"><sub>家属</sub><br><b>可团聚，但需核对两年等待规则</b></td></tr>
 <tr><td width="33%" valign="top"><sub>永居/入籍</sub><br><b>5 年可申请永居；入籍新规一般 10 年</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -96,20 +96,21 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 门槛跟随最低工资每年调整，2027 年会更高
+> - 申请时核对最低工资和最近 3 个月的远程工作收入证明。
 > - 数字游民卡不在'家属免两年等待'名单内，家属分开申请要算好时间
 > - 居住超过 183 天会成为葡萄牙税务居民，NHR 已于 2024 年废止
 
-<details><summary>🔗 官方来源（4）</summary>
+<details><summary>🔗 官方来源（5）</summary>
 
+- [葡萄牙 2027 年最低工资法令](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859)
+- [葡萄牙远程工作居留签证实施细则第 31-A 条](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592-201741490)
 - [AIMA remote work residence permit page](https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe)
 - [gov.pt Foreigners Act digital nomad visa summary](https://www2.gov.pt/en/noticias/lei-dos-estrangeiros-pedidos-de-vistos-e-autorizacao-de-residencia-vao-ser-mais-simples)
-- [Portugal Government minimum wage 2026 announcement](https://portugal.gov.pt/en/gc25/communication/news/government-increases-minimum-wage-to-920-euros-in-2026)
 - [VFS Portugal UK national visa information](https://visa.vfsglobal.com/one-pager/portugal/uk/english/index.html)
 
 </details>
 
-<sub>数据核查：2026-10-26 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/portugal-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/portugal-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -239,7 +240,7 @@ flowchart LR
 > **最普通的雇佣居留（第 88 条），只要求劳动合同合法合规。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>薪资</sub><br><b>符合劳动法即可（2026 最低工资 EUR 920/月）</b></td><td width="33%" valign="top"><sub>学历</sub><br><b>不是核心门槛</b></td><td width="33%" valign="top"><sub>卡期</sub><br><b>首次 2 年，续签每次 3 年</b></td></tr>
+<tr><td width="33%" valign="top"><sub>薪资</sub><br><b>须符合当地劳动法及适用协议，2027 年葡萄牙大陆最低工资 EUR 970/月</b></td><td width="33%" valign="top"><sub>学历</sub><br><b>不是核心门槛</b></td><td width="33%" valign="top"><sub>卡期</sub><br><b>首次 2 年，续签每次 3 年</b></td></tr>
 <tr><td width="33%" valign="top"><sub>家属</sub><br><b>一般需担保人持卡满 2 年（有例外）</b></td><td width="33%" valign="top"><sub>永居</sub><br><b>满 5 年可申请</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
@@ -278,12 +279,12 @@ flowchart LR
 
 <details><summary>🔗 官方来源（2）</summary>
 
+- [葡萄牙 2027 年最低工资法令](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859)
 - [AIMA subordinate work residence permit with residence visa](https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1)
-- [DGERT 2026 minimum wage](https://www.dgert.gov.pt/retribuicao-minima-mensal-garantida-para-2026)
 
 </details>
 
-<sub>数据核查：2026-10-26 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/portugal-subordinate-work-residence-permit-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/portugal-subordinate-work-residence-permit-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -293,10 +294,10 @@ flowchart LR
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E8%A2%AB%E5%8A%A8%E6%94%B6%E5%85%A5%E5%B1%85%E7%95%99-0e7490) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da) ![来源](https://img.shields.io/badge/%E6%9D%A5%E6%BA%90-RUN%20%E8%A1%A5%E5%85%85-e36209)
 
-> **被动收入达到最低工资（EUR 920/月）即可申请，是欧洲门槛最低的长期居留之一。**
+> **靠养老金、租金等自有收入在葡萄牙生活，2027 年首位成人的生活来源参考额为 EUR 970/月。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>主申请人</sub><br><b>被动收入 ≥ EUR 920/月（2026 最低工资）</b></td><td width="33%" valign="top"><sub>家属</sub><br><b>第二位成人 +50%（EUR 460），每个孩子 +30%（EUR 276）</b></td><td width="33%" valign="top"><sub>存款</sub><br><b>常见要求 1 年最低工资 EUR 11,040</b></td></tr>
+<tr><td width="33%" valign="top"><sub>主申请人</sub><br><b>生活来源参考额 EUR 970/月（2027 年葡萄牙大陆最低工资的 100%）</b></td><td width="33%" valign="top"><sub>家属</sub><br><b>第二位成人 +50%（EUR 485/月），每个孩子 +30%（EUR 291/月）</b></td><td width="33%" valign="top"><sub>按年换算</sub><br><b>首位成人 12 个月共 EUR 11,640，具体存款和收入证明以领馆为准</b></td></tr>
 <tr><td width="33%" valign="top"><sub>收入来源</sub><br><b>养老金、租金、股息、利息、知识产权等</b></td><td width="33%" valign="top"><sub>居留</sub><br><b>2 年，续 3 年</b></td><td width="33%" valign="top"><sub>续签居住</sub><br><b>连续 6 个月或累计 8 个月（每期）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>永居/入籍</sub><br><b>5 年永居；入籍 2026 新规一般 10 年</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -334,17 +335,18 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 刚好达标容易被拒，建议收入和存款留余量
-> - 门槛随最低工资每年上调
+> - 生活来源参考额按家庭人数增加。还须证明收入来源、持续性及住宿等条件。
+> - 最低工资调整时重新核对金额。
 
-<details><summary>🔗 来源（2）</summary>
+<details><summary>🔗 来源（3）</summary>
 
-- [Global Citizen Solutions: Portugal D7 (Oct 2026)](https://www.globalcitizensolutions.com/portugal-d7-visa/)
-- [Immigrant Invest: D7 income requirements](https://immigrantinvest.com/blog/portugal-d7-visa-income-requirements/)
+- [葡萄牙 2027 年最低工资法令](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859)
+- [AIMA 生活来源及家庭成员比例](https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia)
+- [葡萄牙政府 D7 申请说明](https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios)
 
 </details>
 
-<sub>数据核查：2026-10 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -425,13 +427,18 @@ flowchart LR
 
 ### 路线要点
 
+### D7 被动收入居留
+
+- 2027 年 1 月 1 日起，葡萄牙大陆最低工资调至 **EUR 970/月**。按首位成人 100%、第二位成人 50%、每个受养子女 30% 换算，一对夫妻和一个孩子的生活来源参考额为 **EUR 1,746/月**。[最低工资法令](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859) · [AIMA 家庭比例](https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia)
+- 养老金、租金、股息等来源需有稳定和持续的证明。月度生活来源、账户余额和住宿材料分别按受理领馆要求准备。
+
 ### 数字游民签证（远程工作居留）
-- **收入门槛**：最近 3 个月平均月收入 ≥ 4 倍葡萄牙最低工资。2026 年最低工资 EUR 920 → **EUR 3,680/月**（每年随最低工资调整）。
+- **收入门槛**：最近 3 个月的远程工作月收入平均须达最低工资的 4 倍。2027 年为 EUR 970 × 4，即 **EUR 3,880/月**。[实施细则第 31-A 条](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592-201741490)
 - **两种签法**：短期停留签证（90 天–1 年，不转居留）；居留签证（>1 年，入境后 120 天内、最多 2 次入境，去 AIMA 换居留卡）。
 - **居留卡**：首次 2 年，之后每次续 3 年。
 - **费用**：国家签证费 EUR 110（英国 VFS 示例，另有服务费）。
 - **家庭**：配偶、未成年子女、在葡读书的受抚养成年子女、受抚养父母等。注意：数字游民卡**不在**"免两年等待"的类别里，家属分开申请要核对时间。
-- **别搞混**：D7 是被动收入签证，不是数字游民签证。
+- **收入来源**：远程工作看雇佣或服务收入，D7 主要看养老金、租金等自有收入。
 
 ### ARI 黄金签证（投资居留）
 - **2023 年住房改革后，买房和单纯转账两条路都已关闭**。现行选项：
@@ -454,7 +461,7 @@ flowchart LR
 
 | 路线 | 法律依据 | 薪资信号 | 学历要求 |
 |---|---|---|---|
-| 普通受雇工作 | 第 88 条 | 合法即可（2026 最低工资 EUR 920/月） | 非核心 |
+| 普通受雇工作 | 第 88 条 | 适用当地劳动法和相关协议，2027 年大陆最低工资 EUR 970/月 | 非核心 |
 | 高度合格活动 | 第 90 条 | 平均工资 1.5 倍（特定职业 1.2 倍） | 学历/专业证明 |
 | Tech Visa | 第 90 条（认证企业） | ≥ 2.5 倍 IAS | ISCED 6 级，或 5 级 + 5 年经验 |
 | 欧盟蓝卡 | 第 121-A 条起 | 平均工资 1.5 倍，按 2025 年数据推算约 **EUR 30,492/年** | 高等资质 |

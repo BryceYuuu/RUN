@@ -4,9 +4,9 @@
 
 # 🇩🇰 丹麦 · Denmark
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-DKK%20%E5%85%8B%E6%9C%97-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--12--02-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-DKK%20%E5%85%8B%E6%9C%97-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2027--01--01-57606a)
 
-**2027-01 起开放集体协议工签，中国在列，雇主需认证**
+**集体协议工签年薪 DKK 333,000 起，雇主须先获专项认证**
 
 [🧑‍💻 Pay Limit Scheme](#denmark-pay-limit-scheme) · [🧑‍💻 集体协议工签（Collective Agreement Scheme）](#denmark-collective-agreement-scheme) · [🚀 Startup Denmark 替代路线](#denmark-startup-denmark) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
@@ -30,8 +30,8 @@
 
 | 路线 | 类型 | 门槛信号 | 家属 | 永居 | 状态 |
 |---|---|---|:-:|:-:|:-:|
-| [丹麦 Pay Limit Scheme](#denmark-pay-limit-scheme) | 🧑‍💻 技术工作 | DKK 552,000/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| [丹麦集体协议工签（Collective Agreement Scheme）](#denmark-collective-agreement-scheme) | 🧑‍💻 技术工作 | DKK 322,000/年（2026 年基准） | ⚠️ 需核查 | ✅ 可能 | 📅 即将开放 |
+| [丹麦 Pay Limit Scheme](#denmark-pay-limit-scheme) | 🧑‍💻 技术工作 | DKK 571,000/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [丹麦集体协议工签（Collective Agreement Scheme）](#denmark-collective-agreement-scheme) | 🧑‍💻 技术工作 | DKK 333,000/年 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [丹麦 Startup Denmark 替代路线](#denmark-startup-denmark) | 🚀 创业 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 
 <sub>门槛为主申请人的最低信号值，多与当地工资挂钩、每年调整，递交前以官方为准。</sub>
@@ -44,11 +44,11 @@
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da)
 
-> **丹麦不签蓝卡，高薪走 Pay Limit：年薪 DKK 55.2 万，不限学历和行业。**
+> **丹麦普通薪资门槛计划要求年薪至少 DKK 571,000，补充计划另有条件。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>年薪</sub><br><b>≥ DKK 552,000</b></td><td width="33%" valign="top"><sub>补充方案</sub><br><b>DKK 446,000 + 附加条件</b></td><td width="33%" valign="top"><sub>要求</sub><br><b>丹麦银行账户、每周 ≥30 小时</b></td></tr>
-<tr><td width="33%" valign="top"><sub>费用</sub><br><b>DKK 6,810</b></td><td width="33%" valign="top"><sub>审理</sub><br><b>1 个月（最长 3 个月）</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>年薪</sub><br><b>2027 年 ≥ DKK 571,000</b></td><td width="33%" valign="top"><sub>补充方案</sub><br><b>DKK 462,000/年，另查岗位公示等条件</b></td><td width="33%" valign="top"><sub>要求</sub><br><b>丹麦银行账户、每周 ≥30 小时</b></td></tr>
+<tr><td width="33%" valign="top"><sub>费用</sub><br><b>DKK 6,395</b></td><td width="33%" valign="top"><sub>审理</sub><br><b>1 个月（最长 3 个月）</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <table><tr>
@@ -79,10 +79,11 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 正面清单职业可走另一条路
+> - 另可按职业代码、学历和有效期核对 2027 年 1 月更新的紧缺职业清单。
 
-<details><summary>🔗 官方来源（4）</summary>
+<details><summary>🔗 官方来源（5）</summary>
 
+- [SIRI 2027 年普通及补充薪资标准和申请费](https://www.nyidanmark.dk/-/media/Files/SIRI/Diverse/Erhvervsforums-nyhedsbrev/Erhvervsforums-nyhedsbrev---december-2026.pdf#page=5)
 - [SIRI Pay Limit Scheme](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-limit-scheme/)
 - [SIRI Pay Limit Scheme minimum amount](https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Minimum-amounts/Pay-Limit-Scheme%27s-minimum-amount)
 - [SIRI Positive List for People with a Higher Education](https://www.nyidanmark.dk/en-GB/Applying/Work/Positive%20list%20higher%20education)
@@ -90,7 +91,7 @@ flowchart LR
 
 </details>
 
-<sub>数据核查：2026-10-25 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/denmark-pay-limit-scheme-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/denmark-pay-limit-scheme-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -98,13 +99,14 @@ flowchart LR
 
 ## 🧑‍💻 丹麦集体协议工签（Collective Agreement Scheme）
 
-![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%8D%B3%E5%B0%86%E5%BC%80%E6%94%BE-0969da) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E9%9C%80%E6%A0%B8%E6%9F%A5-8b949e) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da) ![来源](https://img.shields.io/badge/%E6%9D%A5%E6%BA%90-RUN%20%E8%A1%A5%E5%85%85-e36209)
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da) ![来源](https://img.shields.io/badge/%E6%9D%A5%E6%BA%90-RUN%20%E8%A1%A5%E5%85%85-e36209)
 
-> **2027-01-01 起开放：中国等指定国家的申请人可凭通过专项认证的雇主提供的全职 offer 申请，岗位须受认可的集体协议覆盖。**
+> **中国（含香港）等 16 国公民可申请。需雇主先获专项认证，岗位受认可集体协议覆盖且为全职，年薪至少 DKK 333,000。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>开放日期</sub><br><b>2027-01-01，同时开放企业认证及居留和工签申请</b></td><td width="33%" valign="top"><sub>最低年薪</sub><br><b>DKK 322,000（2026 年基准；按申请时公布的金额）</b></td><td width="33%" valign="top"><sub>岗位</sub><br><b>全职，适用计划认可且雇主受其约束的集体协议</b></td></tr>
-<tr><td width="33%" valign="top"><sub>雇主</sub><br><b>先取得 SIRI 的本计划认证</b></td><td width="33%" valign="top"><sub>国籍</sub><br><b>16 个指定国家，中国在列</b></td><td width="33%" valign="top"></td></tr>
+<tr><td width="33%" valign="top"><sub>开放日期</sub><br><b>2027-01-01 起接受雇主认证申请，获批后可递交个人申请</b></td><td width="33%" valign="top"><sub>最低年薪</sub><br><b>DKK 333,000（2027 年标准）</b></td><td width="33%" valign="top"><sub>岗位</sub><br><b>全职，须受计划认可且雇主受其约束的集体协议覆盖</b></td></tr>
+<tr><td width="33%" valign="top"><sub>雇主</sub><br><b>先取得 SIRI 的本计划认证</b></td><td width="33%" valign="top"><sub>国籍</sub><br><b>16 个指定国家，列明中国（含香港），台湾未单列</b></td><td width="33%" valign="top"><sub>家属</sub><br><b>配偶、注册伴侣或同居伴侣、同住未满 18 岁子女可申请随行</b></td></tr>
+<tr><td width="33%" valign="top"><sub>申请费</sub><br><b>主申请人 DKK 6,395，随行家属每人 DKK 2,805</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 ### 🗺️ 申请流程
@@ -121,16 +123,23 @@ flowchart LR
 2. **雇主申请 SIRI 认证** — 2027-01-01 起可递交
 3. **申请居留和工作许可** — 雇主获认证、拿到符合条件的全职 offer 后按 SIRI 指引递交
 
-<details><summary>🔗 来源（4）</summary>
+> [!WARNING]
+> **注意**
+> - 以申请人的国籍核对名单。居住地或工作地不能替代国籍条件。
+> - 雇主须确认集体协议和具体职位，符合该协议的全职要求。受监管职业另须核对丹麦执业许可。
+> - 薪资须汇入本人名下的丹麦银行账户。申请前查阅罚款记录等其他资格条件。
 
-- [SIRI：集体协议工签](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027)
-- [SIRI：2026-12-02 更新申请日期](https://nyidanmark.dk/en-GB/News-Front-Page/2026/11/Webinarer-Overenskomstordningen)
+<details><summary>🔗 来源（5）</summary>
+
+- [SIRI 申请条件、国籍名单和随行家属](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Overenskomstordningen/?anchor=B7BD550E903342B9B29BF717E1F1C6DF&callbackAnchor=082BDE90748A41A5A262931A48D1FADEB7BD550E903342B9B29BF717E1F1C6DF&callbackItem=523803A0C38F4A9C84E54973431F1659)
+- [SIRI 雇主认证](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Certification/Certification-under-the-Collective-Agreement-Scheme)
+- [SIRI 开放时间和 2027 年门槛](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/Overenskomstordning-lancering)
+- [SIRI 2027 年申请费](https://www.nyidanmark.dk/-/media/Files/SIRI/Diverse/Erhvervsforums-nyhedsbrev/Erhvervsforums-nyhedsbrev---december-2026.pdf#page=5)
 - [丹麦正式法令](https://www.retsinformation.dk/eli/lta/2026/765/pdf)
-- [丹麦工业联合会：适用国家与条件](https://www.danskindustri.dk/vi-radgiver-dig/personale/udenlandsk-arbejdskraft/rekruttering-og-tilknytning/certificeringsordningen-international-arbejdskraft/)
 
 </details>
 
-<sub>数据核查：2026-12-02 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · 本条为 RUN 补充路线（LetsMigrate 未收录），来源见上 · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -143,7 +152,7 @@ flowchart LR
 > **专家委员会批准的创业项目才能申请，每年只有 75 个名额。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>名额</sub><br><b>每年 75 个</b></td><td width="33%" valign="top"><sub>团队</sub><br><b>最多 3 名创始人</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>DKK 3,060</b></td></tr>
+<tr><td width="33%" valign="top"><sub>名额</sub><br><b>每年 75 个</b></td><td width="33%" valign="top"><sub>团队</sub><br><b>最多 3 名创始人</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>按 SIRI 创业申请当期费率核对</b></td></tr>
 <tr><td width="33%" valign="top"><sub>期限</sub><br><b>2 年，续 3 年</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
@@ -196,18 +205,27 @@ flowchart LR
 ### 技术工作路线（SIRI 审批）
 | 路线 | 适用 | 门槛或状态 |
 |---|---|---|
-| **Pay Limit 薪资门槛计划** | 高薪丹麦工作，不限学历和行业 | **DKK 552,000/年**（DKK 46,000/月） |
-| 补充薪资门槛计划 | 门槛略低，附加条件 | DKK 446,000/年 |
-| 正面清单（高等教育/技工） | 职位在当前紧缺清单 + 相应学历 | 清单 2026-10-01 更新 |
+| **Pay Limit 薪资门槛计划** | 高薪丹麦工作，不限学历和行业 | **DKK 571,000/年**（月均约 DKK 47,583） |
+| 补充薪资门槛计划 | 门槛略低，附加条件 | DKK 462,000/年 |
+| 正面清单（高等教育/技工） | 职位在当前紧缺清单 + 相应学历 | 清单 2027-01-01 更新 |
 | 快速通道（Fast-track） | 雇主获 SIRI 认证 | 按具体轨道 |
-| **集体协议工签** | 中国等指定国家的申请人，持受认可集体协议覆盖的全职 offer，雇主先获该计划认证 | **DKK 322,000/年（2026 年基准）**，2027-01-01 起开放 |
+| **集体协议工签** | 指定国家公民，持合资格集体协议覆盖的全职 offer，雇主先获该计划认证 | **DKK 333,000/年** |
 
 - Pay Limit：需丹麦工作 offer、丹麦标准薪资和劳动条件、**丹麦银行账户**、每周 ≥30 小时；食堂、车、手机、住房等福利一般不计入薪资。
-- **费用**：DKK 6,810（主要工作路线）；**审理**：通常 1 个月，需补件最长 3 个月。
+- **费用**：2027 年主要雇佣类工签申请费 DKK 6,395，随行家属每人 DKK 2,805。[SIRI 年度门槛与费用通报](https://www.nyidanmark.dk/-/media/Files/SIRI/Diverse/Erhvervsforums-nyhedsbrev/Erhvervsforums-nyhedsbrev---december-2026.pdf#page=5)
+
+### 集体协议工签（Collective Agreement Scheme）
+
+- **先查雇主**。自 2027 年 1 月 1 日起，企业可以申请 SIRI 专项认证。雇主获批后，才可为符合条件的员工递交申请。雇主须确认具体协议、职位以及按该协议界定的全职工作。[企业认证要求](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Certification/Certification-under-the-Collective-Agreement-Scheme)
+- **再查个人条件**。SIRI 的 16 国名单列明中国（含香港），台湾未单列。年薪至少 DKK 333,000，还须满足工资支付、工作条件等要求，受监管职业须另查执业许可。配偶、注册伴侣或同居伴侣及同住未满 18 岁子女可申请随行。[国籍清单与完整条件](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Overenskomstordningen/?anchor=B7BD550E903342B9B29BF717E1F1C6DF&callbackAnchor=082BDE90748A41A5A262931A48D1FADEB7BD550E903342B9B29BF717E1F1C6DF&callbackItem=523803A0C38F4A9C84E54973431F1659)
+
+### 紧缺职业清单（Positive Lists）
+
+2027 年 1 月 1 日更新。拿到具体职位后，在[高等教育职业清单](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education)或[技能职业清单](https://nyidanmark.dk/en-GB/You-want-to-apply/Work/The-Positive-Lists/Positive-List-for-skilled-work)核对职业代码、学历或技能要求，以及岗位保留至何日。例如 IT 工程师可查高等教育清单，厨师可查技能清单。清单条目数不代表签证名额。
 
 ### Startup Denmark
 - 先由专家委员会评审商业计划（创新性、可扩展性、团队、市场、丹麦契合度），最多 3 名创始人可联合提交。
-- 通过后向 SIRI 申请居留和工作许可，**首次费用 DKK 3,060**，需证明能负担本人和家属生活。
+- 通过后向 SIRI 申请居留和工作许可，费用按 [SIRI 创业申请页](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Start-up-Denmark/)核对，需证明能负担本人和家属生活。
 - **每年 75 个名额**；首次最长 2 年，每次续签最长 3 年。
 - 不是远程工作签证。
 

@@ -4,16 +4,16 @@
 
 # 🇳🇱 荷兰 · Netherlands
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--10--25-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2027--01--01-57606a)
 
-**高技术移民 30 岁以下 EUR 4,357/月，需认可雇主**
+**高技术移民未满 30 岁月薪 EUR 4,523，需认可雇主**
 
 [🧑‍💻 欧盟蓝卡](#netherlands-eu-blue-card) · [🧑‍💻 高技术移民](#netherlands-highly-skilled-migrant) · [🧾 自雇和初创签证替代路线](#netherlands-self-employed-startup-visa) · [📖 深度解读](#deep) · [🔗 延伸阅读](#more)
 
 </div>
 
 > [!TIP]
-> **一句话判断**：欧盟 + 申根 + 欧元区，英语普及率极高。**没有数字游民签证**。技术移民主线是 **高技术移民（Kennismigrant / HSM）** 和 **欧盟蓝卡**：雇主若是 IND 认可担保人，HSM 通常更简单，**30 岁以下门槛只要 EUR 4,357/月**，应届生"找工作年"后更低到 EUR 3,122/月。创业看自雇（积分制）和初创签证（需孵化器）。
+> **一句话判断**：欧盟 + 申根 + 欧元区，英语普及率极高。**没有数字游民签证**。技术移民主线是 **高技术移民（Kennismigrant / HSM）** 和 **欧盟蓝卡**：雇主若是 IND 认可担保人，HSM 通常更简单，**未满 30 岁首次申请的通常门槛为 EUR 4,523/月**，符合找工作年等优惠条件者可按 EUR 3,241/月核对。创业看自雇（积分制）和初创签证（需孵化器）。
 
 ## 🏙️ 生活与身份档案
 
@@ -30,8 +30,8 @@
 
 | 路线 | 类型 | 门槛信号 | 家属 | 永居 | 状态 |
 |---|---|---|:-:|:-:|:-:|
-| [荷兰欧盟蓝卡](#netherlands-eu-blue-card) | 🧑‍💻 技术工作 | EUR 5,942/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| [荷兰高技术移民](#netherlands-highly-skilled-migrant) | 🧑‍💻 技术工作 | EUR 5,942/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [荷兰欧盟蓝卡](#netherlands-eu-blue-card) | 🧑‍💻 技术工作 | EUR 6,168/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [荷兰高技术移民](#netherlands-highly-skilled-migrant) | 🧑‍💻 技术工作 | EUR 6,168/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [荷兰自雇和初创签证替代路线](#netherlands-self-employed-startup-visa) | 🧾 自雇 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 
 <sub>门槛为主申请人的最低信号值，多与当地工资挂钩、每年调整，递交前以官方为准。</sub>
@@ -44,16 +44,16 @@
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da)
 
-> **雇主不是认可担保人、或需要欧盟流动时选蓝卡；门槛 5,942 欧/月。**
+> **对雇主无 IND 认可担保人要求。2027 年蓝卡标准月薪 EUR 6,168，符合条件的毕业生可用降低档。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>标准</sub><br><b>EUR 5,942/月</b></td><td width="33%" valign="top"><sub>应届降低</sub><br><b>EUR 4,754/月</b></td><td width="33%" valign="top"><sub>学历</sub><br><b>需学历评估或经验证明</b></td></tr>
+<tr><td width="33%" valign="top"><sub>标准</sub><br><b>税前 EUR 6,168/月，不含假期津贴</b></td><td width="33%" valign="top"><sub>应届降低</sub><br><b>EUR 4,935/月（须符合蓝卡降低条件）</b></td><td width="33%" valign="top"><sub>学历</sub><br><b>需学历评估或经验证明</b></td></tr>
 <tr><td width="33%" valign="top"><sub>审理</sub><br><b>30 / 45 / 90 天</b></td><td width="33%" valign="top"><sub>长期居民</sub><br><b>荷兰 2 年 + 他国蓝卡 ≥12 个月可走欧盟路径</b></td><td width="33%" valign="top"></td></tr>
 </table>
 
 <table><tr>
 <td width="50%" valign="top">✅ <b>适合</b><ul><li>雇主非认可担保人</li><li>未来可能去其他欧盟国家</li></ul></td>
-<td width="50%" valign="top">❌ <b>不适合</b><ul><li>30 岁以下且薪资 < 5,942（HSM 更合适）</li></ul></td>
+<td width="50%" valign="top">❌ <b>不适合</b><ul><li>月薪低于适用的蓝卡门槛，可另查认可雇主担保的高技术移民路径。</li></ul></td>
 </tr></table>
 
 ### 🗺️ 申请流程
@@ -80,15 +80,16 @@ flowchart LR
 > **注意**
 > - 认可担保人递交的审理更快
 
-<details><summary>🔗 官方来源（3）</summary>
+<details><summary>🔗 官方来源（4）</summary>
 
+- [IND 2027 年高技术移民及蓝卡薪资标准](https://ind.nl/en/news/fees-and-required-amounts-for-2027-known)
 - [IND European Blue Card residence permit](https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit)
 - [IND required amounts income requirements](https://ind.nl/en/required-amounts-income-requirements)
 - [IND recognition as sponsor](https://ind.nl/en/residence-permits/work/apply-for-recognition-as-sponsor)
 
 </details>
 
-<sub>数据核查：2026-10-25 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/netherlands-eu-blue-card-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/netherlands-eu-blue-card-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -98,10 +99,10 @@ flowchart LR
 
 ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C-0f766e) ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%94%BE-2ea44f) ![家属](https://img.shields.io/badge/%E5%AE%B6%E5%B1%9E-%E5%8F%AF%E5%B8%A6-0969da) ![永居](https://img.shields.io/badge/%E6%B0%B8%E5%B1%85-%E5%8F%AF%E8%83%BD-0969da)
 
-> **雇主是 IND 认可担保人时最省事的路线，30 岁以下月薪 4,357 欧即可。**
+> **需 IND 认可担保人。2027 年首次申请时，未满 30 岁通常须月薪 EUR 4,523，30 岁及以上通常须 EUR 6,168。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>30 岁及以上</sub><br><b>EUR 5,942/月</b></td><td width="33%" valign="top"><sub>30 岁以下</sub><br><b>EUR 4,357/月</b></td><td width="33%" valign="top"><sub>降低标准</sub><br><b>EUR 3,122/月（应届/找工作年/研究人员）</b></td></tr>
+<tr><td width="33%" valign="top"><sub>30 岁及以上</sub><br><b>EUR 6,168/月</b></td><td width="33%" valign="top"><sub>30 岁以下</sub><br><b>EUR 4,523/月</b></td><td width="33%" valign="top"><sub>降低标准</sub><br><b>EUR 3,241/月（符合找工作年等优惠条件者）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>雇主</sub><br><b>必须是 IND 认可担保人</b></td><td width="33%" valign="top"><sub>学历</sub><br><b>不要求</b></td><td width="33%" valign="top"><sub>失业</sub><br><b>3 个月找工作期（持有 ≥2 年为 6 个月）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>永居</sub><br><b>5 年</b></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
@@ -137,18 +138,18 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 金额为税前社保工资，不含 8% 假期津贴
-> - 每年 1 月 1 日调整
+> - 按税前固定月薪核对，不计假期津贴。续签或换雇主时请查适用金额及生效日期。
 
-<details><summary>🔗 官方来源（3）</summary>
+<details><summary>🔗 官方来源（4）</summary>
 
+- [IND 2027 年高技术移民及蓝卡薪资标准](https://ind.nl/en/news/fees-and-required-amounts-for-2027-known)
 - [IND Highly skilled migrant](https://ind.nl/en/residence-permits/work/highly-skilled-migrant)
 - [IND required amounts income requirements](https://ind.nl/en/required-amounts-income-requirements)
 - [IND recognition as sponsor](https://ind.nl/en/residence-permits/work/apply-for-recognition-as-sponsor)
 
 </details>
 
-<sub>数据核查：2026-10-25 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/netherlands-highly-skilled-migrant-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/netherlands-highly-skilled-migrant-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -161,7 +162,7 @@ flowchart LR
 > **自雇走积分制，初创需孵化器背书且只有 1 年，之后要转自雇。**
 
 <table>
-<tr><td width="33%" valign="top"><sub>自雇评估</sub><br><b>积分制：各维度 ≥30 分，或经验 45 + 计划 45</b></td><td width="33%" valign="top"><sub>初创</sub><br><b>需认可孵化器，1 年不可续</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>EUR 423</b></td></tr>
+<tr><td width="33%" valign="top"><sub>自雇评估</sub><br><b>积分制：各维度 ≥30 分，或经验 45 + 计划 45</b></td><td width="33%" valign="top"><sub>初创</sub><br><b>需认可孵化器，1 年不可续</b></td><td width="33%" valign="top"><sub>费用</sub><br><b>首次申请 EUR 438（2027）</b></td></tr>
 <tr><td width="33%" valign="top"><sub>审理</sub><br><b>90 天，可延 6 个月</b></td><td width="33%" valign="top"><sub>首期</sub><br><b>自雇一般 2 年</b></td><td width="33%" valign="top"><sub>条约路线</sub><br><b>仅美国（资本 EUR 4,500）和日本</b></td></tr>
 </table>
 
@@ -221,17 +222,17 @@ flowchart LR
 
 ### 路线要点
 
-### 高技术移民（HSM）vs 欧盟蓝卡（2026 IND 金额，月税前社保工资，不含假期津贴）
+### 高技术移民（HSM）vs 欧盟蓝卡（2027 年首次申请，月薪税前金额，不含假期津贴）
 | 情形 | HSM | 欧盟蓝卡 |
 |---|---|---|
-| 30 岁及以上 | **EUR 5,942** | **EUR 5,942** |
-| 30 岁以下 | **EUR 4,357** | EUR 5,942 |
-| 降低标准（应届生/找工作年/研究人员） | **EUR 3,122** | EUR 4,754 |
+| 30 岁及以上 | **EUR 6,168** | **EUR 6,168** |
+| 30 岁以下 | **EUR 4,523** | EUR 6,168 |
+| 降低标准（两类优惠资格分别核对） | **EUR 3,241** | EUR 4,935 |
 | 雇主要求 | 必须是 IND 认可担保人 | 不要求认可担保人（认可的更快） |
 | 学历 | 不卡学历 | 需学历评估或职业经验证明 |
 | 欧盟流动 | 无 | 可短期/长期跨国流动 |
 
-- 每年 1 月 1 日调整金额。
+- 每年 1 月 1 日调整金额。首次申请和续签按申请日核对，换雇主按新工作开始日核对。满 30 岁后留在原雇主续签可能仍适用较低年龄档。[IND 年度公告](https://ind.nl/en/news/fees-and-required-amounts-for-2027-known) · [续签和换雇主适用表](https://ind.nl/en/required-amounts-income-requirements)
 - **审理**：蓝卡认可担保人、长期流动、同时递交家属的 30 天；部分转换 45 天；其他 90 天。
 - **失业**：两条路都有 3 个月找工作期（持有 ≥2 年为 6 个月），不超过居留有效期。
 - **永居**：一般连续 5 年；蓝卡持有人在荷兰连续 2 年 + 之前在其他欧盟国持蓝卡 ≥12 个月，可走欧盟长期居民路径。
@@ -243,7 +244,7 @@ flowchart LR
 |---|---|---|
 | 评估 | 积分制：三个维度各 ≥30 分，或个人经验 45 + 商业计划 45 | 须有认可的孵化器（facilitator），创新产品/服务 |
 | 首次期限 | 一般最长 2 年 | **1 年，不能延期**，之后转自雇 |
-| 费用 | EUR 423 | EUR 423 |
+| [首次申请费（2027）](https://ind.nl/en/fees-costs-of-an-application) | EUR 438 | EUR 438 |
 | 审理 | 90 天，需 RVO/OCW 意见时可延 6 个月 | 同左 |
 
 - 要证明业务对荷兰有附加值；"我在网上赚钱"不够。需注册 KVK（商会）、税务、保险。

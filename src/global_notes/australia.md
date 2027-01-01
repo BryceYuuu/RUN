@@ -7,7 +7,7 @@
 
 ## 主要路线
 
-| 路线 | 要点 | 2026 关键数字 |
+| 路线 | 要点 | 当前门槛与时间 |
 |---|---|---|
 | **189 独立技术移民** | 职业在 MLTSSL 清单 + ≥65 分 + 获邀；45 岁以下；直接永居 | 2026–27 年度 21,090 个名额；实际获邀分数常在 75–85+；主申请费 AUD 6,135 |
 | 190 / 491 州担保 | 州政府提名，491 为偏远地区临时签 | 各州规则不同 |
@@ -21,6 +21,22 @@
 ## SkillSelect 申请入口
 
 - **2026-11-30 起**，通过 **ImmiAccount** 在新 SkillSelect 递交和管理 EOI。已递交的 EOI 继续有效并参与邀请，可按需导入 ImmiAccount 管理。未递交的草稿须重新创建。见 [Home Affairs 操作指引](https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx)。
+
+## 189、190、491 技术移民计分调整
+
+澳大利亚内政部已于 2026 年 12 月 15 日公布改革时间表。**2027 年 1 月仍沿用现行计分制度。**
+
+| 时间 | 影响 |
+|---|---|
+| 2027-04-02 起 | 可按新制度在 SkillSelect 提交或更新 EOI。已提交但未获邀者，应补全新计分所需资料 |
+| 2027-06-30 | 按旧制获邀者须在获邀后 60 天内、且不晚于此日递签，才能按旧制审理 |
+| 2027-07-01 起 | 新递交的签证申请适用新计分制度。工程、信息技术、会计专业的 Professional Year 不再加分 |
+
+新制度下，伴侣可按学历取得加分，无须为这项加分做职业评估。申报伴侣的高水平英语加分仍需语言评估。详见 [Home Affairs 计分改革公告](https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470)。
+
+## 462 打工度假（中国大陆护照）
+
+2026–27 年度注册期为 2026 年 6 月 4–25 日，现已截止。已注册者可查抽选通知，**2027 年 4 月 30 日是本年度抽选结束日**。下一轮注册日期请查 [Home Affairs 注册与抽选表](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process)。
 
 ## 入籍
 

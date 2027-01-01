@@ -4,7 +4,7 @@
 
 # 🇪🇸 西班牙 · Spain
 
-![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2026--12--04-57606a)
+![欧盟](https://img.shields.io/badge/%E6%AC%A7%E7%9B%9F-%E6%98%AF-2ea44f) ![申根](https://img.shields.io/badge/%E7%94%B3%E6%A0%B9-%E6%98%AF-2ea44f) ![货币](https://img.shields.io/badge/%E8%B4%A7%E5%B8%81-EUR-0969da) ![收录路线](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E8%B7%AF%E7%BA%BF-3-6e40c9) ![数据核查](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%A0%B8%E6%9F%A5-2027--01--01-57606a)
 
 **数字游民按 200% SMI；2027 年折合约 EUR 3,001/月**
 
@@ -30,7 +30,7 @@
 
 | 路线 | 类型 | 门槛信号 | 家属 | 永居 | 状态 |
 |---|---|---|:-:|:-:|:-:|
-| [西班牙数字游民签证](#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,442/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| [西班牙数字游民签证](#spain-digital-nomad-visa) | 💻 数字游民 | EUR 3,000.67/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [西班牙非营利居留（No Lucrativa / NLV）](#spain-non-lucrative-visa) | 🏖️ 被动收入居留 | EUR 2,400/月 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | [西班牙 Golden Visa](#spain-golden-visa) | 💰 投资居留 | — | — | — | ⛔ 已关闭 |
 
@@ -95,23 +95,22 @@ flowchart LR
 
 > [!WARNING]
 > **注意**
-> - 2026 年 EUR 2,442 是按月 SMI 算出的信号值；按年额平摊 12 个月约 EUR 2,849。材料金额以领馆或 UGE 口径为准
+> - 2027 年 SMI 为 EUR 1,286 × 14 薪。主申请人按全年金额的两倍平摊至 12 个月为约 EUR 3,000.67/月，材料金额以领馆或 UGE 口径为准。
 > - 社保是强制的，这一条最常卡住中国公司员工
 > - Article 93 特殊税制不会自动适用，需单独用 Form 149 申请
 
-<details><summary>🔗 官方来源（7）</summary>
+<details><summary>🔗 官方来源（6）</summary>
 
+- [西班牙官方公报：2027 年最低工资](https://www.boe.es/eli/es/rd/2026/11/18/1013)
+- [西班牙驻北京领馆：远程工作居留签证](https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx)
 - [Law 14/2013 international telework rules](https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074)
 - [UGE international teleworkers page](https://ciudadaniaexterior.inclusion.gob.es/web/unidadgrandesempresas/teletrabajadores)
 - [UGE international teleworker documentation PDF](https://ciudadaniaexterior.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-pagina-web-titular-v2)
 - [Spain Washington consulate telework visa page](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx)
-- [La Moncloa 2026 minimum wage announcement](https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20260217-referencia-rueda-de-prensa-ministros.aspx)
-- [西班牙官方公报：2027 年最低工资](https://www.boe.es/eli/es/rd/2026/11/18/1013)
-- [西班牙驻北京领馆：远程工作居留签证](https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx)
 
 </details>
 
-<sub>数据核查：2026-12-04 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
+<sub>数据核查：2027-01-01 · [LetsMigrate 原始记录](https://letsmigrate.org/zh-hans/programmes/spain-digital-nomad-visa-zh/) · [↑ 回到顶部](#top)</sub>
 
 ---
 
@@ -214,18 +213,17 @@ flowchart LR
 ### 路线要点
 
 ### 数字游民签证（Law 14/2013 国际远程工作）
-- **收入门槛**（税前 gross，与最低工资 SMI 挂钩，2026 年 SMI 为 EUR 1,221/月 × 14 薪）：
+- **收入门槛**与西班牙最低工资（SMI）挂钩。2027 年 SMI 为 **EUR 1,286 × 14 薪**，全年 EUR 18,004。
 
-| 家庭构成 | 2026 月收入门槛 |
-|---|---|
-| 仅主申请人（SMI 200%） | EUR 2,442 |
-| + 配偶/伴侣（+SMI 75%） | EUR 3,357.75 |
-| + 配偶 + 1 子女（每多 1 人 +SMI 25%） | EUR 3,663 |
-| + 配偶 + 2 子女 | EUR 3,968.25 |
+| 家庭构成 | 适用比例 | 2027 年按年额折合月均（约） |
+|---|---|---:|
+| 仅主申请人 | 200% | EUR 3,000.67 |
+| 主申请人 + 1 位家属 | 275% | EUR 4,125.92 |
+| 主申请人 + 2 位家属 | 300% | EUR 4,501.00 |
+| 主申请人 + 3 位家属 | 325% | EUR 4,876.08 |
 
-  > 上表以 2026 年月 SMI 为基数。按年最低工资平摊到 12 个月，主申请人 2026 年折合约 **EUR 2,849/月**。
-  >
-  > **2027-01-01 起**，SMI 为 **EUR 1,286/月 × 14 薪**（全年 EUR 18,004）。按主申请人 **200% SMI** 的年额平摊 12 个月，折合约 **EUR 3,001/月**。第一位家属另加 75% SMI，其余每人 25%。材料金额以受理领馆或 UGE 的口径为准。见[西班牙官方公报](https://www.boe.es/eli/es/rd/2026/11/18/1013) · [驻北京领馆](https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx)。
+> 月均值为全年 SMI 乘以对应比例后除以 12。第一位家属加 75% SMI，其余每人加 25% SMI。材料金额及计算口径以受理领馆或 UGE 要求为准。[西班牙官方公报](https://www.boe.es/eli/es/rd/2026/11/18/1013) · [驻北京领馆](https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-n%C3%B3mada-digital.aspx)
+
 - **雇员**：只能为西班牙境外公司工作。**自由职业者**：可以有西班牙客户，但不超过总业务的 20%。
 - **其他硬条件**：与境外公司/客户的关系至少 3 个月；该公司须真实经营 ≥1 年；有相关学历或 ≥3 年经验；最近 2 年居住国无犯罪记录。
 - **两条申请渠道**：

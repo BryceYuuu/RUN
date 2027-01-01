@@ -248,11 +248,131 @@
   "text": "确认集体协议工签与雇主认证均于 2027-01-01 开放，中国在列"
  },
  {
+  "date": "2026-12-10",
+  "flag": "🇬🇧",
+  "country": "英国",
+  "slug": "united-kingdom",
+  "kind": "info",
+  "text": "公布技术工签永居首阶段规则，2027-01-27 生效。一般按 10 年，符合工资、担保等条件仍可按 5 年申请"
+ },
+ {
+  "date": "2026-12-15",
+  "flag": "🇦🇺",
+  "country": "澳大利亚",
+  "global": "australia",
+  "kind": "info",
+  "text": "公布 189 / 190 / 491 新计分制。2027-04-02 起可更新 EOI，7 月 1 日起按新制审理新递交的签证申请"
+ },
+ {
+  "date": "2026-12-23",
+  "flag": "🇨🇦",
+  "country": "加拿大",
+  "global": "canada",
+  "kind": "info",
+  "text": "2027 年 IEC 打工度假已开放入池。香港、台湾首轮邀请定在 1 月 18 日当周"
+ },
+ {
+  "date": "2026-12-28",
+  "flag": "🇭🇰",
+  "country": "香港",
+  "global": "hong-kong",
+  "kind": "info",
+  "text": "高才通 B/C 类院校名单从 200 所改为 197 所，含厦门大学，2027-01-01 生效"
+ },
+ {
   "date": "2027-01-01",
   "flag": "🇸🇬",
   "country": "新加坡",
   "global": "singapore",
   "kind": "info",
-  "text": "将实施新的 EP 新申请最低薪资，更新后的 COMPASS 紧缺职业清单同步适用于新申请和续签"
+  "text": "新申请 EP 普通行业和金融业月薪分别从 SGD 6,000、6,600 起，S Pass 从 3,600、4,000 起，随年龄递增"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇩🇰",
+  "country": "丹麦",
+  "slug": "denmark",
+  "kind": "new",
+  "text": "集体协议工签年薪 DKK 333,000，雇主先获认证再递交个人申请。普通 / 补充薪资门槛调至 571,000 / 462,000"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇮🇹",
+  "country": "意大利",
+  "slug": "italy",
+  "kind": "new",
+  "text": "向持香港特区护照的 18–30 岁香港永久居民开放工作假期，每年赴意 500 人"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇨🇦",
+  "country": "加拿大",
+  "global": "canada",
+  "kind": "new",
+  "text": "常设乡村社区移民项目开放。旧试点推荐须在有效期内使用"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇬🇧",
+  "country": "英国",
+  "slug": "united-kingdom",
+  "kind": "tighter",
+  "text": "Graduate 签证按递交日期切换，本硕等通常为 18 个月，博士 3 年"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇵🇹",
+  "country": "葡萄牙",
+  "slug": "portugal",
+  "kind": "tighter",
+  "text": "最低工资调至 EUR 970/月，D7 单人参考额同步调整，数字游民近三个月平均月收入须达 EUR 3,880"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇳🇱",
+  "country": "荷兰",
+  "slug": "netherlands",
+  "kind": "tighter",
+  "text": "高技术移民月薪标准按年龄和资格分 EUR 6,168 / 4,523 / 3,241。蓝卡标准档 6,168，降低档 4,935"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇫🇮",
+  "country": "芬兰",
+  "slug": "finland",
+  "kind": "tighter",
+  "text": "专家许可和欧盟蓝卡最低税前月薪调至 EUR 4,095"
+ },
+ {
+  "date": "2027-01-01",
+  "flag": "🇺🇸",
+  "country": "美国",
+  "global": "usa",
+  "kind": "tighter",
+  "text": "EB-5 标准投资额 USD 1,250,000，优惠档 937,500。中国大陆出生非预留表 A 至 2017-06-01，三类预留仍为 C"
+ },
+ {
+  "date": "2027-01-11",
+  "flag": "🇯🇵",
+  "country": "日本",
+  "global": "japan",
+  "kind": "info",
+  "text": "香港赴日工作假期首轮计划于 1 月 11–22 日受理。台湾前期为 5 月 3–14 日"
+ },
+ {
+  "date": "2027-01-28",
+  "flag": "🇸🇬",
+  "country": "新加坡",
+  "global": "singapore",
+  "kind": "info",
+  "text": "ONE Pass 将新增 AI 与科技分支。原 Tech.Pass 新申请和续签于 1 月 27 日 23:59 截止"
+ },
+ {
+  "date": "2027-03-08",
+  "flag": "🇳🇿",
+  "country": "新西兰",
+  "global": "new-zealand",
+  "kind": "info",
+  "text": "17 个职业将移出绿名单 Tier 2，另查 SMC 或过渡安排"
  }
 ]

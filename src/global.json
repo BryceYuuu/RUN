@@ -4,11 +4,11 @@
   "name": "美国",
   "en": "United States",
   "flag": "🇺🇸",
-  "tagline": "机会最大，但中国大陆出生的职业移民排期最长",
+  "tagline": "中国大陆出生申请人关注职业移民排期，EB-5 自 2027-01-01 起提高投资额",
   "kv": [
    [
-    "绿卡排队",
-    "EB-2 中国排到 2021-10"
+    "大陆出生 EB-2",
+    "表 A 2022-04-01（2027-01）"
    ],
    [
     "入籍",
@@ -92,12 +92,12 @@
     "summary": "不需要雇主，自己申请绿卡；科研人员和高成就专业人士的主要途径。",
     "facts": [
      [
-      "EB-1A 中国排期",
-      "表 A 2023-08-01（2026-12）"
+      "大陆出生 EB-1（2027-01）",
+      "表 A 2023-10-01，表 B 2024-07-01"
      ],
      [
-      "EB-2 中国排期",
-      "表 A 2021-10-01；表 B 2023-01-01（2026-12）"
+      "大陆出生 EB-2（2027-01）",
+      "表 A 2022-04-01，表 B 2023-01-01"
      ],
      [
       "雇主",
@@ -135,37 +135,44 @@
     "tips": [
      "NIW 不能降级到 EB-3（需 PERM）",
      "'金卡'本质也是 EB-1/NIW，同样受中国排期约束"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "美国国务院 2027 年 1 月排期",
+      "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html"
+     ]
     ]
    },
    {
     "id": "us-eb5",
     "name": "EB-5 投资移民",
     "type": "residence-by-investment",
-    "summary": "符合条件的投资者可申请条件绿卡。2026 年 12 月，中国大陆出生申请人的三类预留名额均为 C。",
+    "summary": "2027-01-01 起递交，标准投资额 USD 1,250,000，目标就业区或合资格基础设施项目 USD 937,500。",
     "facts": [
      [
-      "TEA 区域",
-      "USD 800,000"
+      "目标就业区或合资格基础设施项目",
+      "USD 937,500"
      ],
      [
-      "非 TEA",
-      "USD 1,050,000"
+      "标准投资额",
+      "USD 1,250,000"
+     ],
+     [
+      "申请时间",
+      "2027-01-01 起递交适用新门槛"
      ],
      [
       "额外费用",
-      "区域中心费约 USD 80,000 + 律师费 2.5–3.5 万"
-     ],
-     [
-      "2027-01-01",
-      "最低投资额按通胀调整；届时以 USCIS 公布的金额为准"
+      "另计项目管理费、律师费等"
      ],
      [
       "结果",
-      "条件绿卡 → 正式绿卡"
+      "条件绿卡 → 申请解除条件"
      ],
      [
-      "中国大陆出生表 A（2026-12）",
-      "非预留 2017-01-01；乡村、高失业区、基础设施预留均为 C"
+      "大陆出生表 A（2027-01）",
+      "非预留 2017-06-01，乡村、高失业区、基础设施预留均为 C"
      ]
     ],
     "fit": [
@@ -197,7 +204,18 @@
      ]
     ],
     "tips": [
-     "递交日锁定投资额，2026 年底前递交仍按 80 万"
+     "核对递交日期和项目资格。投资金额、就业创造和资金来源均须满足要求。"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "USCIS 2027 年 EB-5 投资额",
+      "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification"
+     ],
+     [
+      "美国国务院 2027 年 1 月排期",
+      "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html"
+     ]
     ]
    }
   ],
@@ -211,8 +229,12 @@
     "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
    ],
    [
-    "美国国务院：2026 年 12 月排期",
-    "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
+    "美国国务院 2027 年 1 月排期",
+    "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html"
+   ],
+   [
+    "USCIS 2027 年 EB-5 投资额",
+    "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification"
    ]
   ]
  },
@@ -357,8 +379,8 @@
     "id": "ca-rural-immigration",
     "name": "乡村社区移民项目（Rural Community Immigration Program）",
     "type": "work",
-    "status": "upcoming",
-    "summary": "2027-01-01 开放的常设永居通道，面向愿在参与社区工作和定居的技术工人。",
+    "status": "open",
+    "summary": "2027-01-01 起已开放。持指定雇主聘书、获社区推荐并计划在当地定居的技术工人可申请。",
     "facts": [
      [
       "申请条件",
@@ -367,6 +389,17 @@
      [
       "旧试点过渡",
       "社区推荐日期在 2026-12-31 或之前，可在推荐到期前递交旧试点申请"
+     ]
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "IRCC 乡村永居常设项目",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html"
+     ],
+     [
+      "IRCC 旧试点过渡",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html"
      ]
     ]
    },
@@ -390,6 +423,71 @@
       "BC、阿尔伯塔、曼尼托巴、新斯科舍、魁北克的省企业家类别"
      ]
     ]
+   },
+   {
+    "id": "ca-wh",
+    "name": "IEC 打工度假（Working Holiday）",
+    "type": "holiday",
+    "status": "open",
+    "summary": "2027 年香港、台湾申请池已开放，1 月 18 日当周首轮邀请。入池后须等邀请才能申请工签。",
+    "facts": [
+     [
+      "香港池",
+      "18–30 岁，香港居民，持香港特区或 BN(O) 护照，193 个名额"
+     ],
+     [
+      "台湾池",
+      "18–35 岁，持载有身份证字号的台湾护照，867 个名额"
+     ],
+     [
+      "首轮邀请",
+      "2027-01-18 当周，可提前入池"
+     ],
+     [
+      "停留",
+      "最长 12 个月，每人只可参加一次 IEC"
+     ],
+     [
+      "生活资金",
+      "至少 CAD 2,500，另须准备保险等材料"
+     ]
+    ],
+    "steps": [
+     [
+      "核对资格",
+      "按所持证件查申请池和既往参与记录"
+     ],
+     [
+      "建档入池",
+      "选择 Working Holiday"
+     ],
+     [
+      "等待邀请",
+      "收到邀请后按期限接受"
+     ],
+     [
+      "申请工签",
+      "按要求上传文件、缴费并完成生物信息采集等手续"
+     ]
+    ],
+    "tips": [
+     "公布配额会随轮次变化，入池不保证获邀。仅持中国大陆普通护照无法使用上述两个申请池。"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "IRCC 资格表",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table"
+     ],
+     [
+      "IRCC 香港池",
+      "https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk"
+     ],
+     [
+      "IRCC 台湾池",
+      "https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw"
+     ]
+    ]
    }
   ],
   "links": [
@@ -408,6 +506,30 @@
    [
     "IRCC：乡村永居常设项目",
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html"
+   ],
+   [
+    "IRCC 旧试点过渡",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html"
+   ],
+   [
+    "IRCC 资格表",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table"
+   ],
+   [
+    "IRCC 香港池",
+    "https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk"
+   ],
+   [
+    "IRCC 台湾池",
+    "https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw"
+   ],
+   [
+    "IRCC 香港申请资格",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?selection=hk-wh"
+   ],
+   [
+    "台湾青年赴加 IEC 计划",
+    "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459"
    ]
   ]
  },
@@ -443,8 +565,8 @@
     "summary": "积分制直接永居，不需要雇主，但实际获邀分数很高。",
     "facts": [
      [
-      "门槛",
-      "≥65 分，实际常 75–85+"
+      "现行积分门槛",
+      "至少 65 分，达到门槛不保证获邀"
      ],
      [
       "年龄",
@@ -463,8 +585,8 @@
       "主申请人 AUD 6,135"
      ],
      [
-      "已有 EOI",
-      "已递交的 EOI 仍有效，可导入新门户管理"
+      "新计分制度",
+      "2027-04-02 起可按新制提交或更新 EOI，7 月 1 日起递签适用新制"
      ]
     ],
     "steps": [
@@ -483,6 +605,16 @@
      [
       "获邀后 60 天内递交",
       ""
+     ]
+    ],
+    "tips": [
+     "按现行制度获邀者，须在获邀后 60 天内且不晚于 2027-06-30 递签才能按旧制审理。"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "Home Affairs 技术移民计分改革",
+      "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470"
      ]
     ]
    },
@@ -557,6 +689,14 @@
    [
     "Home Affairs：通过 ImmiAccount 使用 SkillSelect",
     "https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx"
+   ],
+   [
+    "Home Affairs 技术移民计分改革",
+    "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470"
+   ],
+   [
+    "Home Affairs 462 注册及抽选日程",
+    "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process"
    ]
   ]
  },
@@ -610,6 +750,21 @@
      [
       "2026-11-30 起审理顺序",
       "6 分申请不再自动获优先；Green List Tier 1 职业仍优先"
+     ],
+     [
+      "绿名单调整预告",
+      "2027-03-08 起 17 个职业移出 Tier 2，需另查 SMC 类别或过渡安排"
+     ]
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "Immigration NZ：SMC 优先审理",
+      "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
+     ],
+     [
+      "Immigration NZ 绿名单变化",
+      "https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/"
      ]
     ]
    },
@@ -678,6 +833,10 @@
    [
     "Immigration NZ：SMC 优先审理",
     "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
+   ],
+   [
+    "Immigration NZ 绿名单变化",
+    "https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/"
    ]
   ]
  },
@@ -804,12 +963,77 @@
       "日本公司"
      ]
     ]
+   },
+   {
+    "id": "jp-wh",
+    "name": "赴日打工度假（工作假期）",
+    "type": "holiday",
+    "status": "upcoming",
+    "summary": "2027 年香港首轮 1 月 11–22 日，台湾首轮 5 月 3–14 日。申请时须为 18–30 岁，按居住地及证件选择批次。",
+    "facts": [
+     [
+      "香港",
+      "在港常住，香港特区或 BN(O) 护照，未获发过日本工作假期签证"
+     ],
+     [
+      "台湾",
+      "住在台湾，台湾护照载身份证字号，曾获发最多一次也可申请"
+     ],
+     [
+      "申请期",
+      "香港全年四轮，台湾全年两轮"
+     ],
+     [
+      "工作限制",
+      "以度假为主，可按规定工作补贴旅费"
+     ]
+    ],
+    "steps": [
+     [
+      "选批次",
+      "确认递交时的年龄和居住地"
+     ],
+     [
+      "准备材料",
+      "按当地指南准备护照、行程、资金证明等"
+     ],
+     [
+      "递交申请",
+      "按受理地点和时段办理"
+     ],
+     [
+      "领签赴日",
+      "留意领证及入境期限"
+     ]
+    ],
+    "tips": [
+     "香港和台湾的申请批次、既往获签次数限制不同。同一批次切勿重复递交。"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "日本驻港总领馆 2027 年指南",
+      "https://www.hk.emb-japan.go.jp/files/100442132.pdf"
+     ],
+     [
+      "日本台湾交流协会 2027 年指南",
+      "https://www.koryu.or.jp/tw/visa/taipei/working/guide2027/"
+     ]
+    ]
    }
   ],
   "links": [
    [
     "出入国在留管理厅",
     "https://www.moj.go.jp/isa/"
+   ],
+   [
+    "日本驻港总领馆 2027 年指南",
+    "https://www.hk.emb-japan.go.jp/files/100442132.pdf"
+   ],
+   [
+    "日本台湾交流协会 2027 年指南",
+    "https://www.koryu.or.jp/tw/visa/taipei/working/guide2027/"
    ]
   ]
  },
@@ -902,15 +1126,15 @@
   "name": "新加坡",
   "en": "Singapore",
   "flag": "🇸🇬",
-  "tagline": "EP 月薪 SGD 5,600 起 + COMPASS 40 分；华人社会、低税",
+  "tagline": "EP 新申请固定月薪 SGD 6,000 起，随年龄和行业变化，通常另需 COMPASS 40 分",
   "kv": [
    [
-    "EP 门槛",
-    "SGD 5,600/月"
+    "EP 新申请",
+    "SGD 6,000/月起"
    ],
    [
     "COMPASS",
-    "≥40 分"
+    "≥40 分或符合豁免"
    ],
    [
     "双重国籍",
@@ -926,27 +1150,27 @@
     "id": "sg-ep",
     "name": "Employment Pass",
     "type": "work",
-    "summary": "主流专业人士工作准证，薪资随年龄递增并需通过 COMPASS 积分。",
+    "summary": "专业人士工作准证。先查行业、年龄对应的固定月薪，再查 COMPASS 分数或豁免。",
     "facts": [
      [
-      "最低月薪",
-      "SGD 5,600（金融 6,200），45 岁以上 10,700"
+      "2027 年新申请",
+      "23 岁及以下 SGD 6,000/月起，金融业 SGD 6,600/月起"
+     ],
+     [
+      "30 岁",
+      "非金融业 SGD 7,750/月，金融业 SGD 8,541/月"
+     ],
+     [
+      "45 岁及以上",
+      "非金融业 SGD 11,500/月，金融业 SGD 12,700/月"
      ],
      [
       "COMPASS",
-      "≥40 分；月薪 ≥ 22,500 豁免"
-     ],
-     [
-      "招聘",
-      "雇主先发布 14 天"
-     ],
-     [
-      "新申请（2027-01-01 起）",
-      "SGD 6,000（金融 SGD 6,600），按年龄上调"
+      "通常须 ≥40 分，固定月薪 ≥ SGD 22,500 可豁免"
      ],
      [
       "续签薪资",
-      "适用于 2028-01-01 起到期的准证"
+      "新标准适用于 2028-01-01 起到期的准证"
      ],
      [
       "COMPASS 紧缺职业清单",
@@ -955,8 +1179,8 @@
     ],
     "steps": [
      [
-      "雇主发布招聘",
-      "MyCareersFuture 14 天"
+      "核对招聘要求",
+      "如适用，在 MyCareersFuture 刊登职位至少 14 天"
      ],
      [
       "自测 SAT",
@@ -970,17 +1194,51 @@
       "获批领证",
       ""
      ]
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "MOM 按年龄及行业查 EP 薪资",
+      "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility"
+     ],
+     [
+      "MOM：COMPASS 紧缺职业清单",
+      "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol"
+     ]
     ]
    },
    {
     "id": "sg-one",
     "name": "ONE Pass",
     "type": "work",
-    "summary": "顶尖人才准证，可自由换工作。",
+    "summary": "面向高收入或杰出人才。2027-01-28 起增设 AI 与科技分支，旧 Tech.Pass 于前一日停止收件。",
     "facts": [
      [
-      "门槛",
-      "月薪 ≥ SGD 30,000 或领域杰出"
+      "现行路径",
+      "固定月薪 SGD 30,000 起并满足相应雇佣条件，或符合特定领域杰出成就要求"
+     ],
+     [
+      "AI 与科技分支",
+      "2027-01-28 起，申请前连续 12 个月每月薪酬 ≥ SGD 30,000"
+     ],
+     [
+      "科技分支固定月薪",
+      "每月至少 SGD 22,500，余下部分可评估计入已归属股权等"
+     ],
+     [
+      "科技分支工作经验",
+      "近 10 年累计至少 5 年合资格技术、科技公司创始人或高管经验，另有近期职位、企业规模要求"
+     ]
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "MOM ONE Pass 资格",
+      "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility"
+     ],
+     [
+      "EDB Tech.Pass 过渡",
+      "https://www.edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass/apply-for-a-tech-pass.html"
      ]
     ]
    }
@@ -997,6 +1255,18 @@
    [
     "MOM：COMPASS 紧缺职业清单",
     "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol"
+   ],
+   [
+    "MOM 按年龄及行业查 S Pass 薪资",
+    "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
+   ],
+   [
+    "MOM ONE Pass 资格",
+    "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility"
+   ],
+   [
+    "EDB Tech.Pass 过渡",
+    "https://www.edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass/apply-for-a-tech-pass.html"
    ]
   ]
  },
@@ -1005,7 +1275,7 @@
   "name": "香港",
   "en": "Hong Kong",
   "flag": "🇭🇰",
-  "tagline": "无需 offer 的人才计划多，7 年永居；不涉及放弃国籍",
+  "tagline": "高才通 B/C 类按 197 所合资格院校的全日制学士学位核对",
   "kv": [
    [
     "永居",
@@ -1017,7 +1287,7 @@
    ],
    [
     "高才通 B/C",
-    "百强大学学历"
+    "197 所合资格院校（2027 年）"
    ],
    [
     "审批",
@@ -1029,23 +1299,27 @@
     "id": "hk-ttps",
     "name": "高端人才通行证（高才通）",
     "type": "work",
-    "summary": "高收入或名校毕业即可申请，无需工作 offer。",
+    "summary": "A 类按收入，B/C 类看合资格院校全日制学士学位及工作经验。2027 年名单共 197 所。",
     "facts": [
      [
       "A 类",
-      "上年收入 ≥ HKD 250 万，首签 3 年"
+      "申请前一年应税就业或业务收入 ≥ HKD 250 万，个人投资收入不计"
      ],
      [
       "B 类",
-      "指定大学本科 + 近 5 年 3 年经验，2 年"
+      "合资格院校全日制学士，近 5 年累计至少 3 年毕业后全职或自雇经验"
      ],
      [
       "C 类",
-      "指定大学近 5 年毕业，每年 1 万名额"
+      "近 5 年获合资格院校全日制学士，工作经验不足 3 年，受年度配额限制"
+     ],
+     [
+      "一般初次逗留",
+      "A 类 36 个月，B/C 类 24 个月"
      ],
      [
       "费用",
-      "HKD 600 + 1,300/人"
+      "每人申请费 HKD 600，获批后按逗留期另收签发费 HKD 600 或 1,300"
      ],
      [
       "续签",
@@ -1085,7 +1359,23 @@
      ]
     ],
     "tips": [
-     "2026 起续签核查社保和税表"
+     "核对学士学位授予院校。只在合资格院校读过硕博，或持其分校、附属学院等学历，无法据此申请 B/C 类。",
+     "符合香港本地全日制课程条件的非本地学士毕业生请查 IANG，C 类另有排除规定。"
+    ],
+    "verified": "2027-01-01",
+    "sources": [
+     [
+      "入境处高才通资格",
+      "https://www.immd.gov.hk/hkt/services/visas/TTPS.html"
+     ],
+     [
+      "香港政府 2027 年大学名单公告",
+      "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm"
+     ],
+     [
+      "院校名单及变动",
+      "https://gia.info.gov.hk/general/202612/28/P2026122400235_557965_1_1798104216637.pdf"
+     ]
     ]
    },
    {
@@ -1121,6 +1411,22 @@
    [
     "入境事务处",
     "https://www.immd.gov.hk/hks/useful_information/admission-schemes-talents-professionals-entrepreneurs.html"
+   ],
+   [
+    "入境处高才通资格",
+    "https://www.immd.gov.hk/hkt/services/visas/TTPS.html"
+   ],
+   [
+    "香港政府 2027 年大学名单公告",
+    "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm"
+   ],
+   [
+    "院校名单及变动",
+    "https://gia.info.gov.hk/general/202612/28/P2026122400235_557965_1_1798104216637.pdf"
+   ],
+   [
+    "入境处签证收费",
+    "https://www.immd.gov.hk/hks/specifiedschemes.html"
    ]
   ]
  },

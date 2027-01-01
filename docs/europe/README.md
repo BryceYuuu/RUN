@@ -4,20 +4,20 @@
 
 每个国家一页：路线速查表 · 关键数字 · 申请流程图 · 材料清单 · 注意事项 · 官方来源
 
-[🏠 首页](../../README.md) ｜ [📊 全部路线对比](#compare) ｜ 图例：💻 数字游民 🧑‍💻 技术工作 🚀 创业 🧾 自雇 💰 投资 🛂 入籍 🧩 其他
+[🏠 首页](../../README.md) ｜ [📊 全部路线对比](#compare) ｜ 图例：💻 数字游民 🧑‍💻 技术工作 🚀 创业 🧾 自雇 💰 投资 🛂 入籍 🎒 打工度假 🧩 其他
 
 </div>
 
 <table>
 <tr><td width="25%" valign="top"><a href="albania.md"><b>🇦🇱 阿尔巴尼亚</b></a><br><sub>Albania · 1 条路线 💻</sub><br><sub>数字游民许可门槛极低（月入约 EUR 330），适合低预算试住</sub></td><td width="25%" valign="top"><a href="andorra.md"><b>🇦🇩 安道尔</b></a><br><sub>Andorra · 1 条路线 💰</sub><br><sub>被动居留 2026 起涨到 EUR 100 万投资 + 配额，门槛很高</sub></td><td width="25%" valign="top"><a href="austria.md"><b>🇦🇹 奥地利</b></a><br><sub>Austria · 3 条路线 🧑‍💻 🧾</sub><br><sub>红白红卡积分制 / 蓝卡 EUR 55,678，21 个月转 Plus 卡</sub></td><td width="25%" valign="top"><a href="belgium.md"><b>🇧🇪 比利时</b></a><br><sub>Belgium · 3 条路线 🧑‍💻 🧾</sub><br><sub>工作许可按大区审批，四个大区门槛各不同</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="bulgaria.md"><b>🇧🇬 保加利亚</b></a><br><sub>Bulgaria · 3 条路线 🚀 🧑‍💻</sub><br><sub>无数字游民签证；蓝卡 + StartUp Visa 证书，税率 10%</sub></td><td width="25%" valign="top"><a href="croatia.md"><b>🇭🇷 克罗地亚</b></a><br><sub>Croatia · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民最长 18 个月、境外收入免税，但不能续成长期身份</sub></td><td width="25%" valign="top"><a href="cyprus.md"><b>🇨🇾 塞浦路斯</b></a><br><sub>Cyprus · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>30 万欧投资永居约 2 个月获批；数字游民名额 500</sub></td><td width="25%" valign="top"><a href="czechia.md"><b>🇨🇿 捷克</b></a><br><sub>Czechia · 3 条路线 💻 🧑‍💻</sub><br><sub>员工卡门槛低；数字游民计划不含中国大陆护照</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="denmark.md"><b>🇩🇰 丹麦</b></a><br><sub>Denmark · 3 条路线 🚀 🧑‍💻</sub><br><sub>2027-01 起开放集体协议工签，中国在列，雇主需认证</sub></td><td width="25%" valign="top"><a href="estonia.md"><b>🇪🇪 爱沙尼亚</b></a><br><sub>Estonia · 4 条路线 💻 🚀 🧑‍💻</sub><br><sub>数字游民是 D 签证非居留；就业许可最长 5 年</sub></td><td width="25%" valign="top"><a href="finland.md"><b>🇫🇮 芬兰</b></a><br><sub>Finland · 3 条路线 🧑‍💻 🧾</sub><br><sub>专家许可与蓝卡同为 EUR 3,937/月，快速通道 2 周</sub></td><td width="25%" valign="top"><a href="france.md"><b>🇫🇷 法国</b></a><br><sub>France · 3 条路线 🧑‍💻 🧾</sub><br><sub>人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="germany.md"><b>🇩🇪 德国</b></a><br><sub>Germany · 4 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡标准年薪 EUR 50,700（2026）→ EUR 53,100（2027）</sub></td><td width="25%" valign="top"><a href="greece.md"><b>🇬🇷 希腊</b></a><br><sub>Greece · 5 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月</sub></td><td width="25%" valign="top"><a href="hungary.md"><b>🇭🇺 匈牙利</b></a><br><sub>Hungary · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>25 万欧基金换 10+10 年居留可工作；白卡不能带家属</sub></td><td width="25%" valign="top"><a href="iceland.md"><b>🇮🇸 冰岛</b></a><br><sub>Iceland · 1 条路线 🧩</sub><br><sub>旧远程工作签证已废止，目前无可用数字游民路线</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="ireland.md"><b>🇮🇪 爱尔兰</b></a><br><sub>Ireland · 2 条路线 🚀 🧑‍💻</sub><br><sub>不签蓝卡；Critical Skills EUR 40,904 起，英语国家</sub></td><td width="25%" valign="top"><a href="italy.md"><b>🇮🇹 意大利</b></a><br><sub>Italy · 4 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民须高技能；投资者签证 25 万欧起（非房产）</sub></td><td width="25%" valign="top"><a href="latvia.md"><b>🇱🇻 拉脱维亚</b></a><br><sub>Latvia · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>2026 新法关闭买房居留；蓝卡门槛 EUR 2,723/月</sub></td><td width="25%" valign="top"><a href="liechtenstein.md"><b>🇱🇮 列支敦士登</b></a><br><sub>Liechtenstein · 1 条路线 🧩</sub><br><sub>配额 + 抽签，第三国国民几乎不可行</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="denmark.md"><b>🇩🇰 丹麦</b></a><br><sub>Denmark · 3 条路线 🚀 🧑‍💻</sub><br><sub>集体协议工签年薪 DKK 333,000 起，雇主须先获专项认证</sub></td><td width="25%" valign="top"><a href="estonia.md"><b>🇪🇪 爱沙尼亚</b></a><br><sub>Estonia · 4 条路线 💻 🚀 🧑‍💻</sub><br><sub>数字游民是 D 签证非居留；就业许可最长 5 年</sub></td><td width="25%" valign="top"><a href="finland.md"><b>🇫🇮 芬兰</b></a><br><sub>Finland · 3 条路线 🧑‍💻 🧾</sub><br><sub>专家许可与蓝卡均为 EUR 4,095/月（2027）</sub></td><td width="25%" valign="top"><a href="france.md"><b>🇫🇷 法国</b></a><br><sub>France · 3 条路线 🧑‍💻 🧾</sub><br><sub>人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="germany.md"><b>🇩🇪 德国</b></a><br><sub>Germany · 4 条路线 🧑‍💻 🧾</sub><br><sub>2027 年蓝卡标准年薪 EUR 53,100，降低档 EUR 48,108.60</sub></td><td width="25%" valign="top"><a href="greece.md"><b>🇬🇷 希腊</b></a><br><sub>Greece · 5 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月</sub></td><td width="25%" valign="top"><a href="hungary.md"><b>🇭🇺 匈牙利</b></a><br><sub>Hungary · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>25 万欧基金换 10+10 年居留可工作；白卡不能带家属</sub></td><td width="25%" valign="top"><a href="iceland.md"><b>🇮🇸 冰岛</b></a><br><sub>Iceland · 1 条路线 🧩</sub><br><sub>旧远程工作签证已废止，目前无可用数字游民路线</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="ireland.md"><b>🇮🇪 爱尔兰</b></a><br><sub>Ireland · 2 条路线 🚀 🧑‍💻</sub><br><sub>不签蓝卡；Critical Skills EUR 40,904 起，英语国家</sub></td><td width="25%" valign="top"><a href="italy.md"><b>🇮🇹 意大利</b></a><br><sub>Italy · 5 条路线 🎒 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民须高技能，新增香港青年赴意工作假期</sub></td><td width="25%" valign="top"><a href="latvia.md"><b>🇱🇻 拉脱维亚</b></a><br><sub>Latvia · 4 条路线 💰 💻 🧑‍💻</sub><br><sub>2026 新法关闭买房居留；蓝卡门槛 EUR 2,723/月</sub></td><td width="25%" valign="top"><a href="liechtenstein.md"><b>🇱🇮 列支敦士登</b></a><br><sub>Liechtenstein · 1 条路线 🧩</sub><br><sub>配额 + 抽签，第三国国民几乎不可行</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="lithuania.md"><b>🇱🇹 立陶宛</b></a><br><sub>Lithuania · 3 条路线 🚀 🧑‍💻</sub><br><sub>2024 起工作必须本国居留；Startup Visa 免资本要求</sub></td><td width="25%" valign="top"><a href="luxembourg.md"><b>🇱🇺 卢森堡</b></a><br><sub>Luxembourg · 2 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡 EUR 65,652 但首卡 4 年；自雇许可 3 年</sub></td><td width="25%" valign="top"><a href="malta.md"><b>🇲🇹 马耳他</b></a><br><sub>Malta · 8 条路线 💰 💻 🛂 🧑‍💻</sub><br><sub>MPRP 永居约 11–47 万欧；数字游民最长 4 年</sub></td><td width="25%" valign="top"><a href="montenegro.md"><b>🇲🇪 黑山</b></a><br><sub>Montenegro · 2 条路线 💰 💻</sub><br><sub>非申根；数字游民 2+2 年最友好；投资入籍已关闭</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="netherlands.md"><b>🇳🇱 荷兰</b></a><br><sub>Netherlands · 3 条路线 🧑‍💻 🧾</sub><br><sub>高技术移民 30 岁以下 EUR 4,357/月，需认可雇主</sub></td><td width="25%" valign="top"><a href="norway.md"><b>🇳🇴 挪威</b></a><br><sub>Norway · 1 条路线 🧾</sub><br><sub>技术自雇许可禁止远程工作；3 年可申请永居</sub></td><td width="25%" valign="top"><a href="poland.md"><b>🇵🇱 波兰</b></a><br><sub>Poland · 3 条路线 🧑‍💻 🧾</sub><br><sub>工作许可门槛低；2026-04 起全部 MOS 线上递交</sub></td><td width="25%" valign="top"><a href="portugal.md"><b>🇵🇹 葡萄牙</b></a><br><sub>Portugal · 6 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民 EUR 3,680/月；黄金签证不能买房；入籍改为 10 年</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="netherlands.md"><b>🇳🇱 荷兰</b></a><br><sub>Netherlands · 3 条路线 🧑‍💻 🧾</sub><br><sub>高技术移民未满 30 岁月薪 EUR 4,523，需认可雇主</sub></td><td width="25%" valign="top"><a href="norway.md"><b>🇳🇴 挪威</b></a><br><sub>Norway · 1 条路线 🧾</sub><br><sub>技术自雇许可禁止远程工作；3 年可申请永居</sub></td><td width="25%" valign="top"><a href="poland.md"><b>🇵🇱 波兰</b></a><br><sub>Poland · 3 条路线 🧑‍💻 🧾</sub><br><sub>工作许可门槛低；2026-04 起全部 MOS 线上递交</sub></td><td width="25%" valign="top"><a href="portugal.md"><b>🇵🇹 葡萄牙</b></a><br><sub>Portugal · 6 条路线 🏖️ 💰 💻 🧑‍💻</sub><br><sub>数字游民月收入 EUR 3,880，D7 单人参考额 EUR 970/月</sub></td></tr>
 <tr><td width="25%" valign="top"><a href="romania.md"><b>🇷🇴 罗马尼亚</b></a><br><sub>Romania · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民门槛最高之一（约 EUR 5,500/月）；蓝卡门槛低</sub></td><td width="25%" valign="top"><a href="slovakia.md"><b>🇸🇰 斯洛伐克</b></a><br><sub>Slovakia · 3 条路线 🧑‍💻 🧾</sub><br><sub>蓝卡门槛全欧最低之一 EUR 1,944/月，首卡 5 年</sub></td><td width="25%" valign="top"><a href="slovenia.md"><b>🇸🇮 斯洛文尼亚</b></a><br><sub>Slovenia · 3 条路线 💻 🧑‍💻</sub><br><sub>数字游民 2025 新开、家属可立即团聚；蓝卡 1 倍平均工资</sub></td><td width="25%" valign="top"><a href="spain.md"><b>🇪🇸 西班牙</b></a><br><sub>Spain · 2 条路线 🏖️ 💻</sub><br><sub>数字游民按 200% SMI；2027 年折合约 EUR 3,001/月</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="sweden.md"><b>🇸🇪 瑞典</b></a><br><sub>Sweden · 3 条路线 🧑‍💻 🧾</sub><br><sub>2026 起工作许可须达中位工资 90%（SEK 34,470/月）</sub></td><td width="25%" valign="top"><a href="switzerland.md"><b>🇨🇭 瑞士</b></a><br><sub>Switzerland · 1 条路线 🧾</sub><br><sub>第三国国民配额 + 优先本地，基本只适合高端人才</sub></td><td width="25%" valign="top"><a href="turkiye.md"><b>🇹🇷 土耳其</b></a><br><sub>Türkiye · 1 条路线 🛂</sub><br><sub>USD 40 万买房可申请入籍（非欧盟护照）</sub></td><td width="25%" valign="top"><a href="united-kingdom.md"><b>🇬🇧 英国</b></a><br><sub>United Kingdom · 3 条路线 🧑‍💻</sub><br><sub>技术工签五年永居、十年长居仍可申请；改革框架已公布</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="sweden.md"><b>🇸🇪 瑞典</b></a><br><sub>Sweden · 3 条路线 🧑‍💻 🧾</sub><br><sub>2026 起工作许可须达中位工资 90%（SEK 34,470/月）</sub></td><td width="25%" valign="top"><a href="switzerland.md"><b>🇨🇭 瑞士</b></a><br><sub>Switzerland · 1 条路线 🧾</sub><br><sub>第三国国民配额 + 优先本地，基本只适合高端人才</sub></td><td width="25%" valign="top"><a href="turkiye.md"><b>🇹🇷 土耳其</b></a><br><sub>Türkiye · 1 条路线 🛂</sub><br><sub>USD 40 万买房可申请入籍（非欧盟护照）</sub></td><td width="25%" valign="top"><a href="united-kingdom.md"><b>🇬🇧 英国</b></a><br><sub>United Kingdom · 3 条路线 🧑‍💻</sub><br><sub>1 月 27 日起技术工签永居通常需 10 年，符合条件可走 5 年路径</sub></td></tr>
 </table>
 
 <a id="compare"></a>
@@ -27,13 +27,13 @@
 | 国家 | 路线 | 类型 | 门槛信号 | 折合 €/月 | 家属 | 永居 | 状态 |
 |---|---|---|---|--:|:-:|:-:|:-:|
 | 🇦🇱 [阿尔巴尼亚](albania.md) | [阿尔巴尼亚数字移动工作者统一许可](albania.md#albania-digital-mobile-worker-unique-permit) | 💻 数字游民 | ALL 32,000/月 | 330 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇪🇸 [西班牙](spain.md) | [西班牙数字游民签证](spain.md#spain-digital-nomad-visa) | 💻 数字游民 | EUR 2,442/月 | 2,442 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇭🇺 [匈牙利](hungary.md) | [匈牙利白卡](hungary.md#hungary-white-card) | 💻 数字游民 | EUR 3,000/月 | 3,000 | ⚠️ 需核查 | ⏳ 偏临时 | 🟢 开放 |
+| 🇪🇸 [西班牙](spain.md) | [西班牙数字游民签证](spain.md#spain-digital-nomad-visa) | 💻 数字游民 | EUR 3,000.67/月 | 3,001 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇨🇾 [塞浦路斯](cyprus.md) | [塞浦路斯数字游民签证](cyprus.md#cyprus-digital-nomad-visa) | 💻 数字游民 | EUR 3,500/月 | 3,500 | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇬🇷 [希腊](greece.md) | [希腊数字游民签证](greece.md#greece-digital-nomad-visa) | 💻 数字游民 | EUR 3,500/月 | 3,500 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇲🇹 [马耳他](malta.md) | [马耳他数字游民居留许可](malta.md#malta-nomad-residence-permit) | 💻 数字游民 | EUR 42,000/年 | 3,500 | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇭🇷 [克罗地亚](croatia.md) | [克罗地亚数字游民临时居留](croatia.md#croatia-digital-nomad-temporary-stay) | 💻 数字游民 | EUR 3,622.5/月 | 3,622 | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
-| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙数字游民签证](portugal.md#portugal-digital-nomad-visa) | 💻 数字游民 | EUR 3,680/月 | 3,680 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙数字游民签证](portugal.md#portugal-digital-nomad-visa) | 💻 数字游民 | EUR 3,880/月 | 3,880 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇪🇪 [爱沙尼亚](estonia.md) | [爱沙尼亚数字游民签证](estonia.md#estonia-digital-nomad-visa) | 💻 数字游民 | EUR 3,960/月 | 3,960 | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇱🇻 [拉脱维亚](latvia.md) | [拉脱维亚远程工作签证](latvia.md#latvia-remote-work-visa) | 💻 数字游民 | EUR 4,538/月 | 4,538 | ⚠️ 需核查 | ⏳ 偏临时 | 🟢 开放 |
 | 🇨🇿 [捷克](czechia.md) | [捷克 Digital Nomad Program](czechia.md#czechia-digital-nomad-program) | 💻 数字游民 | — | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
@@ -44,7 +44,7 @@
 | 🇷🇴 [罗马尼亚](romania.md) | [罗马尼亚工作签证和居留许可](romania.md#romania-work-visa-residence-permit) | 🧑‍💻 技术工作 | RON 4,325/月 | 865 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇨🇿 [捷克](czechia.md) | [捷克 Employee Card](czechia.md#czechia-employee-card) | 🧑‍💻 技术工作 | CZK 22,400/月 | 896 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇷 [希腊](greece.md) | [希腊受雇工作居留许可](greece.md#greece-dependent-employment-residence-permit) | 🧑‍💻 技术工作 | EUR 920/月 | 920 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙受雇工作居留许可](portugal.md#portugal-subordinate-work-residence-permit) | 🧑‍💻 技术工作 | EUR 920/月 | 920 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙受雇工作居留许可](portugal.md#portugal-subordinate-work-residence-permit) | 🧑‍💻 技术工作 | EUR 970/月 | 970 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇵🇱 [波兰](poland.md) | [波兰临时居留和工作许可](poland.md#poland-temporary-residence-work-permit) | 🧑‍💻 技术工作 | PLN 4,806/月 | 1,125 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇷🇴 [罗马尼亚](romania.md) | [罗马尼亚欧盟蓝卡](romania.md#romania-eu-blue-card) | 🧑‍💻 技术工作 | RON 9,192/月 | 1,838 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇸🇰 [斯洛伐克](slovakia.md) | [斯洛伐克欧盟蓝卡](slovakia.md#slovakia-eu-blue-card) | 🧑‍💻 技术工作 | EUR 1,944/月 | 1,944 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
@@ -65,18 +65,19 @@
 | 🇮🇪 [爱尔兰](ireland.md) | [爱尔兰 Critical Skills Employment Permit](ireland.md#ireland-critical-skills-employment-permit) | 🧑‍💻 技术工作 | EUR 40,904/年 | 3,409 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇱🇹 [立陶宛](lithuania.md) | [立陶宛欧盟蓝卡](lithuania.md#lithuania-eu-blue-card) | 🧑‍💻 技术工作 | EUR 3,615/月 | 3,615 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇨🇾 [塞浦路斯](cyprus.md) | [塞浦路斯欧盟蓝卡](cyprus.md#cyprus-eu-blue-card) | 🧑‍💻 技术工作 | EUR 43,632/年 | 3,636 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇩🇰 [丹麦](denmark.md) | [丹麦集体协议工签（Collective Agreement Scheme）](denmark.md#denmark-collective-agreement-scheme) | 🧑‍💻 技术工作 | DKK 333,000/年 | 3,718 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇲🇹 [马耳他](malta.md) | [马耳他 Key Employee Initiative](malta.md#malta-key-employee-initiative) | 🧑‍💻 技术工作 | EUR 45,000/年 | 3,750 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇫🇮 [芬兰](finland.md) | [芬兰欧盟蓝卡](finland.md#finland-eu-blue-card) | 🧑‍💻 技术工作 | EUR 3,937/月 | 3,937 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇫🇮 [芬兰](finland.md) | [芬兰专家居留许可](finland.md#finland-specialist-residence-permit) | 🧑‍💻 技术工作 | EUR 3,937/月 | 3,937 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇧 [英国](united-kingdom.md) | [英国技术工作签证（Skilled Worker）](united-kingdom.md#uk-skilled-worker) | 🧑‍💻 技术工作 | GBP 41,700/年 | 4,066 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇩🇪 [德国](germany.md) | [德国欧盟蓝卡](germany.md#germany-eu-blue-card) | 🧑‍💻 技术工作 | EUR 50,700/年 | 4,225 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇫🇮 [芬兰](finland.md) | [芬兰欧盟蓝卡](finland.md#finland-eu-blue-card) | 🧑‍💻 技术工作 | EUR 4,095/月 | 4,095 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇫🇮 [芬兰](finland.md) | [芬兰专家居留许可](finland.md#finland-specialist-residence-permit) | 🧑‍💻 技术工作 | EUR 4,095/月 | 4,095 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇩🇪 [德国](germany.md) | [德国欧盟蓝卡](germany.md#germany-eu-blue-card) | 🧑‍💻 技术工作 | EUR 53,100/年 | 4,425 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇦🇹 [奥地利](austria.md) | [奥地利欧盟蓝卡](austria.md#austria-eu-blue-card) | 🧑‍💻 技术工作 | EUR 55,678/年 | 4,640 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇸🇪 [瑞典](sweden.md) | [瑞典欧盟蓝卡](sweden.md#sweden-eu-blue-card) | 🧑‍💻 技术工作 | SEK 53,625/月 | 4,719 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇫🇷 [法国](france.md) | [法国 EU Blue Card](france.md#france-eu-blue-card) | 🧑‍💻 技术工作 | EUR 59,373/年 | 4,948 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇱🇺 [卢森堡](luxembourg.md) | [卢森堡欧盟蓝卡](luxembourg.md#luxembourg-eu-blue-card) | 🧑‍💻 技术工作 | EUR 65,652/年 | 5,471 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇳🇱 [荷兰](netherlands.md) | [荷兰欧盟蓝卡](netherlands.md#netherlands-eu-blue-card) | 🧑‍💻 技术工作 | EUR 5,942/月 | 5,942 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇳🇱 [荷兰](netherlands.md) | [荷兰高技术移民](netherlands.md#netherlands-highly-skilled-migrant) | 🧑‍💻 技术工作 | EUR 5,942/月 | 5,942 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇩🇰 [丹麦](denmark.md) | [丹麦 Pay Limit Scheme](denmark.md#denmark-pay-limit-scheme) | 🧑‍💻 技术工作 | DKK 552,000/年 | 6,164 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇳🇱 [荷兰](netherlands.md) | [荷兰欧盟蓝卡](netherlands.md#netherlands-eu-blue-card) | 🧑‍💻 技术工作 | EUR 6,168/月 | 6,168 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇳🇱 [荷兰](netherlands.md) | [荷兰高技术移民](netherlands.md#netherlands-highly-skilled-migrant) | 🧑‍💻 技术工作 | EUR 6,168/月 | 6,168 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇩🇰 [丹麦](denmark.md) | [丹麦 Pay Limit Scheme](denmark.md#denmark-pay-limit-scheme) | 🧑‍💻 技术工作 | DKK 571,000/年 | 6,376 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇦🇹 [奥地利](austria.md) | [奥地利红白红卡](austria.md#austria-red-white-red-card) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇧🇪 [比利时](belgium.md) | [比利时欧盟蓝卡](belgium.md#belgium-eu-blue-card) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇧🇪 [比利时](belgium.md) | [比利时单一许可 / 工作许可](belgium.md#belgium-single-permit-work-permit) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
@@ -96,7 +97,6 @@
 | 🇩🇪 [德国](germany.md) | [德国技术工人签证（§18a / §18b）](germany.md#germany-skilled-worker-18a-18b) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇧 [英国](united-kingdom.md) | [英国全球人才签证（Global Talent）](united-kingdom.md#uk-global-talent) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇧 [英国](united-kingdom.md) | [英国高潜力人才签证（HPI）](united-kingdom.md#uk-hpi) | 🧑‍💻 技术工作 | — | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
-| 🇩🇰 [丹麦](denmark.md) | [丹麦集体协议工签（Collective Agreement Scheme）](denmark.md#denmark-collective-agreement-scheme) | 🧑‍💻 技术工作 | DKK 322,000/年（2026 年基准） | — | ⚠️ 需核查 | ✅ 可能 | 📅 即将开放 |
 | 🇧🇬 [保加利亚](bulgaria.md) | [保加利亚 StartUp Visa 替代路径](bulgaria.md#bulgaria-startup-visa) | 🚀 创业 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇩🇰 [丹麦](denmark.md) | [丹麦 Startup Denmark 替代路线](denmark.md#denmark-startup-denmark) | 🚀 创业 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇮🇪 [爱尔兰](ireland.md) | [爱尔兰 Start-up Entrepreneur Programme 替代路线](ireland.md#ireland-start-up-entrepreneur-programme) | 🚀 创业 | 投资 ≥ 50,000 | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
@@ -114,7 +114,7 @@
 | 🇸🇰 [斯洛伐克](slovakia.md) | [斯洛伐克商业居留许可替代方案](slovakia.md#slovakia-business-residence-permit) | 🧾 自雇 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇸🇪 [瑞典](sweden.md) | [瑞典自雇居留许可替代路线](sweden.md#sweden-self-employed-residence-permit) | 🧾 自雇 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇨🇭 [瑞士](switzerland.md) | [瑞士自雇工作许可替代方案](switzerland.md#switzerland-self-employed-work-permit) | 🧾 自雇 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
-| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙 D7 被动收入签证](portugal.md#portugal-d7-visa) | 🏖️ 被动收入居留 | EUR 920/月 | 920 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
+| 🇵🇹 [葡萄牙](portugal.md) | [葡萄牙 D7 被动收入签证](portugal.md#portugal-d7-visa) | 🏖️ 被动收入居留 | EUR 970/月 | 970 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇪🇸 [西班牙](spain.md) | [西班牙非营利居留（No Lucrativa / NLV）](spain.md#spain-non-lucrative-visa) | 🏖️ 被动收入居留 | EUR 2,400/月 | 2,400 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇮🇹 [意大利](italy.md) | [意大利选择性居留（Elective Residence）](italy.md#italy-elective-residence) | 🏖️ 被动收入居留 | EUR 31,160/年 | 2,597 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇬🇷 [希腊](greece.md) | [希腊财务独立人士居留（FIP）](greece.md#greece-fip) | 🏖️ 被动收入居留 | EUR 3,500/月 | 3,500 | ✅ 可带 | ✅ 可能 | 🟢 开放 |
@@ -130,6 +130,7 @@
 | 🇲🇹 [马耳他](malta.md) | [马耳他全球居留计划（GRP）](malta.md#malta-global-residence-programme) | 💰 投资居留 | 投资 ≥ 275,000 | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇲🇹 [马耳他](malta.md) | [马耳他基于功绩的归化入籍](malta.md#malta-citizenship-by-merit) | 🛂 入籍 | — | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇹🇷 [土耳其](turkiye.md) | [土耳其投资入籍](turkiye.md#turkiye-citizenship-by-investment) | 🛂 入籍 | 投资 ≥ 400,000 | — | ✅ 可带 | ⏳ 偏临时 | 🟢 开放 |
+| 🇮🇹 [意大利](italy.md) | [意大利工作假期（香港赴意）](italy.md#italy-working-holiday) | 🎒 打工度假 | 18–30 岁，香港永久居民持香港特区护照 | — | ❌ 不可带 | ⏳ 偏临时 | 🟢 开放 |
 | 🇮🇸 [冰岛](iceland.md) | [冰岛短期居留许可替代路径](iceland.md#iceland-short-term-residence-permit) | 🧩 替代路线 | ISK 259,951/月 | 1,872 | ⚠️ 需核查 | ⏳ 偏临时 | 🟢 开放 |
 | 🇱🇮 [列支敦士登](liechtenstein.md) | [列支敦士登居留许可替代路径](liechtenstein.md#liechtenstein-residence-permit-alternative) | 🧩 替代路线 | — | — | ✅ 可带 | ✅ 可能 | 🟢 开放 |
 | 🇮🇪 [爱尔兰](ireland.md) | [爱尔兰 Immigrant Investor Programme](ireland.md#ireland-immigrant-investor-programme) | 💰 投资居留 | — | — | — | — | ⛔ 已关闭 |
@@ -183,7 +184,7 @@
 | 🇸🇪 [瑞典](sweden.md) | 65.5 | 20.1 | 52.2 | 46,525 | 52.3% | 186 | 约 4 年 | 8 年（2026-06-06 起） | ✅ | 申根签证 |
 | 🇨🇭 [瑞士](switzerland.md) | 109.8 | 47.9 | 71.9 | — | 39.7% | 186 | 10 年（部分 5 年） | 10 年 | ✅ | 申根签证 |
 | 🇹🇷 [土耳其](turkiye.md) | 40.2 | 12.3 | 58.5 | — | 40.8% | 113 | 8 年（长期居留） | 5 年（投资可直接） | ✅ | 电子签证（e-Visa） |
-| 🇬🇧 [英国](united-kingdom.md) | 68.2 | 30.1 | 51.8 | — | 45% | 182 | 技术工签 5 年 / 长居 10 年（按路线） | 永居后 1 年 | ✅ | 英国签证 |
+| 🇬🇧 [英国](united-kingdom.md) | 68.2 | 30.1 | 51.8 | — | 45% | 182 | 技术工签自 2027-01-27 起通常 10 年，符合条件 5 年 | 永居后 1 年 | ✅ | 英国签证 |
 
 <details><summary>📐 指标说明与数据来源</summary>
 

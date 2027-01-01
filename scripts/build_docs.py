@@ -3,7 +3,7 @@
 输入：
   data/programmes.json        99 条路线的结构化记录（门槛、家属、永居、官方来源）
   data/letsmigrate_guides.json LetsMigrate 指南索引
-  data/changes.json           2025–2026 规则变化
+  data/changes.json           2025–2027 规则变化
   src/details/<国家>.json      每条路线的细节（概述、关键数字、适合/不适合、流程、材料、注意）
   src/notes/<国家>.md          每个国家的深度解读正文
 输出：
@@ -76,26 +76,26 @@ TAGLINE = {
     'croatia': '数字游民最长 18 个月、境外收入免税，但不能续成长期身份',
     'cyprus': '30 万欧投资永居约 2 个月获批；数字游民名额 500',
     'czechia': '员工卡门槛低；数字游民计划不含中国大陆护照',
-    'denmark': '2027-01 起开放集体协议工签，中国在列，雇主需认证',
+    'denmark': '集体协议工签年薪 DKK 333,000 起，雇主须先获专项认证',
     'estonia': '数字游民是 D 签证非居留；就业许可最长 5 年',
-    'finland': '专家许可与蓝卡同为 EUR 3,937/月，快速通道 2 周',
+    'finland': '专家许可与蓝卡均为 EUR 4,095/月（2027）',
     'france': '人才护照员工类年薪 EUR 39,582 即可，首卡最长 4 年',
-    'germany': '蓝卡标准年薪 EUR 50,700（2026）→ EUR 53,100（2027）',
+    'germany': '2027 年蓝卡标准年薪 EUR 53,100，降低档 EUR 48,108.60',
     'greece': '黄金签证 40/80 万欧买房；数字游民 EUR 3,500/月',
     'hungary': '25 万欧基金换 10+10 年居留可工作；白卡不能带家属',
     'iceland': '旧远程工作签证已废止，目前无可用数字游民路线',
     'ireland': '不签蓝卡；Critical Skills EUR 40,904 起，英语国家',
-    'italy': '数字游民须高技能；投资者签证 25 万欧起（非房产）',
+    'italy': '数字游民须高技能，新增香港青年赴意工作假期',
     'latvia': '2026 新法关闭买房居留；蓝卡门槛 EUR 2,723/月',
     'liechtenstein': '配额 + 抽签，第三国国民几乎不可行',
     'lithuania': '2024 起工作必须本国居留；Startup Visa 免资本要求',
     'luxembourg': '蓝卡 EUR 65,652 但首卡 4 年；自雇许可 3 年',
     'malta': 'MPRP 永居约 11–47 万欧；数字游民最长 4 年',
     'montenegro': '非申根；数字游民 2+2 年最友好；投资入籍已关闭',
-    'netherlands': '高技术移民 30 岁以下 EUR 4,357/月，需认可雇主',
+    'netherlands': '高技术移民未满 30 岁月薪 EUR 4,523，需认可雇主',
     'norway': '技术自雇许可禁止远程工作；3 年可申请永居',
     'poland': '工作许可门槛低；2026-04 起全部 MOS 线上递交',
-    'portugal': '数字游民 EUR 3,680/月；黄金签证不能买房；入籍改为 10 年',
+    'portugal': '数字游民月收入 EUR 3,880，D7 单人参考额 EUR 970/月',
     'romania': '数字游民门槛最高之一（约 EUR 5,500/月）；蓝卡门槛低',
     'slovakia': '蓝卡门槛全欧最低之一 EUR 1,944/月，首卡 5 年',
     'slovenia': '数字游民 2025 新开、家属可立即团聚；蓝卡 1 倍平均工资',
@@ -103,28 +103,29 @@ TAGLINE = {
     'sweden': '2026 起工作许可须达中位工资 90%（SEK 34,470/月）',
     'switzerland': '第三国国民配额 + 优先本地，基本只适合高端人才',
     'turkiye': 'USD 40 万买房可申请入籍（非欧盟护照）',
-    'united-kingdom': '技术工签五年永居、十年长居仍可申请；改革框架已公布',
+    'united-kingdom': '1 月 27 日起技术工签永居通常需 10 年，符合条件可走 5 年路径',
 }
 ROUTE = {'digital-nomad': '数字游民', 'work': '技术工作', 'startup': '创业', 'self-employed': '自雇',
-         'passive': '被动收入居留', 'residence-by-investment': '投资居留', 'citizenship': '入籍', 'other': '替代路线'}
+         'passive': '被动收入居留', 'residence-by-investment': '投资居留', 'citizenship': '入籍', 'holiday': '打工度假', 'other': '替代路线'}
 ROUTE_ICON = {'digital-nomad': '💻', 'work': '🧑‍💻', 'startup': '🚀', 'self-employed': '🧾', 'passive': '🏖️',
-              'residence-by-investment': '💰', 'citizenship': '🛂', 'other': '🧩'}
+              'residence-by-investment': '💰', 'citizenship': '🛂', 'holiday': '🎒', 'other': '🧩'}
 ROUTE_COLOR = {'digital-nomad': '1d4ed8', 'work': '0f766e', 'startup': '6d28d9', 'self-employed': '6d28d9',
-               'passive': '0e7490', 'residence-by-investment': 'b45309', 'citizenship': 'b45309', 'other': '667085'}
-ORDER = ['digital-nomad', 'work', 'startup', 'self-employed', 'passive', 'residence-by-investment', 'citizenship', 'other']
+               'passive': '0e7490', 'residence-by-investment': 'b45309', 'citizenship': 'b45309', 'holiday': '7050bd', 'other': '667085'}
+ORDER = ['digital-nomad', 'work', 'startup', 'self-employed', 'passive', 'residence-by-investment', 'citizenship', 'holiday', 'other']
 PROFILES = json.load(open(os.path.join(RUN, 'data', 'country_profiles.json')))
 
 # RUN 补充路线（LetsMigrate 未收录）：合并进 progs / DETAILS，统一参与表格和图表
 EXTRA_META = {  # id: (threshold, family, pr)
     'spain-non-lucrative-visa': ('EUR 2,400 monthly', '支持家庭成员', '可能通向永居'),
-    'portugal-d7-visa': ('EUR 920 monthly', '支持家庭成员', '可能通向永居'),
+    'portugal-d7-visa': ('EUR 970 monthly', '支持家庭成员', '可能通向永居'),
     'germany-opportunity-card': ('', '家庭规则需核查', '通常偏临时'),
     'germany-skilled-worker-18a-18b': ('', '支持家庭成员', '可能通向永居'),
     'greece-fip': ('EUR 3,500 monthly', '支持家庭成员', '可能通向永居'),
+    'italy-working-holiday': ('18–30 岁，香港永久居民持香港特区护照', '不可携带家属', '通常偏临时'),
     'italy-elective-residence': ('EUR 31,160 annual', '支持家庭成员', '可能通向永居'),
     'malta-global-residence-programme': ('275,000+', '支持家庭成员', '通常偏临时'),
     'estonia-startup-visa': ('', '支持家庭成员', '可能通向永居'),
-    'denmark-collective-agreement-scheme': ('DKK 322,000/年（2026 年基准）', '家庭规则需核查', '可能通向永居'),
+    'denmark-collective-agreement-scheme': ('DKK 333,000 annual', '支持家庭成员', '可能通向永居'),
     'uk-skilled-worker': ('GBP 41,700 annual', '支持家庭成员', '可能通向永居'),
     'uk-global-talent': ('', '支持家庭成员', '可能通向永居'),
     'uk-hpi': ('', '支持家庭成员', '通常偏临时'),
@@ -175,7 +176,7 @@ def income_eur(t):
 
 
 def fam(p):
-    return {'支持家庭成员': '✅ 可带', '家庭规则需核查': '⚠️ 需核查'}.get(p['family'], '—')
+    return {'支持家庭成员': '✅ 可带', '家庭规则需核查': '⚠️ 需核查', '不可携带家属': '❌ 不可带'}.get(p['family'], '—')
 
 
 def pr(p):
@@ -262,7 +263,7 @@ def programme_section(p, cname):
     L = [f'<a id="{p["slug"]}"></a>', '', f'## {icon} {p["programme"]}', '',
          ' '.join([badge('类型', ROUTE[p['route_type']], ROUTE_COLOR[p['route_type']]),
                    status_badge(p),
-                   badge('家属', {'支持家庭成员': '可带', '家庭规则需核查': '需核查'}.get(p['family'], '—'), '0969da' if p['family'] == '支持家庭成员' else '8b949e'),
+                   badge('家属', {'支持家庭成员': '可带', '家庭规则需核查': '需核查', '不可携带家属': '不可带'}.get(p['family'], '—'), '0969da' if p['family'] == '支持家庭成员' else '8b949e'),
                    badge('永居', {'可能通向永居': '可能', '通常偏临时': '偏临时'}.get(p['pr'], '—'), '0969da' if p['pr'] == '可能通向永居' else '8b949e')]
                   + ([badge('来源', 'RUN 补充', 'e36209')] if p.get('extra') else [])),
          '']
@@ -353,7 +354,7 @@ def country_grid(prefix='', cols=4):
 def europe_index():
     L = ['<div align="center">', '', '# 🇪🇺 欧洲 36 国', '',
          '每个国家一页：路线速查表 · 关键数字 · 申请流程图 · 材料清单 · 注意事项 · 官方来源', '',
-         '[🏠 首页](../../README.md) ｜ [📊 全部路线对比](#compare) ｜ 图例：💻 数字游民 🧑‍💻 技术工作 🚀 创业 🧾 自雇 💰 投资 🛂 入籍 🧩 其他', '',
+         '[🏠 首页](../../README.md) ｜ [📊 全部路线对比](#compare) ｜ 图例：💻 数字游民 🧑‍💻 技术工作 🚀 创业 🧾 自雇 💰 投资 🛂 入籍 🎒 打工度假 🧩 其他', '',
          '</div>', '', country_grid(), '', '<a id="compare"></a>', '', '## 📊 全部路线对比', '',
          '| 国家 | 路线 | 类型 | 门槛信号 | 折合 €/月 | 家属 | 永居 | 状态 |', '|---|---|---|---|--:|:-:|:-:|:-:|']
     for p in sorted(progs, key=lambda p: (p['slug'] in CLOSED, ORDER.index(p['route_type']), income_eur(p['threshold']) or 9e9)):
@@ -430,9 +431,9 @@ def build_charts():
     blue = sorted([(META[p['country_slug']][0], income_eur(p['threshold'])) for p in open_
                    if ('蓝卡' in p['programme'] or 'Blue Card' in p['programme']) and income_eur(p['threshold'])], key=lambda r: r[1])
     open(os.path.join(cdir, 'nomad-income.svg'), 'w').write(
-        svg_bars('💻 数字游民签证：月收入门槛', '主申请人 · 2026 折合欧元/月 · 西班牙 2027 年按年额折合约 €3,001/月', nomad, color='#1d4ed8'))
+        svg_bars('💻 数字游民签证：月收入门槛', '主申请人 · 折合欧元/月 · 西班牙按年额平摊至 12 个月，各地核查日期见手册', nomad, color='#1d4ed8'))
     open(os.path.join(cdir, 'blue-card.svg'), 'w').write(
-        svg_bars('🧑‍💻 欧盟蓝卡：最低月薪门槛', '2026 折合欧元/月 · 德国 2027 年标准档折合 €4,425/月', blue))
+        svg_bars('🧑‍💻 欧盟蓝卡：最低月薪门槛', '折合欧元/月 · 采用各国标准档，优惠档和核查日期见手册', blue))
     inv_rows = []
     for p in open_:
         if p['route_type'] in ('residence-by-investment', 'citizenship'):
@@ -447,7 +448,7 @@ def build_charts():
     passive = sorted([(META[p['country_slug']][0] + ' ' + short_name(p, META[p['country_slug']][0])[:12], income_eur(p['threshold']))
                       for p in open_ if p['route_type'] == 'passive' and income_eur(p['threshold'])], key=lambda r: r[1])
     open(os.path.join(cdir, 'passive-income.svg'), 'w').write(
-        svg_bars('🏖️ 被动收入居留：月收入门槛', '主申请人 · 折合欧元/月 · 不允许工作', passive, color='#0e7490'))
+        svg_bars('🏖️ 被动收入居留：月收入门槛', '主申请人 · 折合欧元/月 · 工作限制依各地规定', passive, color='#0e7490'))
     open(os.path.join(cdir, 'investment.svg'), 'w').write(
         svg_bars('💰 投资居留/入籍：最低投资额', '折合欧元 · 2026 · 不含税费和中介费', inv_rows, color='#b45309'))
 
@@ -496,7 +497,7 @@ def global_page(g, prev_g, next_g):
     nav = ' · '.join(f'[{ROUTE_ICON.get(r["type"], "•")} {r["name"]}](#{r["id"]})' for r in g['routes'])
     L = ['<a id="top"></a>', '', '<div align="center">', '', f'# {g["flag"]} {g["name"]} · {g["en"]}', '', kv, '',
          f'**{g["tagline"]}**', '', nav + ' · [📖 深度解读](#deep)', '', '</div>', '',
-         '> [!NOTE]', '> 本篇依据 2026-10 对政府页面和公开资料的检索整理，核查深度低于欧洲篇，递交前请回到官方入口核对。', '',
+         '> [!NOTE]', '> 本篇按路线更新。申请前请查对应官方网站，核对生效日期、适用证件和当期名额。', '',
          ]
     if g['slug'] in GLOBAL_PROFILE:
         col, rent, safe, pp = GLOBAL_PROFILE[g['slug']]
@@ -516,7 +517,12 @@ def global_page(g, prev_g, next_g):
         L += [f'<a id="{r["id"]}"></a>', '', f'## {ROUTE_ICON.get(r["type"], "•")} {r["name"]}', '',
               badge('类型', ROUTE[r['type']], ROUTE_COLOR[r['type']]) + ' ' +
               status_badge(r), '']
-        L += detail_blocks(r) + ['<sub>[↑ 回到顶部](#top)</sub>', '', '---', '']
+        L += detail_blocks(r)
+        if r.get('sources'):
+            L += ['<details><summary>🔗 官方来源</summary>', '']
+            L += [f'- [{t}]({u})' for t, u in r['sources']] + ['', '</details>', '']
+        verified = f"数据核查：{r['verified']} · " if r.get('verified') else ''
+        L += [f'<sub>{verified}[↑ 回到顶部](#top)</sub>', '', '---', '']
     L += ['<a id="deep"></a>', '', '## 📖 深度解读', '', notes, '']
     if g.get('links'):
         L += ['## 🔗 官方入口', ''] + [f'- [{t}]({u})' for t, u in g['links']] + ['']
@@ -536,11 +542,11 @@ def global_index():
         chunk = cells[i:i + 3] + [''] * (3 - len(cells[i:i + 3]))
         rows.append('<tr>' + ''.join(f'<td width="33%" valign="top">{c}</td>' for c in chunk) + '</tr>')
     L = ['<div align="center">', '', '# 🌏 主要移民地区', '', '[🏠 首页](../../README.md) ｜ [🇪🇺 欧洲 36 国](../europe/README.md) ｜ 英国见 [欧洲篇](../europe/united-kingdom.md)', '', '</div>', '',
-         '> [!NOTE]', '> 欧洲篇基于 LetsMigrate 逐条对照官方来源的数据；本篇依据 2026-10 的公开检索整理，核查深度较低，许多数字各来源说法不一，递交前务必回到官方入口核对。', '',
-         '<table>', *rows, '</table>', '', '## 📊 全部路线', '', '| 目的地 | 路线 | 类型 | 一句话 |', '|---|---|---|---|']
+         '> [!NOTE]', '> 本篇按路线更新。请区分已开放项目和后续预告，递交前核对各地官方要求。', '',
+         '<table>', *rows, '</table>', '', '## 📊 全部路线', '', '| 目的地 | 路线 | 类型 | 一句话 | 状态 |', '|---|---|---|---|:-:|']
     for g in GLOBAL:
         for r in g['routes']:
-            L.append(f"| {g['flag']} {g['name']} | [{r['name']}]({g['slug']}.md#{r['id']}) | {ROUTE_ICON.get(r['type'], '•')} {ROUTE[r['type']]} | {r.get('summary', '')} |")
+            L.append(f"| {g['flag']} {g['name']} | [{r['name']}]({g['slug']}.md#{r['id']}) | {ROUTE_ICON.get(r['type'], '•')} {ROUTE[r['type']]} | {r.get('summary', '')} | {status(r)} |")
     return '\n'.join(L) + '\n'
 
 

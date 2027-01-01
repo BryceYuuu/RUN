@@ -1,6 +1,6 @@
 ## 一句话判断
 
-欧盟 + 申根 + 欧元区，欧洲最大经济体和最大的技术移民接收国。**没有数字游民签证**。主线是**欧盟蓝卡**（2026 年标准门槛 EUR 50,700/年，紧缺职业和应届生 EUR 45,934.20，**IT 人员无学历也能办**），永居最快 **21 个月**。自由职业/自雇有单独签证，但要真实业务，不能"拿着中国工资在柏林远程上班"。
+欧盟 + 申根 + 欧元区，欧洲最大经济体和最大的技术移民接收国。**没有数字游民签证**。主线是**欧盟蓝卡**（2027 年标准税前年薪 EUR 53,100，符合降低条件者 EUR 48,108.60，**部分 IT 人员可凭工作经验申请**），永居最快 **21 个月**。自由职业/自雇有单独签证，但要真实业务，不能"拿着中国工资在柏林远程上班"。
 
 ## 路线要点
 
@@ -12,7 +12,7 @@
 | 应届毕业生（获资格不超过 3 年） | EUR 45,934.20 | EUR 48,108.60 | 需要 |
 | 无学位 IT 专家（近 7 年内 3 年学术水平 IT 经验） | EUR 45,934.20 | EUR 48,108.60 | 需要 |
 
-- **2027 门槛**：按[德国劳工部公布的缴费基数](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)与[居留法第 18g 条](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html)的 50% 和 45.3% 计算。
+- **2027 门槛**：[德国政府蓝卡指引](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card)已公布两档门槛，按[德国劳工部公布的缴费基数](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)与[居留法第 18g 条](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html)的 50% 和 45.3% 计算。
 
 - **前提**：德国雇主的具体工作 offer，≥6 个月；学历须与德国学历可比（查 anabin 或做 ZAB 认证），受监管职业须执业许可。
 - **有效期**：合同期 + 6 个月，最长 4 年。
@@ -28,7 +28,7 @@
 - **首次最长 3 年**；业务能覆盖本人和家庭生活即可续签。居留许可最多 EUR 100，永居最多 EUR 147。
 - **不适合**：把境外雇主的远程工资当作"自由职业"——身份与实际活动不符会出问题。
 
-### 其他常见路线（本站未单列）
-- **技术工作者居留（第 18a/18b 条）**：有职业培训或学历 + 德国工作 offer，无蓝卡薪资门槛。
+### 其他常见路线
+- **技术工作者居留（第 18a/18b 条）**：有获认可的职业培训或学历及德国合资格岗位 offer。年满 45 岁首次获此类许可，2027 年通常须税前年薪达到 **EUR 58,410** 或证明有足够养老保障。[德国居留法第 18 条](https://www.gesetze-im-internet.de/aufenthg_2004/__18.html) · [技术工人签证](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/qualified-professionals)
 - **机会卡（Chancenkarte）**：2024 年 6 月推出的积分制求职居留，可先到德国找工作最长 1 年并兼职，需资金证明，金额以联邦外交部当年公布为准。
 - **入籍**：2024 年 6 月新国籍法起**一般 5 年**居住即可申请，并**允许双重国籍**（但中国不承认双重国籍）；原"3 年快速入籍"已于 2025 年取消。

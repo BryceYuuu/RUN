@@ -6,6 +6,8 @@
 
 [🏠 首页](../../README.md) ｜ [🇪🇺 欧洲 36 国](../europe/README.md) ｜ [🌏 主要移民地区](../global/README.md)
 
+**[下载离线匹配工具](https://github.com/BryceYuuu/RUN/releases/download/v2027.01/RUN-Match.html)** ｜ [🎒 打工度假](working-holiday.md) ｜ [📅 2027 年第一季度申请日历](calendar-2027-q1.md)
+
 </div>
 
 ## 第一步：你属于哪种人？

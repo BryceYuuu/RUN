@@ -24,7 +24,19 @@
 
 - **学签**：IRCC 于 2026-12-01 公布 2027 年预计签发最多 **403,000 份**，其中 **150,000 份为新入境学生**、253,000 份为境内续签。公立指定院校的硕博学位学生继续免省或地区证明信（PAL/TAL）。[IRCC 学签配额](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
 - **Express Entry 研究人员**：2026-11-17 起，大学教授及讲师（NOC 41200）可按规则计入由加拿大机构用津贴、研究资助等形式支付报酬的在加工作经验或工作 offer。高等教育教学及研究助理（NOC 41201）的经验不再适用于「有加拿大工作经验的研究人员」定向类别。[IRCC 新规](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
-- **乡村永居**：常设 Rural Community Immigration Program 于 **2027-01-01**开放，申请需有指定雇主的工作 offer 和社区推荐。旧试点在同日关闭，持 2026-12-31 或之前签发的社区推荐者，应在推荐到期前递交。[常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html) · [试点过渡安排](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+- **乡村永居**：常设 Rural Community Immigration Program 已于 **2027-01-01** 开放，申请需有指定雇主的工作 offer 和社区推荐。旧试点在同日关闭，持 2026-12-31 或之前签发的社区推荐者，应在推荐到期前递交。[常设项目](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html) · [试点过渡安排](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html)
+
+## 2027 年 IEC 打工度假
+
+香港、台湾的 Working Holiday 申请池均已开放，**1 月 18 日当周开始首轮邀请**。符合资格者现在就可建档入池。收到邀请后，需按期限接受邀请并提交工签申请。
+
+| 申请池 | 证件与年龄 | 2027 年配额 | 官方入口 |
+|---|---|---:|---|
+| 香港特区 | 18–30 岁的香港居民，持有效香港特区或 BN(O) 护照，申请时提供香港住址或通讯地址 | 193 | [资格](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?selection=hk-wh) · [邀请轮次](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=hk) |
+| 台湾 | 18–35 岁，持有效台湾护照，须载有身份证字号 | 867 | [资格](https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459) · [邀请轮次](https://www.ircc.canada.ca/english/work/iec/selections.asp?cat=wh&country=tw) |
+
+- 两池均要求至少 **CAD 2,500** 生活资金及覆盖整个停留期的医疗保险等。最多停留 12 个月，每人只可参加一次 IEC。
+- 配额为年度公布数，实际剩余名额随轮次变化。仅持中国大陆普通护照无法通过这两个池申请。其他证件可查 [IRCC 资格表](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html?other=table)。
 
 ## 入籍
 

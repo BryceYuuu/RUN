@@ -1,26 +1,34 @@
 ## 一句话判断
 
-**非欧盟、非申根**，英语国家。主要工作路线包括技术工作签证（Skilled Worker）、全球人才（Global Talent）、创新创业（Innovator Founder）、高潜力人才（HPI）和扩张签证（Scale-up）。截至 2026-12-04，符合条件的 Skilled Worker 仍可走 **5 年永居**，符合条件的合法居留也仍可走 **10 年长居永居**。内政部已公布 Earned Settlement 改革框架，实施日期和过渡条款须查对应的移民规则修订。
+**非欧盟、非申根**，英语国家。技术工签（Skilled Worker）主申请人办永居要看递交日。**2027 年 1 月 27 日起**通常按十年计算，符合条件者仍有五年路径。另可按个人背景查全球人才（Global Talent）、创新创业（Innovator Founder）、高潜力人才（HPI）和扩张签证（Scale-up）。
 
-## 永居（ILR）：现行路线与 Earned Settlement 改革
+## 路线要点
 
-| 路线或框架 | 条件与状态 |
+### 技术工签转永居（ILR）
+
+| 递交时间或路径 | 申请条件 |
 |---|---|
-| **Skilled Worker 五年永居** | 符合条件的签证累计 5 年，另须满足薪资、担保等条件。现行规则见 [GOV.UK](https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa) |
-| **十年长居（Long Residence）** | 符合条件的连续合法居留达 10 年。可计入的签证、离境和当前身份要求见 [GOV.UK](https://www.gov.uk/long-residence/eligibility) |
-| **Earned Settlement** | 政府公布的框架以 **10 年**为起点，并设较短及较长路径，按工作、收入、家庭联系和合规记录等条件区分。实施日期、可计入的签证和过渡安排以各项规则修订为准。见 [政府咨询回应](https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation) |
+| **2027 年 1 月 27 日前递交永居申请** | 按此前规则处理，通常须累计 5 年合资格居留，并符合薪资、担保等要求。[原五年路径](https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa) |
+| **2027 年 1 月 27 日起** | 主申请人一般须满足 10 年合资格连续居留及其他条件。五年路径另有要求。 |
+| **普通职业五年路径** | 通常年薪须同时达到 **GBP 50,271** 和相应岗位规定的工资标准（going rate）。雇主须确认继续聘用，并保证目前及可预见期间的工资达标。首次申请工签另查其[入境薪资规则](https://www.gov.uk/skilled-worker-visa/your-job)。 |
+| **公共服务及护理岗位** | 部分公共服务岗位有专门条件。部分护理、医疗或教育岗位另有过渡安排，须核对职业代码、原工签申请日期和收入记录。 |
 
-政府框架列出的较短路径包括 **3 年**（例如连续 3 年，或过去 4 年中有 3 年收入达到 GBP 125,141）和 **5 年**（例如过去 5 年中有 3 年收入达到 GBP 50,271）。公共服务岗位、家庭联系及过渡安排有单独条件，详见上表所列政府回应。
+> [!IMPORTANT]
+> **五年路径的递交窗口**。受一次申请限制者通常最迟须在满五年后 28 天内递交。如果 1 月 27 日已满足五年要求，或在当天所持许可的有效期内满五年，可按过渡规定核对能否在该许可到期前递交。错过期限或申请遭拒会影响再次申请资格，请逐项核对 SW 19.2、SW 21 和 SW 23A。[HC 791 正式规则 APP SW10–13](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible) · [内政部说明第 5 节](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible)
+
+### 十年长居及其他路线
+
+- **Long Residence 十年长居**另有可计入的签证类别、离境天数和当前身份要求。[GOV.UK 十年长居](https://www.gov.uk/long-residence/eligibility)
+- Earned Settlement 分阶段实施。上述日期针对 Skilled Worker 永居首阶段变动，其他签证类别请核对各自的规则。
 
 部分现行永居路线已有独立的英语要求调整，将自 **2027-03-26**由 B1 提高到 B2。见 [HC 1691 说明](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1619-5-march-2026/explanatory-memorandum-to-the-statement-of-changes-in-the-immigration-rules-hc-1691-5-march-2026-accessible)。
 
-> [!IMPORTANT]
-> 学生签证、Graduate 或 HPI 能否计入，需要区分当前的 **Long Residence**、各工作签证自身的永居条件，以及将实施的改革框架。按准备申请的具体路线核对官方规则。
+> 学生签证、Graduate 或 HPI 的居留时间能否计入，须按实际申请的永居路线逐项核实。
 
 ## 学签与毕业后工作
 
 - **学生签证资金证明**：2026-11-30 起，通常须证明尚欠的课程费用及生活费，伦敦 **GBP 1,570/月**、伦敦以外 **GBP 1,203/月**，最多按 9 个月。适用条件和住宿押金抵扣见 [Appendix Student](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student#financial-requirement-for-a-student)。
-- **Graduate 毕业生签证**：2026-12-31 或之前递交，期限为 2 年；**2027-01-01 起递交为 18 个月**。博士仍为 3 年。见 [Graduate visa](https://www.gov.uk/graduate-visa)。
+- **Graduate 毕业生签证**：**2027-01-01 起递交**的本硕等合资格申请通常获批 **18 个月**。此前递交的相应申请为 2 年，博士仍为 3 年。见 [Graduate visa](https://www.gov.uk/graduate-visa)。
 
 ## 其他路线
 
