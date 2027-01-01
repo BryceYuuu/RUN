@@ -9,20 +9,20 @@
 
 <a href="https://bryceyuuu.github.io/RUN/"><img src="assets/readme/open-matcher.svg" width="720" alt="在线匹配移居路线 → 无需下载，点击打开 RUN 网页版"></a>
 
-**填一次背景，初筛 51 个目的地的 149 条路线。**<br><sub>点击即用 · 无需下载或登录 · 零 Token · 支持简繁切换</sub>
+**填一次背景 · 51 个目的地 · 149 条路线**<br><sub>点击即用 · 无需下载或登录 · 零 Token · 支持简繁切换</sub>
 
-![欧洲国家](https://img.shields.io/badge/欧洲国家-36-7151bf?style=flat) ![欧洲路线](https://img.shields.io/badge/欧洲路线-112-7151bf?style=flat) ![全球目的地](https://img.shields.io/badge/全球目的地-13-7151bf?style=flat) ![来源](https://img.shields.io/badge/来源-380+-7151bf?style=flat)<br>![最新更新](https://img.shields.io/badge/最新更新-2027--01--01-6844b8) [![License](https://img.shields.io/badge/CC%20BY--SA%204.0-666477)](LICENSE) [![English](https://img.shields.io/badge/English-59438f)](README.en.md)
+[![欧洲 36 国 · 112 条路线](https://img.shields.io/badge/欧洲-36国·112条路线-7151bf?style=flat)](#run-europe) [![全球篇 13 个目的地](https://img.shields.io/badge/全球篇-13地-7151bf?style=flat)](docs/global/README.md) [![来源](https://img.shields.io/badge/来源-380+-7151bf?style=flat)](#run-sources)<br>[![最新更新](https://img.shields.io/badge/最新更新-2027--01--01-6844b8)](#run-updates) [![License](https://img.shields.io/badge/CC%20BY--SA%204.0-666477)](LICENSE) [![English](https://img.shields.io/badge/English-59438f)](README.en.md)
 
 **[我该走哪条路](docs/routes/choose-route.md) · [主要移民地区](docs/global/README.md) · [欧洲 36 国](docs/europe/README.md)**
 
-[路线对比](docs/europe/README.md#compare) · [文件准备](docs/practical/china-documents.md) · [打工度假](docs/routes/working-holiday.md) · [1–3 月申请日历](docs/routes/calendar-2027-q1.md)
+[路线对比](docs/europe/README.md#compare) · [文件准备](docs/practical/china-documents.md) · [打工度假](docs/routes/working-holiday.md) · [申请日历](docs/routes/calendar-2027-q1.md "2027 年 1–3 月申请日历")
 
 </div>
 
 > [!TIP]
 > **怎么用**
 >
-> 1. 点击上方紫色按钮，或直接[打开 RUN 在线匹配](https://bryceyuuu.github.io/RUN/)。
+> 1. 点上方紫色按钮，或[打开网页版](https://bryceyuuu.github.io/RUN/)。
 > 2. 填年龄、学历、申请证件和工作年限，按需选择移居方向。不确定的可以留空。
 > 3. 看「匹配结果」，点「补填」完善条件，展开路线核对差距和官方来源。收藏两三条可并排比较。
 >
@@ -414,6 +414,7 @@ node scripts/test_match.cjs
 
 </details>
 
+<a id="run-sources"></a>
 <details>
 <summary><b>📚 数据来源与致谢</b></summary>
 
