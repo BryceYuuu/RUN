@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="38" viewBox="0 0 106 38" role="img" aria-labelledby="title">
+  <title id="title">路线对比</title>
+  <rect x=".5" y=".5" width="105" height="37" rx="11" fill="#f6f3ff" stroke="#ded6f8"/>
+  <g transform="translate(9 9) scale(.83)" stroke="#6941c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 19h18M5 15v-4m7 4V5m7 10V8" stroke-width="2.4"/></g>
+  <text x="34" y="24.5" font-size="15.5" font-weight="550" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#472a87">路线对比</text>
+</svg>

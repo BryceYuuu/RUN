@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="38" viewBox="0 0 106 38" role="img" aria-labelledby="title">
+  <title id="title">文件准备</title>
+  <rect x=".5" y=".5" width="105" height="37" rx="11" fill="#f6f3ff" stroke="#ded6f8"/>
+  <g transform="translate(9 9) scale(.83)" stroke="#6941c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M14 3H6a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5V9L14 3Zm0 0v6h5.5M8.5 13h7m-7 4h5"/></g>
+  <text x="34" y="24.5" font-size="15.5" font-weight="550" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#472a87">文件准备</text>
+</svg>

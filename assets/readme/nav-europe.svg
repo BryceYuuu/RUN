@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="38" viewBox="0 0 140 38" role="img" aria-labelledby="title">
+  <title id="title">欧洲 36 国</title>
+  <rect x=".5" y=".5" width="139" height="37" rx="11" fill="#f6f3ff" stroke="#ded6f8"/>
+  <g transform="translate(17 9) scale(.83)" stroke="#6941c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></g>
+  <text x="42" y="24.5" font-size="16" font-weight="650" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#472a87">欧洲 36 国</text>
+</svg>

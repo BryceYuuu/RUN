@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="38" viewBox="0 0 106 38" role="img" aria-labelledby="title">
+  <title id="title">打工度假</title>
+  <rect x=".5" y=".5" width="105" height="37" rx="11" fill="#f6f3ff" stroke="#ded6f8"/>
+  <g transform="translate(9 9) scale(.83)" stroke="#6941c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V4q0-1 1-1h4q1 0 1 1v3M7.5 7v13m9-13v13M6 20v1m12-1v1"/></g>
+  <text x="34" y="24.5" font-size="15.5" font-weight="550" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#472a87">打工度假</text>
+</svg>

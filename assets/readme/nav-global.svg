@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="38" viewBox="0 0 144 38" role="img" aria-labelledby="title">
+  <title id="title">主要移民地区</title>
+  <rect x=".5" y=".5" width="143" height="37" rx="11" fill="#f6f3ff" stroke="#ded6f8"/>
+  <g transform="translate(8 9) scale(.83)" stroke="#6941c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g>
+  <text x="33" y="24.5" font-size="16" font-weight="650" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#472a87">主要移民地区</text>
+</svg>

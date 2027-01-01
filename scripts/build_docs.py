@@ -341,6 +341,11 @@ def country_grid(prefix='', cols=4):
     cells = []
     for s in slugs:
         name, en, flag, eu, sch, cur = META[s]
+        if cols == 3:
+            # Allow long labels to wrap in the narrower homepage cards.
+            en = {'Liechtenstein': 'Liechten&shy;stein', 'Luxembourg': 'Luxem&shy;bourg',
+                  'Montenegro': 'Monte&shy;negro', 'Netherlands': 'Nether&shy;lands',
+                  'Switzerland': 'Switzer&shy;land'}.get(en, en)
         n = sum(1 for p in progs if p['country_slug'] == s and p['slug'] not in CLOSED)
         tags = ' '.join(sorted({ROUTE_ICON[p['route_type']] for p in progs if p['country_slug'] == s and p['slug'] not in CLOSED}))
         cells.append(f'<a href="{prefix}{s}.md"><b>{flag} {name}</b></a><br><sub>{en} · {n} 条路线 {tags}</sub><br><sub>{TAGLINE[s]}</sub>')
