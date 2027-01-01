@@ -4,7 +4,7 @@
 
 **先选申请证件，再核对居住条件和递交日期**
 
-[🏠 首页](../../README.md) ｜ [📅 申请日历](calendar-2027-q1.md) ｜ [🧭 选路线](choose-route.md) ｜ [下载离线匹配工具](https://github.com/BryceYuuu/RUN/releases/download/v2027.01/RUN-Match.html)
+[🏠 首页](../../README.md) ｜ [📅 申请日历](calendar-2027-q1.md) ｜ [🧭 选路线](choose-route.md) ｜ [在线匹配移居路线 →](https://bryceyuuu.github.io/RUN/)
 
 </div>
 
@@ -43,4 +43,4 @@
 | [台湾](https://www.immigration.govt.nz/visas/taiwan-working-holiday-visa/) | 证件和户籍证明要求 |
 
 > [!TIP]
-> 打开离线工具后选择「打工度假」，填年龄、申请证件和通常居住地。点击路线旁的「补填」核对参与记录。遇到「预告开放」或「名额待查」时，请先点开官方来源确认日期，再安排行程。
+> 打开[网页版](https://bryceyuuu.github.io/RUN/)后选择「打工度假」，填年龄、申请证件和通常居住地。点击路线旁的「补填」核对参与记录。遇到「预告开放」或「名额待查」时，请先点开官方来源确认日期，再安排行程。

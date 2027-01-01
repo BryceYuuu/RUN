@@ -393,11 +393,19 @@ def route_table(types, prefix='../europe/'):
 
 def changes_table():
     kind = {'closed': '⛔ 关闭', 'tighter': '🔺 收紧', 'new': '🆕 新开', 'info': '🔄 变化'}
-    L = ['| 时间 | 国家 | 类型 | 变化 |', '|---|---|:-:|---|']
+    groups = {}
     for c in CHANGES:
         link = f"docs/europe/{c['slug']}.md" if c.get('slug') else f"docs/global/{c['global']}.md"
-        L.append(f"| {c['date']} | {c['flag']} [{c['country']}]({link}) | {kind[c['kind']]} | {c['text']} |")
-    return '\n'.join(L)
+        groups.setdefault(c['date'][:4], []).append(
+            f"| {c['date']} | {c['flag']} [{c['country']}]({link}) | {kind[c['kind']]} | {c['text']} |")
+    sections = []
+    for year in sorted(groups):
+        rows = groups[year]
+        opened = ' open' if year == max(groups) else ''
+        sections.append('\n'.join([
+            f'<details{opened}>', f'<summary><b>{year} 年</b> · {len(rows)} 条变化</summary>', '',
+            '| 时间 | 国家 | 类型 | 变化 |', '|---|---|:-:|---|', *rows, '', '</details>']))
+    return '\n\n'.join(sections)
 
 
 # ---------- SVG charts ----------
@@ -569,7 +577,7 @@ if __name__ == '__main__':
         open(os.path.join(gdir, g['slug'] + '.md'), 'w').write(global_page(g, GLOBAL[i - 1], GLOBAL[(i + 1) % len(GLOBAL)]))
     open(os.path.join(gdir, 'README.md'), 'w').write(global_index())
     readme = os.path.join(RUN, 'README.md')
-    inject(readme, 'countries', country_grid('docs/europe/'))
+    inject(readme, 'countries', country_grid('docs/europe/', cols=3))
     inject(readme, 'changes', changes_table())
     routes = {'digital-nomad.md': ['digital-nomad'], 'skilled-work.md': ['work'],
               'startup-self-employed.md': ['startup', 'self-employed'], 'investment.md': ['residence-by-investment', 'citizenship'],

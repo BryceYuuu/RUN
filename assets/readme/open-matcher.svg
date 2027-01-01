@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="104" viewBox="0 0 720 104" role="img" aria-labelledby="title">
+  <title id="title">在线匹配移居路线</title>
+  <style>@media (max-width: 520px) { #cta { transform-origin: 360px 52px; transform: scale(1.31); } }</style>
+  <defs>
+    <linearGradient id="sky" x2=".95" y2=".34">
+      <stop stop-color="#ded8ff"/><stop offset=".48" stop-color="#f5f0ff"/><stop offset="1" stop-color="#e5deff"/>
+    </linearGradient>
+    <linearGradient id="button" x1="0" x2="1" y1=".25" y2=".85">
+      <stop stop-color="#7848d9"/><stop offset="1" stop-color="#5330b0"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="720" height="104" rx="20"/></clipPath>
+    <path id="glint" d="M0 -7 Q1 -1 6 0 Q1 1 0 7 Q-1 1 -6 0 Q-1 -1 0 -7" fill="#fff"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="720" height="104" fill="url(#sky)"/>
+    <circle cx="640" cy="40" r="23" fill="#ffdfa9"/>
+    <path fill="#fff" opacity=".8" d="M-8 32H9a11 11 0 0 1 21-3 7 7 0 0 1 10 3h22v3H-8ZM594 47h29a9 9 0 0 1 16-3 6 6 0 0 1 10 3h32v3h-87Z"/>
+    <path fill="#cdc2fb" d="m-4 66 25-7 33 13 36-17 49 29 29-15 36 36H0ZM499 104l58-28 29 3 46-22 36 18 37-29 28 4v54Z"/>
+    <path fill="#ab9ae7" d="M0 80 26 69l37 15 35-4 54 24H0ZM544 105l55-18 19 1 73-25 29-4v46Z"/>
+    <path fill="#907bd1" d="M0 79q31-2 65 14l51 12H0Zm622 26 74-28 24-5v33Z"/>
+    <g fill="none" stroke="#7951ca" stroke-width="1.9" stroke-linecap="round">
+      <path stroke-dasharray="4 6" d="M26 58C60 6 110 24 97 44S48 27 149 20M519 63q48-2 49-28t-20-8q-7 21 46 14"/>
+      <circle cx="26" cy="58" r="4" fill="#fff"/>
+    </g>
+    <path transform="translate(122 19) rotate(-10)" d="M-12-2-3-1 7-11l4 1L5 0l10 2c3 1 3 4 0 4L5 5l4 11-4-1L-3 5l-9-1-5 4-2-1 3-5-1-7 2 0Z" fill="#6744bd"/>
+    <path d="M602 16a10 10 0 0 0-10 10q0 7 10 18 10-11 10-18a10 10 0 0 0-10-10" fill="#7754cc"/>
+    <circle cx="602" cy="26" r="4" fill="white"/>
+    <g xmlns:xlink="http://www.w3.org/1999/xlink">
+      <use xlink:href="#glint" x="123" y="53"/><use xlink:href="#glint" x="61" y="13"/>
+      <use xlink:href="#glint" x="678" y="19"/><use xlink:href="#glint" x="570" y="64"/>
+    </g>
+    <g id="cta">
+      <rect x="189" y="23" width="342" height="66" rx="33" fill="#4c278e" opacity=".15"/>
+      <rect x="189" y="18" width="342" height="66" rx="33" fill="url(#button)"/>
+      <g transform="translate(228 51)" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round">
+        <circle r="15"/><path d="M7-7 3 3l-10 4 4-10Z"/><path fill="white" d="M-3-3 7-7 3 3Z"/>
+      </g>
+      <text x="360" y="61" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="26" fill="#fff">在线匹配移居路线</text>
+      <circle cx="494" cy="51" r="17" fill="#fff" opacity=".18"/>
+      <path d="M486 51h16m-7-7 7 7-7 7" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+    </g>
+  </g>
+</svg>
